@@ -125,7 +125,7 @@
  *                  class library that will 
  *                  facilitate and spread (via a 
  *                  SOAP services layer powered by 
- *                  NuSOAP v1.124) the operations of 
+ *                  NuSOAP® v1.124) the operations of 
  *                  a web application across 
  *                  multiple servers or environments 
  *                  (e.g. localhost, stage, preprod, 
@@ -419,13 +419,13 @@ function _crnrstn_native_resource_registry_meta_corporate(
      *
      * Available corporate author 
      * key options include:
-     * - (string) 'Digital ITCC', 
-     * - (string) 'Mobile Detect', 
+     * - (string) 'Digital ITCC®', 
+     * - (string) 'Mobile Detect®', 
      * - (string) 'MonstaApps®', 
      * - (string) 'Nette®', 
-     * - (string) 'NuSphere Corporation', 
+     * - (string) 'NuSphere® Corporation', 
      * - (string) 'The PHP Group', 
-     * - (string) 'PHPMailer', and 
+     * - (string) 'PHPMailer®', and 
      * - (string) 'eVifweb® development',...
      *
      * ...and finishing with some sweet, 
@@ -449,7 +449,7 @@ function _crnrstn_native_resource_registry_meta_corporate(
 $R->return_micro_time() . '] 
 [func ' . __FUNCTION__ . '] 
 [lnum ' . __LINE__ . '] 
-[rtime ' . $R->wall_time() . '] 
+[rtime ' . $R->wall_time() . ' secs] 
 software company key[' . 
 $R_resp[$memory_pointer]['software_company']['key'] . '] 
 meta key[' . $R_meta_key . '] 
@@ -457,7 +457,7 @@ copyright text[' .
 $R_resp[$memory_pointer]['copyright'][$R_resp[$memory_pointer]['software_default']] . '].</code></pre>';
 
     switch($R_resp[$memory_pointer]['software_company']['key']){
-        case 'Digital ITCC':
+        case 'Digital ITCC®':
             // 5 :: Friday, April 17, 2026 @ 1131 hrs.
 
             switch($R_meta_key){
@@ -538,7 +538,7 @@ $R_resp[$memory_pointer]['copyright'][$R_resp[$memory_pointer]['software_default
                          * Thursday, October 30, 2025 @ 1420 hrs.
                          *
                          */
-                        $R_text = 'Digital ITCC®';
+                        $R_text = 'Digital ITCC(R)';
 
                     /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                      * Do we temporarily load the
@@ -896,14 +896,14 @@ $R_resp[$memory_pointer]['copyright'][$R_resp[$memory_pointer]['software_default
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS |
@@ -1035,7 +1035,7 @@ $R_resp[$memory_pointer]['copyright'][$R_resp[$memory_pointer]['software_default
                          * 5
                          *
                          */
-                        $R_text = 'eVifweb®';
+                        $R_text = 'eVifweb(R)';
 
                     /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                      * Do we temporarily load the
@@ -1481,14 +1481,14 @@ $R_resp[$memory_pointer]['copyright'][$R_resp[$memory_pointer]['software_default
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS |
@@ -1531,7 +1531,7 @@ $R_resp[$memory_pointer]['copyright'][$R_resp[$memory_pointer]['software_default
             }
 
         break;
-        case 'Mobile Detect':
+        case 'Mobile Detect®':
             // 5 :: Friday, April 17, 2026 @ 1138 hrs.
 
             switch($R_meta_key){
@@ -1610,7 +1610,7 @@ $R_resp[$memory_pointer]['copyright'][$R_resp[$memory_pointer]['software_default
                          * 5
                          *
                          */
-                        $R_text = 'Mobile Detect®';
+                        $R_text = 'Mobile Detect(R)';
 
                     /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                      * Do we temporarily load the
@@ -1641,7 +1641,8 @@ $R_resp[$memory_pointer]['copyright'][$R_resp[$memory_pointer]['software_default
                         $R_html = '<span ' . $css_data['company_name'] . '><a ' . 
                         $css_data['copy_a'] . 
                         ' href="https://docs.mobiledetect.net/home" ' . 
-                        'target="_blank">Mobile Detect&reg;</a></span>';
+                        'target="_blank">Mobile Detect<sup ' .
+                        $css_data['reg_mark'] . '>&reg;</sup></a></span>';
 
                 break;
                 case 'AUTHOR_CONTRIBUTORS':
@@ -1952,14 +1953,14 @@ Icon by: Dragoș Gavrilă.';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS |
@@ -2082,7 +2083,7 @@ Icon by: Dragoș Gavrilă.';
                          * Thursday, October 30, 2025 @ 1420 hrs.
                          *
                          */
-                        $R_text = 'MonstaApps®';
+                        $R_text = 'MonstaApps(R)';
 
                     /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                      * Do we temporarily load the
@@ -2189,7 +2190,7 @@ Icon by: Dragoș Gavrilă.';
                          * Sunday, August 25, 2024 @ 1134 hrs.
                          *
                          */
-                        $R_text = 'MonstaApps®';
+                        $R_text = 'MonstaApps(R)';
 
                     /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                      * Do we temporarily load the
@@ -2412,14 +2413,14 @@ Icon by: Dragoș Gavrilă.';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS |
@@ -2553,7 +2554,7 @@ Icon by: Dragoș Gavrilă.';
                          * Thursday, October 30, 2025 @ 1420 hrs.
                          *
                          */
-                        $R_text = 'Nette®';
+                        $R_text = 'Nette(R)';
 
                     /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                      * Do we temporarily load the
@@ -2900,14 +2901,14 @@ Milan Felix Šulc';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS |
@@ -2949,7 +2950,7 @@ Milan Felix Šulc';
             }
 
         break;
-        case 'NuSphere Corporation':
+        case 'NuSphere® Corporation':
             // 5 :: Friday, April 17, 2026 @ 1220 hrs.
 
             switch($R_meta_key){
@@ -3030,7 +3031,7 @@ Milan Felix Šulc';
                          * Thursday, October 30, 2025 @ 1420 hrs.
                          *
                          */
-                        $R_text = 'NuSphere Corporation';
+                        $R_text = 'NuSphere(R) Corporation';
 
                     /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                      * Do we temporarily load the
@@ -3061,7 +3062,9 @@ Milan Felix Šulc';
                         $R_html = '<span ' . $css_data['company_name'] . 
                         '><a ' . $css_data['copy_a'] . 
                         ' href="http://www.nusphere.com" target="_blank">' . 
-                        'NuSphere Corporation</a></span>';
+                        'NuSphere<sup ' .
+                        $css_data['reg_mark'] . 
+                        '>&reg;</sup> Corporation</a></span>';
 
                 break;
                 case 'AUTHOR_CONTRIBUTORS':
@@ -3134,7 +3137,7 @@ Milan Felix Šulc';
                          * 5
                          *
                          */
-                        $R_text = 'NuSphere and Dietrich Ayala. 
+                        $R_text = 'NuSphere(R) and Dietrich Ayala. 
 
 Scott Nichol. 
 
@@ -3173,7 +3176,9 @@ Hey! I am Milan Šulc better known as Felix. I do code for a living.';
                         <ul ' . $css_data['ul'] . '><li ' . $css_data['li'] . '>' . 
                         '<a ' . $css_data['copy_a'] . 
                         ' href="http://www.nusphere.com" target="_blank">' . 
-                        'NuSphere</a> and Dietrich Ayala</li>
+                        'NuSphere<sup ' .
+                        $css_data['reg_mark'] . 
+                        '>&reg;</sup></a> and Dietrich Ayala</li>
 
 <li ' . $css_data['li'] . '>Scott Nichol</li>
 
@@ -3302,7 +3307,9 @@ Hey! I am Milan Šulc better known as ' .
                          */
                         $R_html = '<span ' . $css_data['copyright'] . 
                         '><span ' . $css_data['copyright_mark'] . 
-                        '>&copy;</span> 2002 NuSphere Corporation.</span>';
+                        '>&copy;</span> 2002 NuSphere<sup ' .
+                        $css_data['reg_mark'] . 
+                        '>&reg;</sup> Corporation.</span>';
 
                 break;
                 case 'MEDIA_ELEMENT_KEY':
@@ -3374,14 +3381,14 @@ Hey! I am Milan Šulc better known as ' .
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS |
@@ -3837,14 +3844,14 @@ Hey! I am Milan Šulc better known as ' .
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS |
@@ -3886,7 +3893,7 @@ Hey! I am Milan Šulc better known as ' .
             }
 
         break;
-        case 'PHPMailer':
+        case 'PHPMailer®':
 
             switch($R_meta_key){
                 case 'COMPANY_NAME':
@@ -3966,7 +3973,7 @@ Hey! I am Milan Šulc better known as ' .
                          * Sunday, August 25, 2024 @ 1008 hrs.
                          *
                          */
-                        $R_text = 'PHPMailer';
+                        $R_text = 'PHPMailer(R)';
 
                     /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                      * Do we temporarily load the
@@ -3997,7 +4004,8 @@ Hey! I am Milan Šulc better known as ' .
                          *
                          */
                         $R_html = '<span ' . $css_data['company_name'] . 
-                        '>PHPMailer</span>';
+                        '>PHPMailer<sup ' .
+                        $css_data['reg_mark'] . '>&reg;</sup></span>';
 
                 break;
                 case 'AUTHOR_CONTRIBUTORS':
@@ -4073,7 +4081,7 @@ Hey! I am Milan Šulc better known as ' .
                          *
                          */
                         $R_text = 'Development time and resources for 
-PHPMailer are provided by Smartmessages.net, 
+PHPMailer(R) are provided by Smartmessages.net, 
 a powerful email marketing system. 
 
 https://info.smartmessages.net/
@@ -4093,7 +4101,7 @@ https://github.com/PHPMailer/PHPMailer/graphs/contributors
 
 History 
 
-- PHPMailer was originally written in
+- PHPMailer(R) was originally written in
   2001 by Brent R. Matzelle as a 
   SourceForge project. 
 
@@ -4114,9 +4122,9 @@ History
 
 - Jim and Marcus decide to join forces 
   and use GitHub as the canonical and 
-  official repo for PHPMailer in 2013. 
+  official repo for PHPMailer(R) in 2013. 
 
-- PHPMailer moves to the PHPMailer
+- PHPMailer(R) moves to the PHPMailer(R)
   organisation on GitHub in 2013. 
 
   https://github.com/PHPMailer';
@@ -4152,7 +4160,8 @@ History
                         $R_html = '<div ' . 
                         $css_data['author_contributors'] . 
                         '>Development time and resources for 
-PHPMailer are provided by <a ' . $css_data['copy_a'] . 
+PHPMailer<sup ' .
+$css_data['reg_mark'] . '>&reg;</sup> are provided by <a ' . $css_data['copy_a'] . 
 ' href="https://info.smartmessages.net/" target="_blank">Smartmessages.net</a>, 
 a powerful email marketing system. 
 
@@ -4182,7 +4191,8 @@ History
 
 <div ' . $css_data['line_break'] . '><br></div>
 <ul ' . $css_data['ul'] . '><li ' . $css_data['li'] . 
-'>PHPMailer was originally written in 
+'>PHPMailer<sup ' .
+$css_data['reg_mark'] . '>&reg;</sup> was originally written in 
 2001 by Brent R. Matzelle as a ' . 
 '<a ' . $css_data['copy_a'] . 
 ' href="http://sourceforge.net/projects/phpmailer/" target="_blank">SourceForge</a> ' . 
@@ -4206,11 +4216,14 @@ in 2008.</li>
 
 <li ' . $css_data['li'] . '>Jim and Marcus decide to join forces 
 and use GitHub as the canonical and 
-official repo for PHPMailer in 2013.</li>
+official repo for PHPMailer<sup ' .
+$css_data['reg_mark'] . '>&reg;</sup> in 2013.</li>
 
-<li ' . $css_data['li'] . '>PHPMailer moves to the ' . 
+<li ' . $css_data['li'] . '>PHPMailer<sup ' .
+$css_data['reg_mark'] . '>&reg;</sup> moves to the ' . 
 '<a ' . $css_data['copy_a'] . 
-' href="https://github.com/PHPMailer" target="_blank">PHPMailer organisation</a> 
+' href="https://github.com/PHPMailer" target="_blank">PHPMailer<sup ' .
+$css_data['reg_mark'] . '>&reg;</sup> organisation</a> 
 on ' . 
 '<a ' . $css_data['copy_a'] . 
 ' href="https://github.com/PHPMailer" target="_blank">GitHub</a> in 2013.</li></ul></div>';
@@ -4408,14 +4421,14 @@ on ' .
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -4477,14 +4490,14 @@ on ' .
                     $sec              = $tod['sec'];
                     $usec             = $tod['usec'];
                     $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                    $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                    $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                     $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                         '.' . \sprintf('%06d', $usec) . 
                                         '] [func ' . 
                                         __FUNCTION__ . '] [lnum ' . 
                                         __LINE__ . '] [rtime ' . 
-                                        \substr($timediff, 0, -8) . 
-                                        '] ';
+                                        \substr($delta_time, 0, -8) . 
+                                        ' secs] ';
                     \openlog(
                         $syslog_prefix, 
                         \LOG_CONS | 

@@ -125,7 +125,7 @@
  *                  class library that will 
  *                  facilitate and spread (via a 
  *                  SOAP services layer powered by 
- *                  NuSOAP v1.124) the operations of 
+ *                  NuSOAP® v1.124) the operations of 
  *                  a web application across 
  *                  multiple servers or environments 
  *                  (e.g. localhost, stage, preprod, 
@@ -273,7 +273,7 @@ namespace CRNRSTN;
  *
  * View the original
  * CRNRSTN :: Advanced Logger
- * (2012-GNU) file on GitHub:
+ * (2012-GNU) file on GitHub®:
  * https://github.com/jony5/CRNRSTN-v2.00.0000-PRE-ALPHA-DEV-Lightsaber/blob/master/public_html/_archives/CRNRSTN/2012/09_11_GNU3/classes/log/crnrstn.log.inc.php]
  *
  * [Begin crnrstn_AdvancedLogger() Header Notes]
@@ -451,7 +451,7 @@ namespace CRNRSTN;
  *                     represented in the 
  *                     system by the following 
  *                     integer constants or 
- *                     Icy Digital ITCC 
+ *                     Icy Digital ITCC® 
  *                     bitwise computations: 
  *
  *                     CRNRSTN_LOG_SCREEN

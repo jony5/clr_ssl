@@ -125,7 +125,7 @@
  *                  class library that will 
  *                  facilitate and spread (via a 
  *                  SOAP services layer powered by 
- *                  NuSOAP v1.124) the operations of 
+ *                  NuSOAP® v1.124) the operations of 
  *                  a web application across 
  *                  multiple servers or environments 
  *                  (e.g. localhost, stage, preprod, 
@@ -433,7 +433,7 @@ function _crnrstn_native_resource_registry_meta_license(
 $R->return_micro_time() . '] 
 [func ' . __FUNCTION__ . '] 
 [lnum ' . __LINE__ . '] 
-[rtime ' . $R->wall_time() . '] 
+[rtime ' . $R->wall_time() . ' secs] 
 license key[' . $R_resp[$memory_pointer]['license']['key'] . '] 
 meta key[' . $R_meta_key . '] 
 license name[' . 
@@ -688,14 +688,14 @@ license url[' .
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS |
@@ -983,14 +983,14 @@ license url[' .
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS |
@@ -1278,14 +1278,14 @@ license url[' .
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -1574,14 +1574,14 @@ license url[' .
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -1869,14 +1869,14 @@ license url[' .
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -2164,14 +2164,14 @@ license url[' .
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -2457,14 +2457,14 @@ license url[' .
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -2526,14 +2526,14 @@ license url[' .
                     $sec              = $tod['sec'];
                     $usec             = $tod['usec'];
                     $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                    $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                    $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                     $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                         '.' . \sprintf('%06d', $usec) . 
                                         '] [func ' . 
                                         __FUNCTION__ . '] [lnum ' . 
                                         __LINE__ . '] [rtime ' . 
-                                        \substr($timediff, 0, -8) . 
-                                        '] ';
+                                        \substr($delta_time, 0, -8) . 
+                                        ' secs] ';
                     \openlog(
                         $syslog_prefix, 
                         \LOG_CONS | 

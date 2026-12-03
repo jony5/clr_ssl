@@ -125,7 +125,7 @@
  *                  class library that will 
  *                  facilitate and spread (via a 
  *                  SOAP services layer powered by 
- *                  NuSOAP v1.124) the operations of 
+ *                  NuSOAP® v1.124) the operations of 
  *                  a web application across 
  *                  multiple servers or environments 
  *                  (e.g. localhost, stage, preprod, 
@@ -284,7 +284,7 @@ namespace CRNRSTN;
  *                     represented in the 
  *                     system by the following 
  *                     integer constants or 
- *                     Icy Digital ITCC 
+ *                     Icy Digital ITCC® 
  *                     bitwise computations: 
  *
  *                     CRNRSTN_LOG_SCREEN
@@ -906,9 +906,9 @@ class crnrstn_log_out_prfl_mgr extends crnrstn
          *         Is it faster than -->{ if(count() > 0)...?
          *         5 :: [2026 update] This has now been done.
          *
-         * SOURCE :: https://www.php.net/manual/en/language.types.boolean.php
+         * SOURCE  :: https://www.php.net/manual/en/language.types.boolean.php
          * COMMENT :: https://www.php.net/manual/en/language.types.boolean.php#78099
-         * AUTHOR :: artktec at gmail dot com 
+         * AUTHOR  :: artktec at gmail dot com 
          *
          * This can be a substitute 
          * for count($array) > 0 or !(empty($array)) 
@@ -1569,8 +1569,9 @@ class crnrstn_log_out_prfl_mgr extends crnrstn
              *                            $this->profile_endpoint_criteria_ARRAY, 
              *                            $this->oCRNRSTN);
              *
-             * CLR-SSL Resource Registry
-             * Prototyping (2024-2026):
+             * CLR-SSL Resource Registry 
+             * Prototyping (2024-2026): 
+             * -----
              * $tmp_oLoggingProfile = $this->return_registered_resource(
              *                               'new', 
              *                               'crnrstn_logging_oprofile', 

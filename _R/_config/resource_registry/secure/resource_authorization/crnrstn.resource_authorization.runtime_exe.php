@@ -125,7 +125,7 @@
  *                  class library that will 
  *                  facilitate and spread (via a 
  *                  SOAP services layer powered by 
- *                  NuSOAP v1.124) the operations of 
+ *                  NuSOAP® v1.124) the operations of 
  *                  a web application across 
  *                  multiple servers or environments 
  *                  (e.g. localhost, stage, preprod, 
@@ -319,6 +319,7 @@ return array(
        __NAMESPACE__ . '\crnrstn_environment'                             => 1, 
        __NAMESPACE__ . '\crnrstn_logging'                                 => 1, 
        __NAMESPACE__ . '\crnrstn_log_out_prfl_mgr'                        => 1, 
+       __NAMESPACE__ . '\crnrstn_logging_output_profile'                  => 1, 
        __NAMESPACE__ . '\crnrstn_bitflip_manager'                         => 1, 
        __NAMESPACE__ . '\crnrstn_soap_content_memory_cache'               => 1, 
        __NAMESPACE__ . '\crnrstn_soap_client_manager'                     => 1, 

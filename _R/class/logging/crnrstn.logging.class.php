@@ -125,7 +125,7 @@
  *                  class library that will 
  *                  facilitate and spread (via a 
  *                  SOAP services layer powered by 
- *                  NuSOAP v1.124) the operations of 
+ *                  NuSOAP® v1.124) the operations of 
  *                  a web application across 
  *                  multiple servers or environments 
  *                  (e.g. localhost, stage, preprod, 
@@ -273,7 +273,7 @@ namespace CRNRSTN;
  *
  * View the original
  * CRNRSTN :: Advanced Logger
- * (2012-GNU) file on GitHub:
+ * (2012-GNU) file on GitHub®:
  * https://github.com/jony5/CRNRSTN-v2.00.0000-PRE-ALPHA-DEV-Lightsaber/blob/master/public_html/_archives/CRNRSTN/2012/09_11_GNU3/classes/log/crnrstn.log.inc.php]
  *
  * [Begin crnrstn_AdvancedLogger() Header Notes]
@@ -450,7 +450,7 @@ namespace CRNRSTN;
  *                     represented in the 
  *                     system by the following 
  *                     integer constants or 
- *                     Icy Digital ITCC 
+ *                     Icy Digital ITCC® 
  *                     bitwise computations: 
  *
  *                     CRNRSTN_LOG_SCREEN
@@ -2924,6 +2924,9 @@ class crnrstn_logging extends crnrstn
          *                                  $init_profile_pack_ARRAY,
          *                                  $this->oCRNRSTN);
          *
+         * CLR-SSL Resource Registry 
+         * Prototyping (2024-2026): 
+         * -----
          * self::$R_log_output_mgr = $this->return_registered_resource(
          *                                  'new',
          *                                  'crnrstn_log_out_prfl_mgr',
@@ -3231,12 +3234,25 @@ class crnrstn_logging extends crnrstn
                  *                                  $init_profile_pack_ARRAY,
                  *                                  $this->oCRNRSTN);
                  *
+                 * CLR-SSL Resource Registry 
+                 * Prototyping (2024-2026): 
+                 * -----
+                 * self::$R_log_output_mgr = $this->return_registered_resource(
+                 * 	                                'new',
+                 * 	                                'crnrstn_log_out_prfl_mgr',
+                 *                                  $init_profile_pack_ARRAY);
                  */
-                self::$R_log_output_mgr = $this->return_registered_resource(
-                	                             'new',
-                	                             'crnrstn_log_out_prfl_mgr',
-                	                             $init_profile_pack_ARRAY);
 
+                $spice_salt_mem_ptr = NULL;
+                // 5 :: Tuesday, December 1, 2026 @ 0727 hrs.
+                $this->compound_ointment(
+                       $spice_salt_mem_ptr, 
+                       'crnrstn_log_out_prfl_mgr',
+                       $init_profile_pack_ARRAY);
+                $this->anoint(
+                       'crnrstn_log_out_prfl_mgr',
+                       self::$R_log_output_mgr);
+            
                 /* error_log('[lnum ' .
 		         *    __LINE__ . '] [mthd ' .
 		         *    __METHOD__ .
@@ -4195,8 +4211,8 @@ class crnrstn_logging extends crnrstn
                 */
 				/* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                  * SOURCE  :: https://stackoverflow.com/questions/4915753/how-can-i-remove-three-characters-at-the-end-of-a-string-in-php
-                 * AUTHOR  :: bensiu :: https://stackoverflow.com/users/367878/bensiu
                  * COMMENT :: https://stackoverflow.com/a/4915787
+                 * AUTHOR  :: bensiu :: https://stackoverflow.com/users/367878/bensiu
                  *
                  */
                 $message_str_elipse = '...';
@@ -5127,13 +5143,28 @@ class crnrstn_logging extends crnrstn
                      *                 $this->return_micro_time(),
                      *                 $log_silo_profile);
                      *
+                     * CLR-SSL Resource Registry 
+                     * Prototyping (2024-2026): 
+                     * -----
+                     * $tmp_oLog = $this->return_registered_resource(
+                     * 	                  'new',
+                     * 	                  'crnrstn_log',
+                     * 	                  $this->return_micro_time(),
+                     *                    $log_silo_profile);
                      */
-                    $tmp_oLog = $this->return_registered_resource(
-                    	               'new',
-                    	               'crnrstn_log',
-                    	               $this->return_micro_time(),
-                    	               $log_silo_profile);
 
+                    $tmp_oLog           =
+                    $spice_salt_mem_ptr = NULL;
+                    // 5 :: Tuesday, December 1, 2026 @ 0731 hrs.
+                    $this->compound_ointment(
+                           $spice_salt_mem_ptr, 
+                           'crnrstn_log', 
+                           $this->return_micro_time(), 
+                           $log_silo_profile);
+                    $this->anoint(
+                           'crnrstn_log', 
+                           $tmp_oLog);
+                    
                     $tmp_oLog->set_runTime($this->wall_time());
 
                     $tmp_oLog->set_runFile($file);
@@ -5260,26 +5291,18 @@ class crnrstn_logging extends crnrstn
              * 5 :: Wednesday, May 20, 2026 @ 1540 hrs.
              *
              */
-            if($method != ''){
-
-                $syslog_prefix .= '[mthd ' .
+            if($method != '')
+                $syslog_prefix .= '[mthd ' . 
                                   $method . '] ';
-
-            }else{
-
-                if($file != ''){
-
-                    $syslog_prefix .= '[file ' .
+            else
+                if($file != '')
+                    $syslog_prefix .= '[file ' . 
                                       $file . '] ';
 
-                }
-
-            }
-
-            $syslog_prefix .= '[lnum ' .
-                              $line_num . '] [rtime ' .
-                              $this->wall_time() .
-                              '] ';
+            $syslog_prefix .= '[lnum ' . 
+                              $line_num . '] [rtime ' . 
+                              $this->wall_time() . 
+                              ' secs] ';
 
         }else{
 

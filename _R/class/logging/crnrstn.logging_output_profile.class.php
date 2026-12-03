@@ -125,7 +125,7 @@
  *                  class library that will 
  *                  facilitate and spread (via a 
  *                  SOAP services layer powered by 
- *                  NuSOAP v1.124) the operations of 
+ *                  NuSOAP® v1.124) the operations of 
  *                  a web application across 
  *                  multiple servers or environments 
  *                  (e.g. localhost, stage, preprod, 
@@ -284,7 +284,7 @@ namespace CRNRSTN;
  *                     represented in the 
  *                     system by the following 
  *                     integer constants or 
- *                     Icy Digital ITCC 
+ *                     Icy Digital ITCC® 
  *                     bitwise computations: 
  *
  *                     CRNRSTN_LOG_SCREEN
@@ -477,15 +477,29 @@ class crnrstn_logging_output_profile extends crnrstn
          *                                      $tmp_data_tunnel_session_serial, 
          *                                      'SOAP_DTL_SERIAL');
          *
+         * CLR-SSL Resource Registry 
+         * Prototyping (2024-2026): 
+         * -----
+         * $this->oSoapDataTransportLayer = $this->return_registered_resource(
+         *                                         'new', 
+         *                                         'crnrstn_decoupled_data_object', 
+         *                                         $tmp_data_tunnel_session_serial, 
+         *                                         'SOAP_DTL_SERIAL');
          */
-        $this->oSoapDataTransportLayer = $this->return_registered_resource(
-                                                'new', 
-                                                'crnrstn_decoupled_data_object', 
-                                                $tmp_data_tunnel_session_serial, 
-                                                'SOAP_DTL_SERIAL');
 
-        $tmp_ISHTML = true;
-        $tmp_exception_msg = $exception_obj->getMessage();
+        $spice_salt_mem_ptr = NULL;
+        // 5 :: Tuesday, December 1, 2026 @ 0734 hrs.
+        $this->compound_ointment(
+               $spice_salt_mem_ptr, 
+               'crnrstn_decoupled_data_object', 
+               $tmp_data_tunnel_session_serial, 
+               'SOAP_DTL_SERIAL');
+        $this->anoint(
+               'crnrstn_decoupled_data_object', 
+               $this->oSoapDataTransportLayer);
+
+        $tmp_ISHTML            = true;
+        $tmp_exception_msg     = $exception_obj->getMessage();
         $tmp_exception_linenum = $exception_obj->getLine();
 
         $this->load_log_output_mgr();
@@ -503,14 +517,12 @@ class crnrstn_logging_output_profile extends crnrstn
                 $data_attribute => $chunkArray1)
             {
 
-                /**
-                 *error_log('[lnum ' . 
-                 *    __LINE__ . '] [mthd ' . 
-                 *    __METHOD__ . '] ' . 
-                 *    $data_attribute . 
-                 *    ' with value size=[' . 
-                 *    sizeof($chunkArray1) . '].');
-                 *
+                /* error_log('[lnum ' . 
+                 *     __LINE__ . '] [mthd ' . 
+                 *     __METHOD__ . '] ' . 
+                 *     $data_attribute . 
+                 *     ' with value size=[' . 
+                 *     sizeof($chunkArray1) . '].');
                  */
 
                 foreach($chunkArray1 as 
@@ -519,33 +531,29 @@ class crnrstn_logging_output_profile extends crnrstn
 
                     if(isset($this->profile_endpoint_set_flag_ARRAY[$config_version][$data_attribute][$content_count])){
 
-                        /**
-                         *error_log('[lnum ' . 
-                         *    __LINE__ . '] [mthd ' . 
-                         *    __METHOD__ . '] [' . 
-                         *    sizeof($chunkArray1) . '] $config_version[' . 
-                         *    $config_version . '] $data_attribute[' . 
-                         *    $data_attribute . '] $content_count[' . 
-                         *    $content_count . '] $attribute_content[' . 
-                         *    $attribute_content . 
-                         *    '].');
-                         *
+                        /* error_log('[lnum ' . 
+                         *     __LINE__ . '] [mthd ' . 
+                         *     __METHOD__ . '] [' . 
+                         *     sizeof($chunkArray1) . '] $config_version[' . 
+                         *     $config_version . '] $data_attribute[' . 
+                         *     $data_attribute . '] $content_count[' . 
+                         *     $content_count . '] $attribute_content[' . 
+                         *     $attribute_content . 
+                         *     '].');
                          */
 
                         switch($data_attribute){
                             case 'EMAIL_PROTOCOL':
 
-                                /**
-                                 *error_log('[lnum ' . 
-                                 *    __LINE__ . '] [mthd ' . 
-                                 *    __METHOD__ . 
-                                 *    '] Adding to SSDTL ' . 
-                                 *    'email, protocol=' . 
-                                 *    $attribute_content);
-                                 *
+                                /* error_log('[lnum ' . 
+                                 *     __LINE__ . '] [mthd ' . 
+                                 *     __METHOD__ . 
+                                 *     '] Adding to SSDTL ' . 
+                                 *     'email, protocol=' . 
+                                 *     $attribute_content);
                                  */
                                 $this->oSoapDataTransportLayer->add(
-                                                                trim(strtoupper($attribute_content)), 
+                                                                \trim(\strtoupper($attribute_content)), 
                                                                 $data_attribute, 
                                                                 $data_type_family);
 
@@ -560,13 +568,12 @@ class crnrstn_logging_output_profile extends crnrstn
                             break;
                             case 'SMTP_KEEPALIVE':
 
-                                /**
-                                 *error_log('[lnum ' . 
-                                 *    __LINE__ . '] [mthd ' . 
-                                 *    __METHOD__ . 
-                                 *    '] Adding to SSDTL ' . 
-                                 *    'email, SMTP_KEEPALIVE=' . 
-                                 *    $attribute_content);
+                                /* error_log('[lnum ' . 
+                                 *     __LINE__ . '] [mthd ' . 
+                                 *     __METHOD__ . 
+                                 *     '] Adding to SSDTL ' . 
+                                 *     'email, SMTP_KEEPALIVE=' . 
+                                 *     $attribute_content);
                                  *
                                  */
                                 $this->oSoapDataTransportLayer->add(
@@ -854,15 +861,33 @@ class crnrstn_logging_output_profile extends crnrstn
              *                         NULL, 
              *                         NULL);
              *
+             * CLR-SSL Resource Registry 
+             * Prototyping (2024-2026): 
+             * -----
+             * $R_gabriel = $this->return_registered_resource(
+             *                     'new', 
+             *                     'crnrstn_messenger_from_north', 
+             *                     $i, 
+             *                     'mail', 
+             *                     NULL, 
+             *                     NULL, 
+             *                     NULL);
              */
-            $R_gabriel = $this->return_registered_resource(
-                                       'new', 
-                                       'crnrstn_messenger_from_north', 
-                                       $i, 
-                                       'mail', 
-                                       NULL, 
-                                       NULL, 
-                                       NULL);
+
+            $R_gabriel          =
+            $spice_salt_mem_ptr = NULL;
+            // 5 :: Tuesday, December 1, 2026 @ 0741 hrs.
+            $this->compound_ointment(
+                   $spice_salt_mem_ptr, 
+                   'crnrstn_messenger_from_north',
+                   $i,
+                   'mail',
+                   NULL,
+                   NULL,
+                   NULL);
+            $this->anoint(
+                   'crnrstn_messenger_from_north',
+                   $R_gabriel);
 
             $tmp_email = $this->oSoapDataTransportLayer->preach(
                                                          'data_value', 
@@ -870,17 +895,16 @@ class crnrstn_logging_output_profile extends crnrstn
                                                          false, 
                                                          $i);
 
-            /**
-             *error_log('[lnum ' . 
-             *    __LINE__ . '] [mthd ' . 
-             *    __METHOD__ . 
-             *    '] Building [' . 
-             *    $i . '] of [' . 
-             *    $tmp_recipient_email_cnt . 
-             *    '] message for ' . 
-             *    $this->str_sanitize(
-             *           $tmp_email, 
-             *           'email_private'));
+            /* error_log('[lnum ' . 
+             *     __LINE__ . '] [mthd ' . 
+             *     __METHOD__ . 
+             *     '] Building [' . 
+             *     $i . '] of [' . 
+             *     $tmp_recipient_email_cnt . 
+             *     '] message for ' . 
+             *     $this->str_sanitize(
+             *            $tmp_email, 
+             *            'email_private'));
              *
              */
 
@@ -1007,8 +1031,7 @@ class crnrstn_logging_output_profile extends crnrstn
                                                         'tunnelEncryptCalibrationRequest', 
                                                         NULL);
 
-        /**
-         *$this->print_r(
+        /* $this->print_r(
          *       $SOAP_request, 
          *       'CLIENT REQUEST :: ' . 
          *       'oTunnelEncryptionCalibrationRequest', 
@@ -1016,7 +1039,6 @@ class crnrstn_logging_output_profile extends crnrstn
          *       __LINE__, 
          *       __METHOD__, 
          *       __FILE__);
-         *
          */
 
         /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
@@ -2902,15 +2924,32 @@ class crnrstn_logging_output_profile extends crnrstn
                          *                         $tmp_SMTP_PORT_OUTGOING, 
                          *                         $oCRNRSTN);
                          *
+                         * CLR-SSL Resource Registry 
+                         * Prototyping (2024-2026): 
+                         * -----
+                         * $R_gabriel = $this->return_registered_resource(
+                         *                     'new', 
+                         *                     'crnrstn_messenger_from_north', 
+                         *                     $tmp_EMAIL_PROTOCOL, 
+                         *                     $tmp_SMTP_USERNAME, 
+                         *                     $tmp_SMTP_PASSWORD, 
+                         *                     $tmp_SMTP_PORT_OUTGOING);
                          */
-                        $R_gabriel = $this->return_registered_resource(
-                                                   'new', 
-                                                   'crnrstn_messenger_from_north', 
-                                                   $tmp_EMAIL_PROTOCOL, 
-                                                   $tmp_SMTP_USERNAME, 
-                                                   $tmp_SMTP_PASSWORD, 
-                                                   $tmp_SMTP_PORT_OUTGOING);
 
+                        $R_gabriel          =
+                        $spice_salt_mem_ptr = NULL;
+                        // 5 :: Tuesday, December 1, 2026 @ 0734 hrs.
+                        $this->compound_ointment(
+                               $spice_salt_mem_ptr, 
+                               'crnrstn_messenger_from_north', 
+                               $tmp_EMAIL_PROTOCOL, 
+                               $tmp_SMTP_USERNAME, 
+                               $tmp_SMTP_PASSWORD, 
+                               $tmp_SMTP_PORT_OUTGOING);
+                        $this->anoint(
+                               'crnrstn_messenger_from_north',
+                               $R_gabriel);
+    
                         /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                          * Return an instantiation of
                          * the PHPMailer POP3 Email
@@ -2925,16 +2964,30 @@ class crnrstn_logging_output_profile extends crnrstn
                          *
                          * $crnrstn_phpmailer = new \PHPMailer\crnrstn_PHPMailer\crnrstn_PHPMailer($oCRNRSTN);
                          *
+                         * CLR-SSL Resource Registry 
+                         * Prototyping (2024-2026): 
+                         * -----
+                         * $R_phpmailer = $this->return_registered_resource(
+                         *                    'new', 
+                         *                     'PHPMailer');
+                         *
                          * # C # R # N # R # S # T # N # :: # L # I # G # H # T
                          * Edit: Renamed $crnrstn_phpmailer 
                          *       to $R_phpmailer. 
                          *       5 :: Tuesday, March 17, 2026 @ 0205 hrs.
-                         *
+                         * 
                          */
-                        $R_phpmailer = $this->return_registered_resource(
-                                              'new', 
-                                              'PHPMailer');
 
+                        $R_phpmailer        =
+                        $spice_salt_mem_ptr = NULL;
+                        // 5 :: Tuesday, December 1, 2026 @ 0747 hrs.
+                        $this->compound_ointment(
+                               $spice_salt_mem_ptr, 
+                               'PHPMailer');
+                        $this->anoint(
+                               'PHPMailer', 
+                               $R_phpmailer);
+                        
                         /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                          * Where $tmp_EMAIL_PROTOCOL = 
                          * 'mail', 'qmail', 
@@ -2943,36 +2996,31 @@ class crnrstn_logging_output_profile extends crnrstn
                          */
                         $R_phpmailer->Mailer = strtolower($tmp_EMAIL_PROTOCOL);
 
-                        $R_phpmailer->Priority = $tmp_PRIORITY;
-                        $R_phpmailer->CharSet = $tmp_CHARSET;
-                        $R_phpmailer->Encoding = $tmp_MESSAGE_ENCODING;
-                        $R_phpmailer->Sendmail = $tmp_SENDMAIL_PATH;
+                        $R_phpmailer->Priority           = $tmp_PRIORITY;
+                        $R_phpmailer->CharSet            = $tmp_CHARSET;
+                        $R_phpmailer->Encoding           = $tmp_MESSAGE_ENCODING;
+                        $R_phpmailer->Sendmail           = $tmp_SENDMAIL_PATH;
                         $R_phpmailer->UseSendmailOptions = $tmp_USE_SENDMAIL_OPTIONS;
 
-                        if($tmp_isHTML == true){
-
+                        if($tmp_isHTML == true)
                             $R_phpmailer->isHTML();
 
-                        }
-
-                        $R_phpmailer->WordWrap = $tmp_WORDWRAP;
+                        $R_phpmailer->WordWrap   = $tmp_WORDWRAP;
                         $R_phpmailer->AllowEmpty = $tmp_ALLOW_EMPTY;
 
                         $R_phpmailer->setFrom(
                                       $tmp_FROM_EMAIL, 
                                       $tmp_FROM_NAME);
 
-                        /**
-                         *error_log('[lnum ' . 
-                         *    __LINE__ . '] [mthd ' . 
-                         *    __METHOD__ . 
-                         *    '] Adding setFrom:' . 
-                         *    $tmp_FROM_NAME . ' ' . 
-                         *    $tmp_FROM_EMAIL);
+                        /* error_log('[lnum ' . 
+                         *     __LINE__ . '] [mthd ' . 
+                         *     __METHOD__ . 
+                         *     '] Adding setFrom:' . 
+                         *     $tmp_FROM_NAME . ' ' . 
+                         *     $tmp_FROM_EMAIL);
                          *
-                         * $R_phpmailer->From = $config_data_ARRAY[$config_vs]['FROM_EMAIL'][0];
+                         * $R_phpmailer->From     = $config_data_ARRAY[$config_vs]['FROM_EMAIL'][0];
                          * $R_phpmailer->FromName = $config_data_ARRAY[$config_vs]['FROM_NAME'][0];
-                         *
                          */
 
                         $tmp_e_cnt = sizeof($tmp_REPLYTO_EMAIL);
@@ -2983,14 +3031,12 @@ class crnrstn_logging_output_profile extends crnrstn
                                 $R_phpmailer->addReplyTo(
                                               $tmp_REPLYTO_EMAIL[$e_pos], 
                                               $tmp_REPLYTO_NAME[$e_pos]);
-                                /**
-                                 *error_log('[lnum ' . 
-                                 *    __LINE__ . '] [mthd ' . 
-                                 *    __METHOD__ . 
-                                 *    '] Adding ReplyTo:' . 
-                                 *    $tmp_REPLYTO_NAME[$e_pos] . ' ' . 
-                                 *    $tmp_REPLYTO_EMAIL[$e_pos]);
-                                 *
+                                /* error_log('[lnum ' . 
+                                 *     __LINE__ . '] [mthd ' . 
+                                 *     __METHOD__ . 
+                                 *     '] Adding ReplyTo:' . 
+                                 *     $tmp_REPLYTO_NAME[$e_pos] . ' ' . 
+                                 *     $tmp_REPLYTO_EMAIL[$e_pos]);
                                  */
 
                             }
@@ -3005,14 +3051,13 @@ class crnrstn_logging_output_profile extends crnrstn
                                 $R_phpmailer->addCC(
                                               $tmp_CC_EMAIL[$e_pos], 
                                               $tmp_CC_NAME[$e_pos]);
-                                /**
-                                 *error_log('[lnum ' . 
-                                 *    __LINE__ . '] [mthd ' . 
-                                 *    __METHOD__ . 
-                                 *    '] Adding CC:' . 
-                                 *    $tmp_CC_NAME[$e_pos] . ' ' . 
-                                 *    $tmp_CC_EMAIL[$e_pos]);
-                                 *
+
+                                /* error_log('[lnum ' . 
+                                 *     __LINE__ . '] [mthd ' . 
+                                 *     __METHOD__ . 
+                                 *     '] Adding CC:' . 
+                                 *     $tmp_CC_NAME[$e_pos] . ' ' . 
+                                 *     $tmp_CC_EMAIL[$e_pos]);
                                  */
 
                             }
@@ -3027,12 +3072,14 @@ class crnrstn_logging_output_profile extends crnrstn
                                 $R_phpmailer->addBCC(
                                               $tmp_BCC_EMAIL[$e_pos], 
                                               $tmp_BCC_NAME[$e_pos]);
-                                error_log('[lnum ' . 
-                                    __LINE__ . '] [mthd ' . 
-                                    __METHOD__ . 
-                                    '] Adding BCC:' . 
-                                    $tmp_BCC_NAME[$e_pos] . ' ' . 
-                                    $tmp_BCC_EMAIL[$e_pos]);
+                                
+                                /* error_log('[lnum ' . 
+                                 *     __LINE__ . '] [mthd ' . 
+                                 *     __METHOD__ . 
+                                 *     '] Adding BCC:' . 
+                                 *     $tmp_BCC_NAME[$e_pos] . ' ' . 
+                                 *     $tmp_BCC_EMAIL[$e_pos]);
+                                 */
 
                             }
 
@@ -3041,18 +3088,18 @@ class crnrstn_logging_output_profile extends crnrstn
                         switch($tmp_EMAIL_PROTOCOL){
                             case 'SMTP':
 
-                                $R_phpmailer->Timeout = $tmp_SMTP_TIMEOUT;
+                                $R_phpmailer->Timeout       = $tmp_SMTP_TIMEOUT;
                                 $R_phpmailer->SMTPKeepAlive = $tmp_SMTP_KEEPALIVE;
-                                $R_phpmailer->SMTPSecure = $tmp_SMTP_SECURE;
-                                $R_phpmailer->SMTPAutoTLS = $tmp_SMTP_AUTOTLS;
+                                $R_phpmailer->SMTPSecure    = $tmp_SMTP_SECURE;
+                                $R_phpmailer->SMTPAutoTLS   = $tmp_SMTP_AUTOTLS;
 
                                 if($tmp_SMTP_AUTH == true){
 
                                     $R_phpmailer->SMTPAuth = true;
                                     $R_phpmailer->Username = $tmp_SMTP_USERNAME;
                                     $R_phpmailer->Password = $tmp_SMTP_PASSWORD;
-                                    $R_phpmailer->Host = $tmp_SMTP_SERVER;
-                                    $R_phpmailer->Port = $tmp_SMTP_PORT_OUTGOING;
+                                    $R_phpmailer->Host     = $tmp_SMTP_SERVER;
+                                    $R_phpmailer->Port     = $tmp_SMTP_PORT_OUTGOING;
 
                                 }
 
@@ -3084,25 +3131,27 @@ class crnrstn_logging_output_profile extends crnrstn
                                      */
                                     $R_phpmailer->SMTPOptions = array(
                                         'ssl' => array(
-                                            'verify_peer' => false,
-                                            'verify_peer_name' => false,
+                                            'verify_peer'       => false,
+                                            'verify_peer_name'  => false,
                                             'allow_self_signed' => true
                                         )
                                     );
-
-                                    error_log('[lnum ' . 
-                                        __LINE__ . '] [mthd ' . 
-                                        __METHOD__ . 
-                                        '] DIBYA_SAHOO_SSL_CERT_BYPASS ' . 
-                                        'HAS BEEN APPLIED.');
+                                    
+                                    /* error_log('[lnum ' . 
+                                     *     __LINE__ . '] [mthd ' . 
+                                     *     __METHOD__ . 
+                                     *     '] DIBYA_SAHOO_SSL_CERT_BYPASS ' . 
+                                     *     'HAS BEEN APPLIED.');
+                                     */
 
                                 }else{
 
-                                    error_log('[lnum ' . 
-                                        __LINE__ . '] [mthd ' . 
-                                        __METHOD__ . 
-                                        '] DIBYA_SAHOO_SSL_CERT_BYPASS ' . 
-                                        'HAS BEEN BYPASSED.');
+                                   /* error_log('[lnum ' . 
+                                    *     __LINE__ . '] [mthd ' . 
+                                    *     __METHOD__ . 
+                                    *     '] DIBYA_SAHOO_SSL_CERT_BYPASS ' . 
+                                    *     'HAS BEEN BYPASSED.');
+                                    */
 
                                 }
 
@@ -3150,24 +3199,20 @@ class crnrstn_logging_output_profile extends crnrstn
 
                         }
 
-                        if(isset($tmp_RECIPIENT_NAME[$i])){
-
+                        if(isset($tmp_RECIPIENT_NAME[$i]))
                             $tmp_name = $tmp_RECIPIENT_NAME[$i];
-
-                        }else{
-
+                        else
                             $tmp_name = '';
 
-                        }
-
-                        error_log('[lnum ' . 
-                            __LINE__ . '] [mthd ' . 
-                            __METHOD__ . 
-                            '] Adding Recipient:' . 
-                            $tmp_name . ' ' . 
-                            $this->str_sanitize(
-                                   $tmp_RECIPIENT_EMAIL[$i], 
-                                   'email_private'));
+                        /* error_log('[lnum ' . 
+                         *     __LINE__ . '] [mthd ' . 
+                         *     __METHOD__ . 
+                         *     '] Adding Recipient:' . 
+                         *     $tmp_name . ' ' . 
+                         *     $this->str_sanitize(
+                         *            $tmp_RECIPIENT_EMAIL[$i], 
+                         *            'email_private'));
+                         */
 
                         $R_phpmailer->AddAddress(
                                       $tmp_RECIPIENT_EMAIL[$i], 
@@ -3265,11 +3310,11 @@ class crnrstn_logging_output_profile extends crnrstn
 
                         }
 
-                        error_log('[lnum ' . 
-                            __LINE__ . '] [mthd ' . 
-                            __METHOD__ . 
-                            '] crnrstn_phpmailer->send()');
-
+                        /* error_log('[lnum ' . 
+                         *     __LINE__ . '] [mthd ' . 
+                         *     __METHOD__ . 
+                         *     '] crnrstn_phpmailer->send()');
+                         */
                         /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                          * Where $tmp_EMAIL_PROTOCOL = 
                          * 'mail', 'qmail', 
@@ -5098,13 +5143,28 @@ class crnrstn_logging_output_profile extends crnrstn
          *                          $WSDL_cache_ttl, 
          *                          $nusoap_useCURL);
          *
+         * CLR-SSL Resource Registry 
+         * Prototyping (2024-2026): 
+         * -----
+         * $this->oSoapClient = $this->return_registered_resource(
+         *                           'new', 
+         *                           'crnrstn_soap_client_manager', 
+         *                           $SOAP_endpoint, 
+         *                           $WSDL_cache_ttl, 
+         *                           $nusoap_useCURL);
          */
-        $this->oSoapClient = $this->return_registered_resource(
-                                    'new', 
-                                    'crnrstn_soap_client_manager', 
-                                    $SOAP_endpoint, 
-                                    $WSDL_cache_ttl, 
-                                    $nusoap_useCURL);
+
+        $spice_salt_mem_ptr = NULL;
+        // 5 :: Tuesday, December 1, 2026 @ 0756 hrs.
+        $this->compound_ointment(
+               $spice_salt_mem_ptr, 
+               'crnrstn_soap_client_manager', 
+               $SOAP_endpoint, 
+               $WSDL_cache_ttl, 
+               $nusoap_useCURL);
+        $this->anoint(
+               'crnrstn_soap_client_manager',
+               $this->oSoapClient);
 
         /*return $this->oSoapClient->sendRequest_SOAP(
          *                           $SOAP_method, 
@@ -6481,10 +6541,22 @@ class crnrstn_logging_output_profile extends crnrstn
          *
          * $this->oLog_output_manager = new crnrstn_log_output_manager($oCRNRSTN);
          *
+         * CLR-SSL Resource Registry 
+         * Prototyping (2024-2026): 
+         * -----
+         * $this->oLog_output_manager = $this->return_registered_resource(
+         *                                     'new', 
+         *                                     'crnrstn_log_output_manager');
          */
-        $this->oLog_output_manager = $this->return_registered_resource(
-                                            'new', 
-                                            'crnrstn_log_output_manager');
+
+        $spice_salt_mem_ptr = NULL;
+        // 5 :: Tuesday, December 1, 2026 @ 0757 hrs.
+        $this->compound_ointment(
+               $spice_salt_mem_ptr, 
+               'crnrstn_log_output_manager');
+        $this->anoint(
+               'crnrstn_log_output_manager', 
+               $this->oLog_output_manager);
 
     }
 

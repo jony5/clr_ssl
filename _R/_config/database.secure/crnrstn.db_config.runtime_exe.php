@@ -125,7 +125,7 @@
  *                  class library that will 
  *                  facilitate and spread (via a 
  *                  SOAP services layer powered by 
- *                  NuSOAP v1.124) the operations of 
+ *                  NuSOAP® v1.124) the operations of 
  *                  a web application across 
  *                  multiple servers or environments 
  *                  (e.g. localhost, stage, preprod, 
@@ -299,22 +299,19 @@ namespace CRNRSTN;
  */
 
 /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
- * Initialize an account
- * authentication email
- * to establish a
- * CRNRSTN :: Lightsaber
- * RoCEv2 SOAP Services
- * Layer (CLR-SSL) server
- * administration and
- * application configuration
- * management touchpoint.
+ * Initialize an account authentication email 
+ * to establish a CRNRSTN :: Lightsaber 
+ * RoCEv2 SOAP Services Layer (CLR-SSL) 
+ * server administration and application 
+ * configuration management touchpoint. 
  *
  *
  * 5 :: Sunday, July 28, 2024 @ 0208 hrs.
+ * 
+ * $email = 'Jonathan 5 Harris eVifweb@gmail.com, Jonathan 5 Harris j5@jony5.com, Jonathan Harris c00000101@gmail.com';
  *
  */
-
-$email = 'Jonathan 5 Harris eVifweb@gmail.com, Jonathan 5 Harris j5@jony5.com, Jonathan Harris c00000101@gmail.com';
+$email = '';
 
 /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
  * Initialize MySQL database
@@ -328,11 +325,11 @@ $email = 'Jonathan 5 Harris eVifweb@gmail.com, Jonathan 5 Harris j5@jony5.com, J
  *
  */
 $hostname = 'localhost';
-$username = 'a_user_name_for_evifweb_cedar';
-$password = '123456password';
-$database = 'evifweb_cedar';
-$port     = '3306';
-$socket   = NULL;
+$username = '';
+$password = '';
+$database = '';
+$port     = '';
+$socket   = '';
 
 /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
  * Initialize a CRNRSTN ::

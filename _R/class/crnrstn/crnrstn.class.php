@@ -125,7 +125,7 @@
  *                  class library that will 
  *                  facilitate and spread (via a 
  *                  SOAP services layer powered by 
- *                  NuSOAP v1.124) the operations of 
+ *                  NuSOAP® v1.124) the operations of 
  *                  a web application across 
  *                  multiple servers or environments 
  *                  (e.g. localhost, stage, preprod, 
@@ -356,7 +356,7 @@ class crnrstn
      * # C # R # N # R # S # T # N # :: # L # I # G # H # T
      * Edit: Renamed the CLR-SSL Kivotós 
      *       object storage array to $_R, 
-     *       and added a publically scoped 
+     *       and added a publicly scoped 
      *       Kivotós object storage array, 
      *       $R = array(). 
      *       5 :: Sunday, August 23, 2026 @ 2143 hrs.
@@ -395,34 +395,8 @@ class crnrstn
      * may be super low-level tho. 
      *
      */
-    public $destruct_output = '';
-
-    private static $object_boot_ARRAY = array();
-    protected $global_constants_string_ARRAY = array();
-    private static $system_registry_access_authorized_objects_ARRAY = array();
-    
-    
-    private static $reg_res_master_ARRAY = array();
-    private static $registry_request_serialization_ARRAY = array();
-    private static $registry_request_lookup_ARRAY = array();
-    private static $registry_request_count_ARRAY = array();
-    private static $registry_request_state_ARRAY = array();
-    private static $registered_resources_loaded_ARRAY = array();
-    private static $registered_resources_meta_ARRAY = array();
-    private static $registered_resource_batch_ARRAY = array();
-    private static $registered_resource_batch_flag_ARRAY = array();
-    private static $registered_resource_batch_state_ARRAY = array();
-    private static $registered_resource_batch_state_rtime_ARRAY = array();
-    private static $registered_resources_queue_lock_status = false;
-    private static $registered_resources_sequence_mem_pointer_ARRAY = array();
-    private static $registered_resources_sequence_flag_ARRAY = array();
-    private static $registered_resources_queued_ARRAY = array();
-    private static $registered_resources_requested_ARRAY = array();
-    
-    
-    
+    protected $destruct_output = '';
     private static $server_files_version_hash_ARRAY = array();
-    private static $resource_name_cache_rw_acceleration_ARRAY = array();
 
     public $device_type = '';
     public $device_type_bit = 0;
@@ -582,7 +556,7 @@ class crnrstn
      *   This is useful for development. It is 
      *   even useful for production...like, for 
      *   when like legacy web applications move
-     *   over to sit next to this hottess 
+     *   over to sit next to this hotness 
      *   right here... 
      *
      *   The CRNRSTN :: Lightsaber RoCEv2 SOAP 
@@ -651,7 +625,7 @@ class crnrstn
      *       initialization data. 
      *
      *       Please see, 
-     *       _lightbox_helper/_config
+     *       _R/_config
      *       /defaults/. 
      *
      *       And tomorrow, we will be using 
@@ -877,7 +851,7 @@ class crnrstn
              * or like the admin email has not 
              * yet been "email activated". 
              *
-             * A "Github default" database 
+             * A "GitHub® default" database 
              * configuration file will receive 
              * an on-boarding experience for the 
              * email address(es) on file. 
@@ -1009,6 +983,12 @@ class crnrstn
              * Edit: Renamed self::$runtime_registered_resources_master_ARRAY
              *       to self::$reg_res_master_ARRAY. 
              *       5 :: Sunday, February 8, 2026 @ 0307 hrs.
+             * Note: $reg_res_master_ARRAY is now removed 
+             *       from the code base along with all the 
+             *       other original 2024-2025 first pass 
+             *       prototyping for the CLR-SSL 
+             *       Resource Registry.
+             *       5 :: Tuesday, December 1, 2026 @ 0551 hrs.
              *
              * # C # R # N # R # S # T # N # :: # L # I # G # H # T
              * Edit: Added DOM Form as another 
@@ -1354,11 +1334,14 @@ class crnrstn
              *                                       $sys_logging_profile_pack, 
              *                                       $this);
              *
+             * CLR-SSL Resource Registry 
+             * Prototyping (2024-2026): 
+             * -----
+             * self::$_R['kivotos']->R['log_output_mgr'] = $this->return_registered_resource(
+             *                                                    'new', 
+             *                                                    'crnrstn_log_out_prfl_mgr', 
+             *                                                    $sys_logging_profile_pack);
              *
-            self::$_R['kivotos']->R['log_output_mgr'] = $this->return_registered_resource(
-                                                               'new', 
-                                                               'crnrstn_log_out_prfl_mgr', 
-                                                               $sys_logging_profile_pack);
              */
 
             /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
@@ -1727,13 +1710,13 @@ class crnrstn
         self::$R_data['CLR_SSL_short_TEXT'] = 'The CLR-SSL';
 
         /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-         * In the event of timezone 
+         * In the event of time zone 
          * update failure, this is 
-         * a system timezone default 
+         * a system time zone default 
          * that is used as a backup.
          *
          * Please see the list of supported 
-         * timezone identifiers:
+         * time zone identifiers:
          *
          * https://www.php.net/manual/en/timezones.php
          *
@@ -1941,20 +1924,20 @@ class crnrstn
                $R_hmac_algorithm_override);
 
         /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-         * The default timezone is 
+         * The default time zone is 
          * initialized here:
          *
          * /_R/_config/defaults
          * /R_timezone_default
          * /crnrstn.R_timezone_default.runtime_exe.php
          *
-         * The return data is a timezone identifier, 
+         * The return data is a time zone identifier, 
          * like UTC, Africa/Lagos, Asia/Hong_Kong, 
          * or Europe/Lisbon. The list of valid 
          * identifiers is available. 
          *
          * Please see the list of supported 
-         * timezone identifiers:
+         * time zone identifiers:
          *
          * https://www.php.net/manual/en/timezones.php
          *
@@ -2116,7 +2099,7 @@ class crnrstn
             /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
              * CLR-SSL Booting Resources:
              * - crnrstn, 
-             * - registry_user, and 
+             * - crnrstn_registry_user, and 
              * - lightbox_helper_by_eVifweb. 
              *
              */
@@ -3060,9 +3043,9 @@ class crnrstn
     }
 
     /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-     * SOURCE :: https://www.php.net/manual/en/function.sys-getloadavg.php
+     * SOURCE  :: https://www.php.net/manual/en/function.sys-getloadavg.php
      * COMMENT :: https://www.php.net/manual/en/function.sys-getloadavg.php#126283
-     * AUTHOR :: Chris Wheeler
+     * AUTHOR  :: Chris Wheeler
      *
      * A Linux only wrapper for 
      * the PHP native method, 
@@ -3112,15 +3095,15 @@ class crnrstn
                  * $cpu_load = shell_exec('wmic cpu get LoadPercentage /VALUE');
                  * 
                  * # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                 * SOURCE :: https://stackoverflow.com/questions/5423054/how-to-get-windows-load-average-with-php
+                 * SOURCE  :: https://stackoverflow.com/questions/5423054/how-to-get-windows-load-average-with-php
                  * COMMENT :: https://stackoverflow.com/a/33419471
-                 * AUTHOR :: Duncan Idaho https://stackoverflow.com/users/2144419/duncan-idaho
+                 * AUTHOR  :: Duncan Idaho https://stackoverflow.com/users/2144419/duncan-idaho
                  * $cpu_load = system('typeperf "\Processor(*)\% Processor Time"');
                  *
                  * # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                 * SOURCE :: https://www.php.net/manual/en/function.sys-getloadavg.php
+                 * SOURCE  :: https://www.php.net/manual/en/function.sys-getloadavg.php
                  * COMMENT :: https://www.php.net/manual/en/function.sys-getloadavg.php#118673
-                 * AUTHOR :: stanislav dot eckert at vizson dot de
+                 * AUTHOR  :: stanislav dot eckert at vizson dot de
                  * 
                  * $cmd = "wmic cpu get loadpercentage /all";
                  * @exec($cmd, $output);
@@ -3138,9 +3121,9 @@ class crnrstn
                  * }
                  * 
                  * # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                 * SOURCE :: https://www.php.net/manual/en/function.sys-getloadavg.php
+                 * SOURCE  :: https://www.php.net/manual/en/function.sys-getloadavg.php
                  * COMMENT :: https://www.php.net/manual/en/function.sys-getloadavg.php#107243
-                 * AUTHOR :: rick at rctonline dot nl
+                 * AUTHOR  :: rick at rctonline dot nl
                  *
                  * $wmi = new COM("Winmgmts://");
                  * $server = $wmi->execquery("SELECT LoadPercentage FROM Win32_Processor");
@@ -3189,37 +3172,51 @@ class crnrstn
                  * -----     -----       -----             -----                                -----                    -----
                  * 8.2.12    8.2.12      eVifweb_asusf15   ASUS® TUF® F15 Gaming Laptop         12th Gen Intel® Core™    192.168.1.69
                  *                                         (Windows® 11 Pro + XAMPP)            i5-12500H @ 2.50 GHz, 
+                 *                                                                              NVIDIA® GeForce® RTX 
+                 *                                                                              3050 Laptop GPU (4 GB), 
+                 *                                                                              Intel® Iris® Xe 
+                 *                                                                              Graphics (128 MB), 
                  *                                                                              64GB RAM, 2TB SSD. 
                  * --------------------------------------------------------------------------------------------------------------------------
                  * 8.2.12    8.2.12      eVifweb_xps8950   Dell® XPS® 8950 Gaming Desktop       12th Gen Intel® Core™    192.168.1.42
-                 *                                         (Windows® 11 Pro + XAMPP)            i9-12900K @ 3.20 GHz 
-                 *                                                                              128GB RAM, 2TB SSD 
-                 *                                                                              + 4TB HDD. 
+                 *                                         (Windows® 11 Pro + XAMPP)            i9-12900K @ 3.20 GHz, 
+                 *                                                                              AMD® Radeon® RX 6700 
+                 *                                                                              XT (12 GB), 128GB RAM, 
+                 *                                                                              2TB SSD + 4TB HDD. 
                  * --------------------------------------------------------------------------------------------------------------------------
                  * 8.1.25    8.1.25      eVifweb_optplx0   Dell® OptiPlex® 7050 SFF Desktop     Intel® Core™ i7-7700T    192.168.1.81
-                 *                                         (Windows® 11 Pro + XAMPP)            CPU @ 2.90GHz, 
+                 *                                         (Windows® 11 Pro + XAMPP)            CPU @ 2.90GHz, Intel® 
+                 *                                                                              HD Graphics 630, 
                  *                                                                              32GB RAM, 1TB SSD. 
                  * --------------------------------------------------------------------------------------------------------------------------
-                 * 8.0.30    8.0.30      eVifweb_nspiron   Dell® Inspiron® Desktop              Intel® Core™ i5-7400     192.168.1.80
-                 *                                         (Windows® 10 Pro + XAMPP)            CPU @ 3.00GHz, 8GB RAM, 
-                 *                                                                              1TB HDD. 
+                 * 8.0.30    8.0.30      eVifweb_inspiron  Dell® Inspiron® Desktop              Intel® Core™ i5-7400     192.168.1.80
+                 *                                         (Windows® 10 Pro + XAMPP)            CPU @ 3.00GHz, Intel® 
+                 *                                                                              HD Graphics 630 (128MB), 
+                 *                                                                              8GB RAM, 1TB HDD. 
                  * --------------------------------------------------------------------------------------------------------------------------
                  * 7.4.33    7.4.33      eVifweb_lenovo0   Lenovo® ThinkCentre® M625q           AMD® E2-9000e RADEON®    192.168.1.23
                  *                                         Mini Desktop                         R2, 4 COMPUTE CORES 
-                 *                                         (Windows® 11 Pro + XAMPP)            2C+2G 1.50 GHz, 
-                 *                                                                              32GB RAM, 2TB SSD. 
+                 *                                         (Windows® 11 Pro + XAMPP)            2C+2G 1.50 GHz, AMD® 
+                 *                                                                              Radeon™ R2 Graphics 
+                 *                                                                              (1 GB), 32GB RAM, 
+                 *                                                                              2TB SSD. 
                  * --------------------------------------------------------------------------------------------------------------------------
                  * 7.3.2     5.0.12-dev  eVifweb_hp00000   HP® ProDesk® 600G4 Desktop Computer  Intel® Core™ i5-8500     192.168.1.12
-                 *                                         (Windows® 10 Home + XAMPP)           CPU @ 3.00GHz, 
-                 *                                                                              32GB RAM, 1TB SSD. 
+                 *                                         (Windows® 10 Home + XAMPP)           CPU @ 3.00GHz, Intel(R) 
+                 *                                                                              UHD Graphics 630 
+                 *                                                                              (128 MB), 32GB RAM, 
+                 *                                                                              1TB SSD. 
                  * --------------------------------------------------------------------------------------------------------------------------
                  * 7.2.15    5.0.12-dev  eVifweb_optplx1   Dell® OptiPlex® 7040 Desktop         Intel® Core™ i5-6500     192.168.1.72
                  *                                         (Windows® 11 Pro + XAMPP)            CPU @ 3.20GHz, 
-                 *                                                                              32GB RAM, 1TB SSD. 
+                 *                                                                              AMD® FirePro® W2100 
+                 *                                                                              (2 GB), 32GB RAM, 
+                 *                                                                              1TB SSD. 
                  * --------------------------------------------------------------------------------------------------------------------------
                  * 7.1.33    5.0.12-dev  eVifweb_optplx2   Dell® OptiPlex® 7040 Desktop         Intel® Core™ i5-6500     192.168.1.71
-                 *                                         (Windows® 11 Pro + XAMPP)            CPU @ 3.20GHz32GB RAM, 
-                 *                                                                              1TB SSD. 
+                 *                                         (Windows® 11 Pro + XAMPP)            CPU @ 3.20GH, AMD® 
+                 *                                                                              FirePro W2100 (2 GB), 
+                 *                                                                              32GB RAM, 1TB SSD. 
                  * --------------------------------------------------------------------------------------------------------------------------
                  * 7.0.33    5.0.12-dev  ubuntu18.04.1     15in. 2017 Apple® MacBook® Pro on    Intel® Core i7           172.16.225.128
                  *                                         MacOS Mojave 10.14.6 w/Ubuntu® VM    2.9 GHz, 
@@ -3345,16 +3342,13 @@ class crnrstn
          *       5 :: Wednesday, April 8, 2026 @ 1643 hrs.
          *
          * # C # R # N # R # S # T # N # :: # L # I # G # H # T
-         * Load the CLR-SSL 
-         * Resource Registry 
-         * Function Definition, 
-         * the CLR-SSL Resource 
-         * Registry Content 
-         * Library, and any 
-         * additional auxillary 
-         * resources for the 
-         * CLR-SSL Resource 
-         * Registry. 
+         * Load the CLR-SSL Resource 
+         * Registry global function 
+         * definition, the CLR-SSL 
+         * Resource Registry Content 
+         * Library, and any additional 
+         * auxiliary resources for the 
+         * CLR-SSL Resource Registry. 
          *
          *
          * 5
@@ -3611,15 +3605,13 @@ class crnrstn
          * # C # R # N # R # S # T # N # :: # L # I # G # H # T
          * Edit: Replaced public array data, 
          *       response_header_attribute_ARRAY
-         *       with 
-         *       private static 
+         *       with private static 
          *       $R_data['response_header_attribute']['log'].
          *       5 :: Thursday, April 2, 2026 @ 0210 hrs.
          *
          * # C # R # N # R # S # T # N # :: # L # I # G # H # T
          * Edit: Replaced self::$config_serial 
-         *       with 
-         *       self::$R_data['config_serial'] and 
+         *       with self::$R_data['config_serial'] and 
          *       deleted the private static 
          *       definition of $config_serial 
          *       in crnrstn. 
@@ -3943,7 +3935,7 @@ class crnrstn
          *
          * # C # R # N # R # S # T # N # :: # L # I # G # H # T
          * Edit: Copied _crnrstn_registry_boot_resource_return() 
-         *       from the eVifweb Neural Network Data 
+         *       from the eVifweb® Neural Network Data 
          *       Center SysOps Script Generator index.php 
          *       to make the method, crnrstn_registry_boot_resource_return(), 
          *       and then added a switch case for the 
@@ -6655,7 +6647,7 @@ class crnrstn
          * Resource Registry 
          * framework articulations to 
          * provide better maintenance 
-         * durong requests for 
+         * during requests for 
          * transaction fulfillment. 
          *
          *
@@ -7842,250 +7834,6 @@ die();</code></pre>';
 
         return self::$R_data['R_cluster_id'];
 
-        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-         *        // # C # R # N # R # S # T # N # :: # L # I # G # H # T
-         *        // This could be developed to 
-         *        // be a bit more sufficient for 
-         *        // such a low level err...tho.
-         *        // 
-         *        // TODO :: This is about to be 
-         *        //         automated. 
-         *        //         5 :: Saturday, October 28, 2023 @ 1839 hrs.
-         *        $tmp_configuration_init = false;
-         *
-         *        // # C # R # N # R # S # T # N # :: # L # I # G # H # T
-         *        // CRNRSTN :: Configuration initialization 
-         *        // first run. 
-         *        //
-         *        // TODO :: Push this through the 
-         *        //         session mgr, and add 
-         *        //         support for database 
-         *        //         driven session mgmt. 
-         *        //         5 :: Friday, December 8, 2023 @ 1735 hrs.
-         *        if(!isset($_SESSION['R_cluster_id']) || 
-         *            $_SESSION['R_cluster_id'] == 'FILE_MOD_RESET')
-         *        {
-         *
-         *            // # C # R # N # R # S # T # N # :: # L # I # G # H # T
-         *            // Automate the generation of a 
-         *            // system configuration key and 
-         *            // persist this key in session. 
-         *            //
-         *            // 5 :: Friday, December 8, 2023 @ 1054 hrs.
-         *            $_SESSION['CRNRSTN_CONFIG_SERIALIZATION_SALT'] = 
-         *            $tmp_session_salt = $this->oCRNRSTN->generate_new_key(
-         *                                                 64, 
-         *                                                 -1, 
-         *                                                 true, 
-         *                                                 $hmac_algorithm) . 
-         *                                                 \strval($CRNRSTN_config_salt);
-         *
-         *            if($file_modification_resets_configuration !== false)
-         *            {
-         *
-         *                // # C # R # N # R # S # T # N # :: # L # I # G # H # T
-         *                // Force re-serialization 
-         *                // of session with config 
-         *                // file change. 
-         *                $tmp_configuration_serial = $tmp_session_salt . 
-         *                                            '_420.000.' . filesize($config_filepath) . 
-         *                                            '.' . filemtime($config_filepath) . '.5';
-         *
-         *            }else{
-         *
-         *                // # C # R # N # R # S # T # N # :: # L # I # G # H # T
-         *                // Ignore config 
-         *                // file changes. 
-         *                $tmp_configuration_serial = $tmp_session_salt . 
-         *                '_420.000.' . $config_filepath . '.5';
-         *
-         *            }
-         *
-         *            $_SESSION['R_cluster_id'] = $this->oCRNRSTN->hash(
-         *                                                                              $tmp_configuration_serial, 
-         *                                                                              $hmac_algorithm);
-         *            $tmp_configuration_init = true;
-         *
-         *        }else{
-         *
-         *            // # C # R # N # R # S # T # N # :: # L # I # G # H # T
-         *            // Session is set.
-         *            if($file_modification_resets_configuration !== false)
-         *            {
-         *
-         *                // # C # R # N # R # S # T # N # :: # L # I # G # H # T
-         *                // Force re-serialization 
-         *                // of session with config 
-         *                // file change. 
-         *                $tmp_configuration_serial = $_SESSION['CRNRSTN_CONFIG_SERIALIZATION_SALT'] . 
-         *                                            '_' . $this->file_url_cache_id($config_filepath);
-         *                $tmp_session_reset_code = 'FILE_MOD_RESET';
-         *
-         *            }else{
-         *
-         *                // # C # R # N # R # S # T # N # :: # L # I # G # H # T
-         *                // Ignore config 
-         *                // file changes. 
-         *                $tmp_configuration_serial = $_SESSION['CRNRSTN_CONFIG_SERIALIZATION_SALT'] . 
-         *                                            '_420.' . $config_filepath . 
-         *                                            '.0';
-         *                $tmp_session_reset_code = 'CONFIG_MOD_RESET';
-         *
-         *            }
-         *            
-         *            // Please note, this hash is from a deprecated architecture.
-         *            $tmp_configuration_serial_hash = $this->oCRNRSTN->hash(
-         *                                                              $tmp_configuration_serial, 
-         *                                                              $hmac_algorithm);
-         *
-         *            // # C # R # N # R # S # T # N # :: # L # I # G # H # T
-         *            // Check for 
-         *            // config delta. 
-         *            if(self::$R_data['env'][self::$R_data['R_node_id']]['key'][self::$R_data['env'][self::$R_data['R_node_id']]['hash']] != $tmp_configuration_serial_hash)
-         *            {
-         *
-         *                error_log(__LINE__ . ' ' . __METHOD__ . 
-         *                     ' RESETTING SESSION. RESET CODE[' . 
-         *                     $tmp_session_reset_code . '].');
-         *                $_SESSION['R_cluster_id'] = $tmp_session_reset_code;
-         *                $this->initialize_config_serialization(
-         *                       $config_filepath, 
-         *                       $CRNRSTN_config_salt, 
-         *                       $file_modification_resets_configuration, 
-         *                       $hmac_algorithm);
-         *
-         *            }
-         *
-         *        }
-         *
-         *        $this->oCRNRSTN->set_crnrstn(
-         *                         'config_serial', 
-         *                         $_SESSION['R_cluster_id']);
-         *
-         *        // # C # R # N # R # S # T # N # :: # L # I # G # H # T
-         *        // Setting this array 
-         *        // during the initialization 
-         *        // of CRNRSTN :: will 
-         *        // run system terminate.
-         *        //$this->terminate_configuration_error_ARRAY['EMPTY_CONFIG_SERIAL'] = '$CRNRSTN_config_salt is length ' . 
-         *                                                                               $tmp_configuration_serial_len . '.';
-         *
-         */
-
-    }
-
-    /**
-     * R :: Content pending. 
-     *
-     * @param
-     * @return
-     * @access public
-     *
-     */
-    function return_runtime_registered_resource_meta($registry_name)
-    {
-        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-         * Edit: Added the return_runtime_registered_resource_meta() 
-         *       method to the Lightbox Helper by eVifweb® 
-         *       class definition. 
-         *       5 :: Thursday, July 4, 2024 @ 1219 hrs.
-         *
-         * # C # R # N # R # S # T # N # :: # L # I # G # H # T
-         * Edit: This method, return_runtime_registered_resource_meta() 
-         *       was taken from The Lightbox Helper 
-         *       by eVifweb® 
-         *       5 :: Tuesday, July 9, 2024 @ 1451 hrs.
-         *
-         * # C # R # N # R # S # T # N # :: # L # I # G # H # T
-         * Edit: Changed self::$runtime_resources_registered_master_ARRAY 
-         *       to self::$res_reg_master_ARRAY 
-         *       5 :: Sunday, February 8, 2026 @ 0049 hrs.
-         *
-         */
-
-        /*
-        5 :: Thursday, July 4, 2024 @ 1219 hrs.
-
-        The registered configuration
-        resource meta array just
-        after initialization.
-        -----
-        self::$res_reg_master_ARRAY[$registry_name][$file_path]['MEMORY_POINTER'][]     = $queue_mem_pointer;
-        self::$res_reg_master_ARRAY[$registry_name][$file_path]['REGISTER_NAME'][]      = $registry_name;
-        self::$res_reg_master_ARRAY[$registry_name][$file_path]['FILE_PATH'][]          = $file_path;
-        self::$res_reg_master_ARRAY[$registry_name][$file_path]['TITLE_HTML'][]         = $title_HTML;
-        self::$res_reg_master_ARRAY[$registry_name][$file_path]['TITLE_TEXT'][]         = $title_TEXT;
-        self::$res_reg_master_ARRAY[$registry_name][$file_path]['DESCRIPTION_HTML'][]   = $description_HTML;
-        self::$res_reg_master_ARRAY[$registry_name][$file_path]['DESCRIPTION_TEXT'][]   = $description_TEXT;
-        self::$res_reg_master_ARRAY[$registry_name][$file_path]['LASTMODIFIED'][]       = $this->return_micro_time();
-        self::$res_reg_master_ARRAY[$registry_name][$file_path]['DATECREATED'][]        = $this->return_micro_time();
-
-        */
-
-        try{
-
-            if(isset(self::$res_reg_master_ARRAY[$registry_name])){
-
-                return self::$res_reg_master_ARRAY[$registry_name];
-
-            }else{
-
-                error_log('[lnum ' . 
-                    __LINE__ . 
-                    ' ' . 
-                    __METHOD__ . 
-                    ' Ready to extract registered ' . 
-                    'configuration meta. ' . 
-                    '$registry_name[' . 
-                    print_r($registry_name, true) . 
-                    '].');
-
-                die();
-
-            }
-
-            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-             * HOOOSTON, VE HAFF PROBLEM!
-             * https://www.wired.com/2011/04/alt-text-spacecraft/
-             *
-             */
-            throw new \Exception('Failed to load data for ' . 
-                $registry_name . 
-                '. The requested configuration ' . 
-                'resource cannot be loaded.');
-
-        }catch(\Exception $e){
-
-            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-             * Exception handling performed 
-             * by the Logging Services Layer 
-             * of the CRNRSTN :: Lightsaber 
-             * RoCEv2 SOAP Services 
-             * Layer (CLR-SSL). 
-             *
-             * Allow the CLR-SSL to handle 
-             * this exception per the 
-             * configured logging profile of 
-             * the running application on 
-             * this server. 
-             *
-             *
-             * 5
-             *
-             * Sunday, June 30, 2024 @ 1517 hrs.
-             * Last Modified: Friday, February 27, 2026 @ 0233 hrs.
-             *
-             */
-            $this->catch_exception(
-                   $e, 
-                   \LOG_ERR, 
-                   __METHOD__, 
-                   __NAMESPACE__);
-
-            return '';
-
-        }
-
     }
 
     /**
@@ -8127,7 +7875,7 @@ die();</code></pre>';
          * # C # R # N # R # S # T # N # :: # L # I # G # H # T
          * Edit: Renamed the framework_root R_data 
          *       index to framework_path_root in 
-         *       preparation for a framework_hhtp_root 
+         *       preparation for a framework_http_root 
          *       index to be made. 
          *       5 :: Tuesday, August 11, 2026 @ 0140 hrs.
          *
@@ -8324,7 +8072,7 @@ die();</code></pre>';
 
                 /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                  * List of supported 
-                 * timezones. 
+                 * time zones. 
                  *
                  *
                  * https://www.php.net/manual/en/timezones.php
@@ -8340,7 +8088,7 @@ die();</code></pre>';
 
                         $clr_ssl_msg = 'An error was experienced while ' .
                                        'attempting to set the default ' .
-                                       'timezone for ' .
+                                       'time zone for ' .
                                        \strval($caller) .
                                        '.';
                         // 5 :: Mon May xxxxxxxxxxxxxxxxxxxxxxxxxxx
@@ -8362,7 +8110,7 @@ die();</code></pre>';
                                __FILE__, 
                                $token);
 
-                        // Final attempt to set the timezone after failure. 
+                        // Final attempt to set the time zone after failure. 
                         \date_default_timezone_set(self::$R_data['R_timezone']);
 
                     }
@@ -8456,7 +8204,7 @@ die();</code></pre>';
 
                 /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                  * List of supported 
-                 * timezones. 
+                 * time zones. 
                  *
                  * https://www.php.net/manual/en/timezones.php
                  *
@@ -8473,7 +8221,7 @@ die();</code></pre>';
 
                         $clr_ssl_msg = 'An error was experienced while ' . 
                                        'attempting to set the default ' . 
-                                       'timezone for ' . 
+                                       'time zone for ' . 
                                        \strval($caller) . 
                                        '.';
                         // 5 :: Mon May xxxxxxxxxxxxxxxxxxxxxxxxxxx
@@ -8495,7 +8243,7 @@ die();</code></pre>';
                                __FILE__, 
                                $token);
 
-                        // Final attempt to set the timezone after failure.
+                        // Final attempt to set the time zone after failure.
                         \date_default_timezone_set(self::$R_data['R_timezone']);
 
                     }
@@ -9036,7 +8784,7 @@ die();</code></pre>';
                  *       /_crnrstn/config.themes dir) 
                  *       and re-arched the CLS-SSL 
                  *       Interact UI Theme 
-                 *       intialization runtime 
+                 *       initialization runtime 
                  *       executable file from: 
                  *
                  *       Original 2022-present 
@@ -9115,15 +8863,13 @@ die();</code></pre>';
                 }
 
                 /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                 * Initialize timezones. 
+                 * Initialize time zones. 
                  *
                  * 5 :: Wednesday, November 1, 2023 @ 2331 hrs.
                  *
-                 * SOURCE :: https://www.php.net/manual/en/timezones.php
+                 * SOURCE  :: https://www.php.net/manual/en/timezones.php
                  * COMMENT :: https://www.php.net/manual/en/timezones.php#128799
-                 *
-                 *
-                 * info at scheduleplus dot xyz
+                 * AUTHOR  :: info at scheduleplus dot xyz
                  *
                  */
                 // 5 :: Tuesday, June 23, 2026 @ 0442 hrs.
@@ -9380,7 +9126,8 @@ die();</code></pre>';
                      * 5 :: Monday, July 1, 2024 @ 2127 hrs.
                      *
                      * # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                     * Edit: Namespaced all constant definitions. 
+                     * Edit: Prefixed all constant definitions with the 
+                     *       CRNRSTN namespace. 
                      *       5 :: Tuesday, March 31, 2026 @ 0530 hrs.
                      *
                      * # C # R # N # R # S # T # N # :: # L # I # G # H # T
@@ -9398,7 +9145,7 @@ die();</code></pre>';
                     if($init_bitwise == 1)
                         /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                          * Initialize the 
-                         * Icy Digital ITCC 
+                         * Icy Digital ITCC® 
                          * Bitwise Technology. 
                          *
                          */
@@ -9659,7 +9406,7 @@ die();</code></pre>';
                      * a manual initialization of 
                      * default $R_data here. 
                      *
-                     * We try to set the timezone 
+                     * We try to set the time zone 
                      * here, first.
                      * -----
                      * /_R/_config/defaults
@@ -9667,13 +9414,13 @@ die();</code></pre>';
                      * /crnrstn.R_timezone_default.runtime_exe.php
                      *
                      * # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                     * The return data is a timezone identifier, 
+                     * The return data is a time zone identifier, 
                      * like UTC, Africa/Lagos, Asia/Hong_Kong, 
                      * or Europe/Lisbon. The list of valid 
                      * identifiers is available.
                      *
                      * Please see the list of supported 
-                     * timezone identifiers:
+                     * time zone identifiers:
                      * https://www.php.net/manual/en/timezones.php
                      *
                      *
@@ -13770,16 +13517,6 @@ die();</code></pre>';
 
         if($read_access_denied !== false){
 
-            echo '<br><pre><code>[mthd ' .
-                 __METHOD__ . '] 
-[lnum ' . __LINE__ . '] 
-Data index[' .
-                   \strval($resource) .
-                   '] read access denied to ' .
-                   \strval($caller) . '</code></pre>';
-
-            die();
-
             $clr_ssl_msg = 'Data index[' . 
                            \strval($resource) . 
                            '] read access denied to ' . 
@@ -13809,4259 +13546,6 @@ Data index[' .
 
         // Return $R_data. 
         return $R_data;
-
-    }
-
-    /**
-     * R :: Content pending. 
-     *
-     * @param
-     * @return
-     * @access public
-     *
-     */
-    function isset_registered_resource_queue($memory_pointer = NULL)
-    {
-        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-         * Edit: This method, 
-         *       isset_registered_resource_queue(), 
-         *       was taken from the Lightbox Helper 
-         *       by eVifweb® on 
-         *       Wednesday, October 29, 2025 @ 0742 hrs. 
-         *       5 :: Saturday, November 1, 2025 @ 2025 hrs.
-         *
-         */
-
-        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-         * self::$registry_request_serialization_ARRAY = array();
-         * self::$registry_request_lookup_ARRAY        = array();
-         *
-         * self::$registry_request_serialization_ARRAY[self::$R_data['config_serial']][$tmp_memory_pointer] = $name;
-         * self::$registry_request_lookup_ARRAY[self::$R_data['config_serial']][$name] = $tmp_memory_pointer;
-         *
-         * self::$registry_request_state_ARRAY[self::$R_data['config_serial']][$name] = '';
-         *
-         */
-
-        if(isset(self::$registry_request_state_ARRAY[self::$R_data['R_cluster_id']]))
-        {
-
-            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-             * Are we asking 
-             * about a specific 
-             * resource request? 
-             *
-             */
-            if(isset($memory_pointer)){
-
-                if(isset(self::$registry_request_state_ARRAY[self::$R_data['R_cluster_id']][$memory_pointer]))
-                {
-
-                    switch(self::$registry_request_state_ARRAY[self::$R_data['R_cluster_id']][$memory_pointer])
-                    {
-                        case 'new':
-                        case 'flush':
-
-                            return true;
-
-                        break;
-                        case 'resource loaded by require':
-                        case 'resource loaded by require_once':
-                        case 'resource loaded by include':
-                        case 'resource loaded by include_once':
-
-                            return false;
-
-                        break;
-
-                    }
-
-                }
-
-
-            }else{
-
-                if(isset(self::$registry_request_state_ARRAY[self::$R_data['R_cluster_id']]))
-                {
-
-                }
-
-            }
-
-        }
-
-        /*
-         * if(isset($queue_mem_pointer))
-         * {
-         *
-         *     //
-         *     // Is there an 
-         *     // existing queue? 
-         *     if(count(self::$registered_resources_sequence_mem_pointer_ARRAY) > 0)
-         *     {
-         *
-         *         //
-         *         // Is the sought 
-         *         // after memory 
-         *         // pointer present 
-         *         // in the queue? 
-         *         if(isset(self::$registered_resources_sequence_flag_ARRAY[$queue_mem_pointer]))
-         *         {
-         *
-         *             return true;
-         *
-         *         }
-         *
-         *         return false;
-         *
-         *     }
-         *
-         * }else{
-         *
-         *     //
-         *     // Is there any 
-         *     // data present 
-         *     // in the resource 
-         *     // request queue? 
-         *     if(count(self::$registered_resources_sequence_mem_pointer_ARRAY) > 0)
-         *     {
-         *
-         *         return true;
-         *
-         *     }
-         *
-         * }
-         *
-         */
-
-        return false;
-
-    }
-
-    /**
-     * R :: Content pending. 
-     *
-     * @param
-     * @return
-     * @access public
-     *
-     */
-    function islocked_registered_resource_queue($is_locked = NULL)
-    {
-        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-         * Edit: This method, 
-         *       islocked_registered_resource_queue(), 
-         *       was taken from the Lightbox Helper 
-         *       by eVifweb® on 
-         *       Wednesday, October 29, 2025 @ 0742 hrs. 
-         *       5 :: Saturday, November 1, 2025 @ 2025 hrs.
-         *
-         */
-
-        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-         * Is this a request to 
-         * modify the queue 
-         * lock status? 
-         *
-         *
-         * 5 ::
-         *
-         * Wednesday, July 3, 2024 @ 0632 hrs.
-         *
-         */
-        if(isset($is_locked))
-        {
-
-            self::$registered_resources_queue_lock_status = $this->tidy_boolean($is_locked);
-
-        }
-
-        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-         * Return the 
-         * current value. 
-         *
-         * 5 :: Wednesday, July 3, 2024 @ 0651 hrs.
-         *
-         */
-        return self::$registered_resources_queue_lock_status;
-
-    }
-
-    /**
-     * R :: Content pending. 
-     *
-     * @param
-     * @return
-     * @access public
-     *
-     */
-    function count_registered_resource_queue($queue_mem_pointer = NULL)
-    {
-        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-         * Edit: This method, 
-         *       count_registered_resource_queue(), 
-         *       was taken from the Lightbox Helper 
-         *       by eVifweb® on 
-         *       Wednesday, October 29, 2025 @ 0742 hrs. 
-         *       5 :: Saturday, November 1, 2025 @ 2025 hrs.
-         *
-         */
-
-        if(isset($queue_mem_pointer))
-        {
-
-            if(isset(self::$registered_resources_sequence_flag_ARRAY[$queue_mem_pointer]))
-            {
-
-                return self::$registered_resources_sequence_flag_ARRAY[$queue_mem_pointer];
-
-            }
-
-        }else{
-
-            //if(sizeof(self::$registered_resources_queued_ARRAY) > 0)
-            if(!!self::$registered_resources_queued_ARRAY)
-            {
-
-                foreach(self::$registered_resources_queued_ARRAY as 
-                    $tmp_queue_mem_pointer => $chunkARRAY0)
-                {
-
-                    /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                     * Return a count for the 
-                     * number of items in the 
-                     * first index found. 
-                     *
-                     * The data structure is 
-                     * reset when it is read 
-                     * for script execution. 
-                     *
-                     *
-                     * 5 ::
-                     *
-                     * Wednesday, July 3, 2024 @ 0704 hrs.
-                     *
-                     */
-                    return count($chunkARRAY0);
-
-                }
-
-            }
-
-        }
-
-        return 0;
-
-    }
-
-    /**
-     * R :: Content pending. 
-     *
-     * @param
-     * @param
-     * @return
-     * @access public
-     *
-     */
-    function return_registered_resource_queue(
-             $index = NULL, 
-             $queue_mem_pointer = NULL)
-    {
-        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-         * Edit: This method, 
-         *       return_registered_resource_queue(), 
-         *       was taken from the Lightbox Helper 
-         *       by eVifweb® on 
-         *       Wednesday, October 29, 2025 @ 0742 hrs. 
-         *       5 :: Saturday, November 1, 2025 @ 2025 hrs.
-         *
-         */
-
-        try{
-
-            if(isset($index))
-            {
-
-                /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                 * TODO :: Maybe better integer 
-                 *         validation here? 
-                 *         5 :: Wednesday, July 3, 2024 @ 0732 hrs.
-                 *
-                 */
-                $index = (int) $index * 1;
-
-                if(!isset($queue_mem_pointer)){
-
-                    if(isset(self::$registered_resources_queued_ARRAY))
-                    {
-
-                        $tmp_pos = 0;
-
-                        foreach(self::$registered_resources_queued_ARRAY as 
-                            $tmp_queue_mem_pointer => $chunkARRAY0)
-                        {
-
-                            if(isset(self::$registered_resources_queued_ARRAY[$tmp_queue_mem_pointer][$index]))
-                            {
-
-                                return self::$registered_resources_queued_ARRAY[$tmp_queue_mem_pointer][$index];
-
-                            }
-
-                        }
-
-                        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                         * HOOOSTON, VE HAFF PROBLEM!
-                         * https://www.wired.com/2011/04/alt-text-spacecraft/
-                         *
-                         */
-                        throw new \Exception('Index out of bounds. ' . 
-                            'Unable to reach any configuration ' . 
-                            'resource at position, ' . 
-                            \strval($index) . 
-                            ', in the memory location(s) of [' . 
-                            \strval($tmp_queue_mem_pointer) . 
-                            ']. There are ' . 
-                            $tmp_pos . 
-                            ' value(s) available.');
-
-                    }
-
-                    $tmp_ARRAY = array();
-
-                    /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                     * Return an 
-                     * empty array. 
-                     *
-                     */
-                    return $tmp_ARRAY;
-
-                }else{
-
-                    $tmp_pos = 0;
-                    foreach(self::$registered_resources_queued_ARRAY as 
-                        $mem_ptr => $res)
-                    {
-
-                        if($index == $tmp_pos){
-
-                            return self::$registered_resources_queued_ARRAY[$queue_mem_pointer][$index];
-
-                        }
-
-                        $tmp_pos++;
-
-                    }
-
-                    /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                     * HOOOSTON, VE HAFF PROBLEM!
-                     * https://www.wired.com/2011/04/alt-text-spacecraft/
-                     *
-                     */
-                    throw new \Exception('Unable to find ' . 
-                        'any configuration resource data ' . 
-                        'at the out of bounds position, ' .
-                        $index . 
-                        ', in the memory location of ['.
-                        \strval($queue_mem_pointer) . '].');
-
-                }
-
-            }else{
-
-                /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                 * Index is not set. 
-                 *
-                 * Is the memory 
-                 * pointer set? 
-                 *
-                 */
-                if(isset($queue_mem_pointer)){
-
-                    if(isset(self::$registered_resources_queued_ARRAY[$queue_mem_pointer]))
-                    {
-
-                        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                         * No index has 
-                         * been provided, 
-                         * so return the 
-                         * whole data 
-                         * structure at 
-                         * this memory 
-                         * address location. 
-                         *
-                         */
-                        return self::$registered_resources_queued_ARRAY[$queue_mem_pointer];
-
-                    }
-
-                    $tmp_queue_cnt = 0;
-                    if(isset(self::$registered_resources_queued_ARRAY))
-                    {
-
-                        $tmp_queue_cnt = count(self::$registered_resources_queued_ARRAY);
-
-                    }
-
-                    /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                     * HOOOSTON, VE HAFF PROBLEM!
-                     * https://www.wired.com/2011/04/alt-text-spacecraft/
-                     *
-                     */
-                    throw new \Exception('Unable to find any ' . 
-                        'configuration resource data (' . 
-                        $tmp_queue_cnt . 
-                        'total available) ' . 
-                        'in the memory ' . 
-                        'location of [' . 
-                        \strval($queue_mem_pointer) . 
-                        '].');
-
-                }else{
-
-                    /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                     * Both the index and 
-                     * resource memory 
-                     * pointer are null. 
-                     *
-                     */
-                    if(isset(self::$registered_resources_queued_ARRAY))
-                    {
-
-                        return self::$registered_resources_queued_ARRAY;
-
-                    }else{
-
-                        $tmp_ARRAY = array();
-
-                        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                         * Return an 
-                         * empty array. 
-                         *
-                         */
-                        return $tmp_ARRAY;
-
-                    }
-
-                }
-
-            }
-
-            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-             * This is unreachable...technically, 
-             * I think. 
-             *
-             *
-             * 5 ::
-             *
-             * Wednesday, July 3, 2024 @ 1839 hrs.
-             *
-             */
-            $tmp_ARRAY = array();
-
-            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-             * Return an 
-             * empty array. 
-             *
-             */
-            return $tmp_ARRAY;
-
-        }catch(\Exception $e){
-
-            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-             * Exception handling performed 
-             * by the Logging Services Layer 
-             * of the CRNRSTN :: Lightsaber 
-             * RoCEv2 SOAP Services 
-             * Layer (CLR-SSL). 
-             *
-             * Allow the CLR-SSL to handle 
-             * this exception per the 
-             * configured logging profile of 
-             * the running application on 
-             * this server. 
-             *
-             *
-             * 5
-             *
-             * Sunday, June 30, 2024 @ 1547 hrs.
-             * Last Modified: Friday, February 27, 2026 @ 0233 hrs.
-             *
-             */
-            $this->catch_exception(
-                   $e, 
-                   \LOG_ERR, 
-                   __METHOD__, 
-                   __NAMESPACE__);
-
-        }
-
-    }
-
-    /**
-     * R :: Content pending. 
-     *
-     * @param
-     * @return
-     * @access public
-     *
-     */
-    function clear_registered_resources_queue($queue_mem_pointer = NULL)
-    {
-        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-         * Edit: This method, 
-         *       clear_registered_resources_queue(), 
-         *       was taken from the Lightbox Helper 
-         *       by eVifweb® on 
-         *       Wednesday, October 29, 2025 @ 0742 hrs. 
-         *       5 :: Saturday, November 1, 2025 @ 2025 hrs.
-         *
-         */
-
-        array_splice(self::$registered_resources_queued_ARRAY, 0);
-        array_splice(self::$registered_resources_sequence_flag_ARRAY, 0);
-        array_splice(self::$registered_resources_sequence_mem_pointer_ARRAY, 0);
-
-    }
-
-    /**
-     * R :: Content pending. 
-     *
-     * @param
-     * @return
-     * @access public
-     *
-     */
-    function ping_registered_resources($registry_name)
-    {
-        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-         * Edit: Added the ping_registered_resources() 
-         *       method to the Lightbox Helper by eVifweb® 
-         *       class definition. 
-         *       5 :: Thursday, July 4, 2024 @ 0855 hrs.
-         *
-         * # C # R # N # R # S # T # N # :: # L # I # G # H # T
-         * Edit: This method, ping_registered_resources(), 
-         *       was taken from the Lightbox Helper by eVifweb® 
-         *       on Wednesday, October 29, 2025 @ 0742 hrs. 
-         *       5 :: Saturday, November 1, 2025 @ 2025 hrs.
-         *
-         *
-         * Native registry check.
-         * -----
-         * This is the first of
-         * two checks.
-         *
-         * Is this a native registered
-         * configuration resource?
-         *
-         */
-
-        error_log('[lnum ' . 
-            __LINE__ . ']  ' . 
-            __METHOD__ . 
-            ' object_boot_ARRAY[' . 
-            print_r(self::$object_boot_ARRAY, true) . 
-            '].');
-        die();
-
-        if(isset(self::$object_boot_ARRAY['boot_resources'][0][$registry_name]))
-        {
-
-            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-             * The requested resource 
-             * is confirmed to be 
-             * native registered. 
-             *
-             */
-            return true;
-
-        }
-
-        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-         * OOP method-call-
-         * originating runtime 
-         * resource registration 
-         * check. 
-         * -----
-         * This is the second 
-         * of two checks. 
-         *
-         * Is this a third party 
-         * registered configuration 
-         * resource captured via 
-         * OOP method call 
-         * at runtime? 
-         *
-         *
-         * 5 :: Friday, July 12, 2024 @ 1405 hrs.
-         *
-         */
-        if(isset(self::$reg_res_master_ARRAY))
-        {
-
-            if(isset(self::$reg_res_master_ARRAY[$registry_name]))
-            {
-
-                /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                 * The requested resource 
-                 * is confirmed to be 
-                 * runtime registered. 
-                 *
-                 */
-                return true;
-
-            }
-
-        }
-
-        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-         * Return false. 
-         *
-         *
-         * 5 :: Friday, July 12, 2024 @ 1417 hrs.
-         *
-         */
-        return false;
-
-    }
-
-    /**
-     * R :: Content pending. 
-     *
-     * @param
-     * @param
-     * @param
-     * @param
-     * @return
-     * @access public
-     *
-     */
-    function new_registered_resource_request(
-             $registry_name, 
-             $attribute = NULL, 
-             $file_path = NULL, 
-             $index = 0)
-    {
-        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-         * Edit: Added the new_registered_resource_request() 
-         *       method to the Lightbox Helper by eVifweb® 
-         *       class definition. 
-         *       5 :: Thursday, July 4, 2024 @ 0902 hrs.
-         *
-         * # C # R # N # R # S # T # N # :: # L # I # G # H # T
-         * Edit: This method, new_registered_resource_request(), 
-         *       was taken from the Lightbox Helper by eVifweb® 
-         *       on Wednesday, October 29, 2025 @ 0742 hrs. 
-         *       5 :: Saturday, November 1, 2025 @ 2025 hrs.
-         *
-         * Please firstly call, 
-         * $this->ping_registered_resources($registry_name);
-         *
-         *
-         * 5 :: Thursday, July 4, 2024 @ 0902 hrs.
-         *
-         */
-
-        $tmp_registered_resources_request_ARRAY = array();
-        $tmp_request_serial = $this->generate_key('resource_registry_request_serial');
-
-        $tmp_registered_resources_request_ARRAY[$tmp_request_serial]['register_name'] = $registry_name;
-        $tmp_registered_resources_request_ARRAY[$tmp_request_serial]['attribute']     = $attribute;
-        $tmp_registered_resources_request_ARRAY[$tmp_request_serial]['filepath']      = $file_path;
-        $tmp_registered_resources_request_ARRAY[$tmp_request_serial]['index']         = $index;
-
-        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-         * This array should 
-         * be cleared after 
-         * each use. 
-         *
-         */
-        self::$registered_resources_requested_ARRAY[] = $tmp_registered_resources_request_ARRAY;
-
-    }
-
-    /**
-     * R :: Content pending. 
-     *
-     * @param
-     * @param
-     * @param
-     * @param
-     * @return
-     * @access public
-     *
-     */
-    function is_valid_registered_resource(
-             $registry_name, 
-             $file_path, 
-             $load_method = 'require', 
-             $resource_type = 'CLASS_DEFINITION')
-    {
-        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-         * Edit: Added the is_valid_registered_resource() 
-         *       method to the Lightbox Helper by eVifweb® 
-         *       class definition. 
-         *       5 :: Monday, July 8, 2024 @ 0332 hrs.
-         *
-         * Where, $resource_type = ['FUNCTION_DEFINITION', 
-         *                          'CLASS_DEFINITION', 
-         *                          'RUNTIME_EXECUTABLE'].
-         *
-         * Where, $load_method   = ['require', 
-         *                          'require_once', 
-         *                          'include', 
-         *                          'include_once'].
-         *
-         *
-         * Configuration Management 
-         * by the CRNRSTN :: Lightsaber RoCEv2 
-         * SOAP Services Layer (CLR-SSL). 
-         *
-         *
-         * 5 :: Thursday, July 11, 2024 @ 0825 hrs.
-         *
-         * # C # R # N # R # S # T # N # :: # L # I # G # H # T
-         * Edit: This method, 
-         *       is_valid_registered_resource(), 
-         *       was taken from the Lightbox Helper 
-         *       by eVifweb® on 
-         *       Wednesday, October 29, 2025 @ 0742 hrs. 
-         *       5 :: Saturday, November 1, 2025 @ 2025 hrs.
-         *
-         */
-        try{
-
-            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-             * Configuration Management 
-             * by the CRNRSTN :: Lightsaber 
-             * SOAP Services Layer (CLR-SSL) 
-             * Configuration Manager. 
-             *
-             *
-             * 5 :: Thursday, July 11, 2024 @ 0820 hrs.
-             *
-             */
-            if(isset(self::$_R['kivotos']->R['config_mgr'])){
-
-                return self::$_R['kivotos']->R['config_mgr']->is_valid_registered_resource(
-                                                              $registry_name, 
-                                                              $file_path, 
-                                                              $load_method, 
-                                                              $resource_type);
-
-            }
-
-            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-             * File path can be array or 
-             * string data type. 
-             *
-             * Will string concatenated 
-             * data ever come through here? 
-             *
-             */
-            $tmp_file_path_ARRAY = $file_path;
-
-            error_log('[lnum ' . __LINE__ . 
-                '] [' . __METHOD__ . 
-                '] $registry_name[' . 
-                print_r($registry_name, true) . 
-                ']. $file_path[' . 
-                print_r($file_path, true) . 
-                ']. $resource_type[' . 
-                print_r($resource_type, true) . 
-                ']. $load_method[' . 
-                print_r($load_method, true) . 
-                ']. ');
-
-            /*
-            [Fri Jul 12 11:28:21.740728 2024] [:error] [pid 86793] 
-            [client 172.16.225.1:51565] [lnum 1129]
-            [lightbox_helper_by_eVifweb::is_valid_registered_resources_to_load]
-
-            $registry_name[ Array\n(\n
-                            [_crnrstn_native_resource_registry] => 1\n
-                            )\n].
-            $file_path[/var/www/html/lightbox_helper/_lightbox_helper/_config
-            /_config.resource_registry
-            /crnrstn.native_resource_registry.function.php].
-            $resource_type[FUNCTION_DEFINITION].
-            $load_method[require_once].
-
-            [Fri Jul 12 11:52:46.595236 2024] [:error] [pid 85956] 
-            [client 172.16.225.1:51660] [lnum 1129]
-            [lightbox_helper_by_eVifweb::is_valid_registered_resources_to_load]
-            $registry_name[
-                Array\n(\n
-                    [_crnrstn_native_resource_registry] => 1\n
-                )\n].
-            $file_path[/var/www/html/lightbox_helper/_lightbox_helper/_config
-            /_config.resource_registry
-            /crnrstn.native_resource_registry.function.php].
-
-            $resource_type[FUNCTION_DEFINITION].
-
-            $load_method[require_once].
-
-            */
-
-            $tmp_register_name = $registry_name;
-
-            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-             * 5 :: Friday, July 12, 2024 @ 1130 hrs.
-             *
-             * class_exists
-             * (PHP 4, PHP 5, PHP 7, PHP 8)
-             *
-             */
-            if(!is_array($registry_name)){
-
-                $tmp_register_name = array($registry_name => 1);
-
-            }
-
-            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-             * Key Generation 
-             * Support Data 
-             * Structure 
-             * Initialization. 
-             *
-             */
-            $tmp_bypass_preferred = false;
-
-            /*error_log('[lnum  ' . 
-             *    __LINE__ . 
-             *    '] [' . __METHOD__ . 
-             *    '] $file_path[' . 
-             *    print_r($file_path, true) . 
-             *    '].');
-             * die();
-             */
-
-            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-             * File path can be 
-             * of string or array 
-             * data type. 
-             *
-             * Register name will 
-             * always be of array 
-             * data type. 
-             *
-             *
-             * 5
-             *
-             * Sunday, July 21, 2024 @ 0344 hrs.
-             *
-             */
-            if(!is_array($file_path)){
-
-                $tmp_ARRAY = array();
-                $tmp_ARRAY[] = $file_path;
-                $tmp_file_path_ARRAY = $tmp_ARRAY;
-
-            }
-
-            foreach($tmp_file_path_ARRAY as 
-                $filepath_index => 
-                $tmp_res_file_path)
-            {
-
-                if(!($this->is_file($tmp_res_file_path))){
-
-                    /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                     * Unable to load the 
-                     * system registry 
-                     * or some other 
-                     * system resource. 
-                     *
-                     *
-                     * 5 :: Wednesday, July 3, 2024 @ 1926 hrs.
-                     *
-                     *
-                     * HOOOSTON, VE HAFF PROBLEM!
-                     * https://www.wired.com/2011/04/alt-text-spacecraft/
-                     *
-                     */
-                    throw new \Exception('Unable to load the ' . 
-                        'system registry definition file, ' . 
-                        \strval($tmp_res_file_path) . 
-                        ' (len=' . 
-                        \strlen($tmp_res_file_path) . 
-                        '). The system resource, ' . 
-                        print_r($registry_name, true) . 
-                        ', was not loaded.');
-
-                }
-
-            }
-
-            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-             * Return true. 
-             *
-             *
-             * 5 :: Saturday, July 20, 2024 @ 2301 hrs.
-             *
-             */
-            return true;
-
-            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-             * This preferred array was 
-             * taken from CLR-SSL configuration 
-             * for testing here in the 
-             * Lightbox Helper by eVifweb®, 
-             * and it lives in memory in the 
-             * runtime currently. 
-             *
-             * Please see, 
-             * /lightbox_helper/_config
-             * /defaults
-             * /crnrstn.settings.function.php
-             *
-             */
-            $tmp_preferred_hash_ARRAY = array(
-                'sha256'         => 'sha256', 
-                'sha224'         => 'sha224', 
-                'sha384'         => 'sha384', 
-                'sha512'         => 'sha512', 
-                'sha512-224'     => 'sha512-224', 
-                'sha512-256'     => 'sha512-256', 
-                'rsa-sha224'     => 'rsa-sha224', 
-                'rsa-sha256'     => 'rsa-sha256', 
-                'rsa-sha384'     => 'rsa-sha384', 
-                'rsa-sha512'     => 'rsa-sha512', 
-                'rsa-sha512/224' => 'rsa-sha512/224', 
-                'rsa-sha512/256' => 'rsa-sha512/256', 
-                'md5'            => 'md5', 
-                'sha1'           => 'sha1', 
-                'rsa-md5'        => 'rsa-md5', 
-                'rsa-sha1'       => 'rsa-sha1', 
-                'ripemd256'      => 'ripemd256', 
-                'gost'           => 'gost', 
-                'snefru256'      => 'snefru256', 
-                'ripemd128'      => 'ripemd128', 
-                'tiger128,4'     => 'tiger128,4');
-
-            $tmp_cnt_keys_int       = 5;
-            $tmp_cnt_keys_str       = '';
-            $tmp_fire_bypass        = false;
-            $tmp_get_param_run_data = 'system_filter';
-            $tmp_key_ARRAY          = $tmp_output_ARRAY = array();
-            $tmp_hash_ARRAY         = hash_algos();
-            $tmp_hash_cnt           = sizeof($tmp_hash_ARRAY);
-
-            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-             * HTML Text CSS 
-             * Style Data. 
-             *
-             * Some items can 
-             * be found with the 
-             * system copy here: 
-             * _lightbox_helper/_config
-             * /resource_registry
-             * /crnrstn.native_registered_resource_content_library.function.php
-             *
-             */
-            $tmp_title_style            = $this->return_dom_style_tag(
-                                                 'title_span', 
-                                                 '#FFF');
-            $tmp_footer_copyright_style = $this->return_dom_style_tag(
-                                                 'footer_copyright_span', 
-                                                 '#FFF');
-            $tmp_timestamp_style        = $this->return_dom_style_tag(
-                                                 'timestamp_span', 
-                                                 '#FFF');
-            $tmp_pre_style              = $this->return_dom_style_tag(
-                                                 'pre_span', 
-                                                 '#FFF');
-            $tmp_company_name_style     = $this->return_dom_style_tag(
-                                                 'company_name_span', 
-                                                 '#FFF');
-            $tmp_eVifweb_style          = $this->return_dom_style_tag(
-                                                 'eVifweb_span', 
-                                                 '#FFF');
-            $tmp_eVifweb_V_style        = $this->return_dom_style_tag(
-                                                 'eVifweb_V_span', 
-                                                 '#FFF');
-            $tmp_crnrstn_style          = $this->return_dom_style_tag(
-                                                 'crnrstn_span', 
-                                                 '#FFF');
-            $tmp_crnrstn_R_style        = $this->return_dom_style_tag(
-                                                 'crnrstn_R_span', 
-                                                 '#FFF');
-            $tmp_lightsaber_style       = $this->return_dom_style_tag(
-                                                 'lightsaber_span', 
-                                                 '#FFF');
-            $tmp_rdma_style             = $this->return_dom_style_tag(
-                                                 'rdma_span', 
-                                                 '#FFF');
-            $tmp_icy_digitalitcc_style  = $this->return_dom_style_tag(
-                                                 'icy_digitalitcc_span', 
-                                                 '#FFF');
-            $tmp_lightbox_helper_style  = $this->return_dom_style_tag(
-                                                 'lightbox_helper_span', 
-                                                 '#FFF');
-            $tmp_copy_authors_style     = $this->return_dom_style_tag(
-                                                 'copy_authors_span', 
-                                                 '#FFF');
-            $tmp_copy_description_style = $this->return_dom_style_tag(
-                                                 'copy_description_span', 
-                                                 '#FFF');
-            $tmp_copy_style             = $this->return_dom_style_tag(
-                                                 'copy_span', 
-                                                 '#FFF');
-            $tmp_copy_a_style           = $this->return_dom_style_tag(
-                                                 'copy_a', 
-                                                 '#FFF');
-            $tmp_line_break_style       = $this->return_dom_style_tag(
-                                                 'line_break_div', 
-                                                 '#FFF');
-            $tmp_hr_style               = $this->return_dom_style_tag(
-                                                 'hr_div', 
-                                                 '#FFF');
-
-            /*
-            $css['title']                 = $this->return_dom_style_tag('title_span', $background_color_hex);
-            $css['license_name']          = $this->return_dom_style_tag('license_name_span', $background_color_hex);
-            $css['copyright']             = $this->return_dom_style_tag('copyright_span', $background_color_hex);
-            $css['author_contributors']   = $this->return_dom_style_tag('author_contributors_span', $background_color_hex);
-            $css['company_name']          = $this->return_dom_style_tag('company_name_span', $background_color_hex);
-            $css['constructor_function']  = $this->return_dom_style_tag('constructor_function_span', $background_color_hex);
-            $css['description']           = $this->return_dom_style_tag('description_span', $background_color_hex);
-            $css['preview_resource']      = $this->return_dom_style_tag('preview_resource_div', $background_color_hex);
-            $css['eVifweb']               = $this->return_dom_style_tag('eVifweb_span', $background_color_hex);
-            $css['eVifweb_V']             = $this->return_dom_style_tag('eVifweb_V_span', $background_color_hex);
-            $css['crnrstn']               = $this->return_dom_style_tag('crnrstn_span', $background_color_hex);
-            $css['soap']                  = $this->return_dom_style_tag('soap_span', $background_color_hex);
-            $css['php']                   = $this->return_dom_style_tag('php_title_text', $background_color_hex);
-            $css['crnrstn_R']             = $this->return_dom_style_tag('crnrstn_R_span', $background_color_hex);
-            $css['rdma']                  = $this->return_dom_style_tag('crnrstn_span', $background_color_hex);
-            $css['lightsaber']            = $this->return_dom_style_tag('lightsaber_span', $background_color_hex);
-            $css['icy_digitalitcc']       = $this->return_dom_style_tag('icy_digitalitcc_span', $background_color_hex);
-            $css['lightbox_helper']       = $this->return_dom_style_tag('lightbox_helper_span', $background_color_hex);
-            $css['copy']                  = $this->return_dom_style_tag('copy_span', $background_color_hex);
-            $css['copy_a']                = $this->return_dom_style_tag('copy_a', $background_color_hex);
-            $css['hr']                    = $this->return_dom_style_tag('hr_div', $background_color_hex);
-            $css['reg_mark']              = $this->return_dom_style_tag('reg_mark_span', $background_color_hex);
-            $css['copyright_mark']        = $this->return_dom_style_tag('copyright_mark_span', $background_color_hex);
-            $css['super_script']          = $this->return_dom_style_tag('super_script', $background_color_hex);
-            $css['line_break']            = $this->return_dom_style_tag('line_break_div', $background_color_hex);
-            $css['pre']                   = $this->return_dom_style_tag('pre_style', $background_color_hex);
-            $css['code']                  = $this->return_dom_style_tag('code_text_span', $background_color_hex);
-            $css['blockquote']            = $this->return_dom_style_tag('blockquote_style', $background_color_hex);
-            $css['ul']                    = $this->return_dom_style_tag('unordered_list_style', $background_color_hex);
-            $css['ol']                    = $this->return_dom_style_tag('ordered_list_style', $background_color_hex);
-            $css['li']                    = $this->return_dom_style_tag('list_item_style', $background_color_hex);
-
-            Copied from:
-            /Users/jony5/Projects/www/stage/sysops
-            /public_html/_crnrstn/_config/resource_registry
-            /crnrstn.native_registered_resource_content_library.function.php
-
-
-            5 :: Sunday, February 8, 2026 @ 0126 hrs.
-
-            */
-
-            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-             * Page Meta 
-             * Initializations. 
-             *
-             */
-            $tmp_page_title         = $this->get_crnrstn('CLR_SSL_long_TEXT') .
-                                      ' Resource Registry';
-            $tmp_page_description   = 'The System Resource Registry ' . 
-                                      'of the CRNRSTN :: Lightsaber ' . 
-                                      'RoCEv2 SOAP Services Layer ' . 
-                                      '(CLR-SSL) manages runtime ' . 
-                                      'integrations for class and ' . 
-                                      'global function definition ' . 
-                                      'files along with runtime ' . 
-                                      'executables, too.';
-            $tmp_page_keywords      = 'CRNRSTN, Lightsaber, CLR-SSL, ' . 
-                                      'eVifweb, 5, PHP, SOAP, web services, ' . 
-                                      'Resource Registry, MIT License';
-
-            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-             * Social Media 
-             * Preview and 
-             * Social Share 
-             * Integrations. 
-             *
-             */
-            $tmp_social_site_name   = 'System Resource Registry :: ' . 
-                                      'CRNRSTN :: Lightsaber';
-            $tmp_social_title       = 'The System Resource Registry ' . 
-                                      'of the CRNRSTN :: Lightsaber ' . 
-                                      'RoCEv2 SOAP Services Layer ' . 
-                                      '(CLR-SSL) manages runtime ' . 
-                                      'integrations for class and ' . 
-                                      'global function definition ' . 
-                                      'files along with runtime ' . 
-                                      'executables, too.';
-            $tmp_social_description = 'The System Resource Registry ' . 
-                                      'of the CRNRSTN :: Lightsaber ' . 
-                                      'RoCEv2 SOAP Services Layer ' . 
-                                      '(CLR-SSL) manages runtime ' . 
-                                      'integrations for class and ' . 
-                                      'global function definition ' . 
-                                      'files along with runtime ' . 
-                                      'executables, too. CRNRSTN :: ' . 
-                                      'Lightsaber is an MIT licensed ' . 
-                                      'PHP framework.';
-            $tmp_social_preview_image_ARRAY = array();
-            $tmp_social_preview_image_ARRAY['IMAGE'][] = 'https://lightbox-helper.evifweb.jony5.com/' . 
-                                                         '_lightbox_helper/ui/imgs/social_preview/' . 
-                                                         'eVifweb_CRNRSTN_social_preview.png';
-            $tmp_social_preview_image_ARRAY['IMAGE_ALT_TEXT'][] = 'The System Resource Registry ' . 
-                                                                  'of the CRNRSTN :: Lightsaber ' . 
-                                                                  'RoCEv2 SOAP Services Layer ' . 
-                                                                  '(CLR-SSL) manages runtime ' . 
-                                                                  'integrations for class and ' . 
-                                                                  'global function definition ' . 
-                                                                  'files along with runtime ' . 
-                                                                  'executables, too.';
-            $tmp_social_preview_image_ARRAY['IMAGE'][] = 'https://lightbox-helper.evifweb.jony5.com/' . 
-                                                         '_lightbox_helper/ui/imgs/social_preview/' . 
-                                                         'eVifweb_5_social_preview.png';
-            $tmp_social_preview_image_ARRAY['IMAGE_ALT_TEXT'][] = 'eVifweb® Founded in my senior year ' . 
-                                                                  'of college, eVifweb® is a nimble ' . 
-                                                                  'full service web development and ' . 
-                                                                  'digital marketing operation ready ' . 
-                                                                  'to bring results to the table.';
-            $tmp_social_preview_image_ARRAY['IMAGE'][] = 'https://lightbox-helper.evifweb.jony5.com/' . 
-                                                         '_lightbox_helper/ui/imgs/social_preview/' . 
-                                                         'eVifweb_lightbox_helper_social_preview.png';
-            $tmp_social_preview_image_ARRAY['IMAGE_ALT_TEXT'][] = 'The Lightbox Helper by eVifweb® ' . 
-                                                                  'makes flawless Lightbox galleries ' . 
-                                                                  'with rich and deep social media ' . 
-                                                                  'technology integrations quickly ' . 
-                                                                  'and easily. The Lightbox Helper ' . 
-                                                                  'is an MIT licensed PHP framework ' . 
-                                                                  'that provides robust support for ' . 
-                                                                  'Lightbox.';
-            $tmp_social_twitter_account = '@jony5';
-            $tmp_social_twitter_card    = 'summary_large_image';
-            $tmp_social_og_type         = 'object';
-            $tmp_canonical              = 'https://lightbox-helper.evifweb.jony5.com/';
-            $tmp_social_og_url          = 'https://lightbox-helper.evifweb.jony5.com/';
-
-            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-             * HTML Page 
-             * with Meta 
-             * Integrations. 
-             *
-             */
-            $tmp_html_page_open     = '<!DOCTYPE html>
-<html lang="en">
-    <head>
-        <meta http-equiv="Content-Type" content="text/html" />
-        <meta http-equiv="Content-Language" content="en-US" />
-        <meta name="distribution" content="global" />
-        <meta name="robots" content="index,follow" />
-        <title>' . 
-        $tmp_page_title . '</title>
-        <meta name="description" lang="en" content="' . 
-        $tmp_page_description . '" />
-        <meta name="keywords" content="' . 
-        $tmp_page_keywords . '" />
-        <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <link rel="shortcut icon" ' . 
-        'type="image/x-icon" href="./favicon.ico" />
-        <meta name="twitter:image:src" content="' . 
-        $tmp_social_preview_image_ARRAY['IMAGE'][0] . '" />
-        <meta name="twitter:image:src" content="' . 
-        $tmp_social_preview_image_ARRAY['IMAGE'][1] . '" />
-        <meta name="twitter:image:src" content="' . 
-        $tmp_social_preview_image_ARRAY['IMAGE'][2] . '" />
-        <meta name="twitter:site" content="' . 
-        $tmp_social_twitter_account . '" />
-        <meta name="twitter:card" content="' . 
-        $tmp_social_twitter_card . '" />
-        <meta name="twitter:title" content="' . 
-        $tmp_social_title . '" />
-        <meta name="twitter:description" content="' . 
-        $tmp_social_description . '" />
-        <meta property="og:image" content="' . 
-        $tmp_social_preview_image_ARRAY['IMAGE'][0] . '" />
-        <meta property="og:image:alt" content="' . 
-        $tmp_social_preview_image_ARRAY['IMAGE_ALT_TEXT'][0] . '" />
-        <meta property="og:image" content="' . 
-        $tmp_social_preview_image_ARRAY['IMAGE'][1] . '" />
-        <meta property="og:image:alt" content="' . 
-        $tmp_social_preview_image_ARRAY['IMAGE_ALT_TEXT'][1] . '" />
-        <meta property="og:image" content="' . 
-        $tmp_social_preview_image_ARRAY['IMAGE'][2] . '" />
-        <meta property="og:image:alt" content="' . 
-        $tmp_social_preview_image_ARRAY['IMAGE_ALT_TEXT'][2] . '" />
-        <meta property="og:site_name" content="' . 
-        $tmp_social_site_name . '" />
-        <meta property="og:type" content="' . 
-        $tmp_social_og_type . '" />
-        <meta property="og:title" content="' . 
-        $tmp_social_title . '" />
-        <meta property="og:url" content="' . 
-        $tmp_social_og_url . '" />
-        <meta property="og:description" content="' . 
-        $tmp_social_description . '" />
-        <meta name="hostname" content="' . 
-        $_SERVER['SERVER_NAME'] . '" />
-        <meta name="expected-hostname" content="' . 
-        $_SERVER['SERVER_NAME'] . '" />
-        <link rel="canonical" href="' . 
-        $tmp_canonical . '" data-turbo-transient />
-    </head>
-    <body class="lightbox_helper_lp_body">
-        ';
-
-            /*
-            <!--
-            title_span
-            crnrstn_span
-
-            style="color:#333; text-shadow: 
-            1px 1px 2px #666666, 0 0 1em #a09898, 
-            0 0 0.2em #423f3f;"
-
-            <div style="text-shadow: 0 0 0 rgba(187,214,255,1.0);"></div>
-            <div style="text-shadow: 0 0 0 rgba(44,134,14,0.53);"></div>
-            <div style="text-shadow: 0 0 0 rgba(153,153,153,0.42);"></div>
-            <div style="text-shadow: 0 0 0 rgba(150,156,255,0.45);"></div>
-
-            -->
-
-            */
-
-            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-             * Google Analytics 
-             * Stream Reporting 
-             * Integrations. 
-             *
-             */
-            $tmp_google_analytics = '';
-            if(isset(self::$R_data['R_seo_analytics']))
-                if(\strlen(self::$R_data['R_seo_analytics']) > 0)
-                    $tmp_google_analytics = self::$R_data['R_seo_analytics'];
-
-            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-             * Page Footer 
-             * with HTML 
-             * body close. 
-             *
-             */
-            $tmp_html_footer_close = '
-    ' . $tmp_google_analytics . '
-
-    </body>
-</html>';
-
-            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-             * $_GET[] override 
-             * on the number of 
-             * keys to be produced. 
-             *
-             */
-            if(isset($_GET['key_gen_count'])){
-
-                $tmp_ugc_key_cnt = (int) $_GET['key_gen_count'];
-
-                /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                 * Overwrite the key 
-                 * count with a new 
-                 * number of keys. 
-                 *
-                 */
-                $tmp_cnt_keys_int = (int) $tmp_ugc_key_cnt * 1;
-                $tmp_cnt_keys_str .= $tmp_cnt_keys_int;    // .= ' ($_GET[] Powered) ';
-
-            }
-
-            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-             * TLDR;
-             * Check $_GET[] to run 
-             * all hash algorithms. 
-             *
-             * Check for a $_GET[] 
-             * override to see if 
-             * a by-pass should be run 
-             * on the preferred hashes 
-             * algorithm array. 
-             *
-             */
-            if(isset($_GET['run'])){
-
-                $tmp_ugc_run_command = trim(strtolower($_GET['run']));
-
-                switch($tmp_ugc_run_command){
-                    case 'all':
-
-                        $tmp_bypass_preferred = true;
-                        $tmp_get_param_run_data = 'system_filter';
-
-                    break;
-                    default:
-                        //case 'system_filter':
-
-                        $tmp_get_param_run_data = 'all';
-
-                    break;
-
-                }
-
-            }
-
-            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-             * if(isset($_GET['hash'])){
-             *     self::$openssl_preferred_digest_ARRAY = array( 
-             *                                             'sha256', 
-             *                                             'sha224', 
-             *                                             'sha384', 
-             *                                             'sha512', 
-             *                                             'sha512-224', 
-             *                                             'sha512-256', 
-             *                                             'RSA-SHA224', 
-             *                                             'RSA-SHA256', 
-             *                                             'RSA-SHA384', 
-             *                                             'RSA-SHA512', 
-             *                                             'RSA-SHA512/224', 
-             *                                             'RSA-SHA512/256', 
-             *                                             'md5', 
-             *                                             'sha1', 
-             *                                             'RSA-MD5', 
-             *                                             'RSA-SHA1'); 
-             *
-             *     $tmp_hash = strtolower((string) $_GET['hash']);
-             *     switch($tmp_hash){
-             *         case 'sha256':
-             *         case 'sha3-256':
-             *         case 'sha512':
-             *         case 'sha512-256':
-             *         case 'rsa-sha256':
-             *         case 'rsa-sha512':
-             *
-             */
-
-            if($tmp_bypass_preferred !== false){
-
-                $clr_ssl_msg = 'Resource Registry Key ' . 
-                               'Generator. Generating ' . 
-                               $tmp_cnt_keys_str . 
-                               ' keys. A bypass on the ' . 
-                               'system preferred hash ' . 
-                               'filter is active.';
-                // 5 :: Mon May xxxxxxxxxxxxxxxxxxxxxxxxxxx
-                $msg_token = 'd9c5ca131ab8615a1738c340cf44c4ff' . 
-                             'xxxxxxxxxxxxxxxxxxxxxxxxxxx';
-                $token_generation_date = '2026xxxxxxxxxxxxxxxxxxxxxxxxxxx';
-                $token = array(
-                         'token'                   => $msg_token, 
-                         'token_generation_date'   => $token_generation_date, 
-                         'request_type'            => __METHOD__, 
-                         'code'                    => 200, 
-                         'clr_ssl_msg'             => $clr_ssl_msg);
-                $this->error_log(
-                       $clr_ssl_msg, 
-                       \LOG_NOTICE, 
-                       \E_NOTICE, 
-                       __LINE__, 
-                       __METHOD__, 
-                       __FILE__, 
-                       $token);
-
-                $tmp_preferred_filter_state_HTML = '<div style="padding:' . 
-                                                   '0 0 10px 20px;' . 
-                                                   'font-family:Arial, Helvetica, sans-serif; ' . 
-                                                   'font-size:12px; line-height:16px;">
-                    <span ' . $tmp_copy_style . 
-                                                   '>The <span ' . $tmp_crnrstn_style . 
-                                                   '>C<span ' . $tmp_crnrstn_R_style . 
-                                                   '>R</span>NRSTN ::</span> ' . 
-                                                   '
-                    <span ' . $tmp_lightsaber_style . 
-                                                   '>Lightsaber</span> 
-                    <span ' . $tmp_rdma_style . 
-                                                   '>RoCEv2</span> SOAP Services<br>
-                    Layer (CLR-SSL) system approved ' . 
-                                                   'hash filter is:&nbsp;&nbsp;' . 
-                                                   '
-                    <span style="font-size:18px; line-height:5px; ' . 
-                                                   'vertical-align: bottom;"><span ' . 
-                                                   $tmp_crnrstn_R_style . '>' . 
-                                                  'OFF</span></span></span>
-                </div>
-
-                <div style="padding:0 0 0 20px; ' . 
-                    'font-family:Arial, Helvetica, sans-serif; ' . 
-                    'font-size:15px;">
-                    <pre ' . $tmp_pre_style . '>
-/* # C # R # N # R # S # T # N # :: # L # I # G # H # T
- * All system hashes 
- * will be tested. 
- *
- * This includes testing 
- * the output from weaker 
- * or less suitable for 
- * obtaining strong and 
- * data cryptically secure 
- * serialization for the <span ' . 
-$tmp_crnrstn_style . 
-'>C<span ' . 
-$tmp_crnrstn_R_style . 
-'>R</span>NRSTN ::</span> 
- * <span ' . $tmp_lightsaber_style . 
-'>Lightsaber</span> <span ' . 
-$tmp_rdma_style . 
-'>RoCEv2</span> SOAP 
- * Services Layer (CLR-SSL). 
- * 
- * The by-pass is <a ' . 
-$tmp_copy_a_style . 
-' href="' . 
-self::$R_data['R_paths']['APPLICATION']['HTTP'] . 
-'?key_gen_count=' . 
-$tmp_cnt_keys_int . '&run=' . 
-$tmp_get_param_run_data . 
-'" target="_self">active</a>.
- *
- *
- * 5 ::
- *
- * Monday, July 15, 2024 @ 0723 hrs.
- *
- */</pre>
-                </div>
-
-                ';
-
-            }else{
-
-                $clr_ssl_msg = 'Resource Registry Key ' . 
-                               'Generator. Generating ' . 
-                               $tmp_cnt_keys_int . 
-                               ' keys. System preferred hash ' . 
-                               'filter is ACTIVE.';
-                // 5 :: Mon May xxxxxxxxxxxxxxxxxxxxxxxxxxx
-                $msg_token = 'd9c5ca131ab8615a1738c340cf44c4ff' . 
-                             'xxxxxxxxxxxxxxxxxxxxxxxxxxx';
-                $token_generation_date = '2026xxxxxxxxxxxxxxxxxxxxxxxxxxx';
-                $token = array(
-                         'token'                   => $msg_token, 
-                         'token_generation_date'   => $token_generation_date, 
-                         'request_type'            => __METHOD__, 
-                         'code'                    => 200, 
-                         'clr_ssl_msg'             => $clr_ssl_msg);
-                $this->error_log(
-                       $clr_ssl_msg, 
-                       \LOG_NOTICE, 
-                       \E_NOTICE, 
-                       __LINE__, 
-                       __METHOD__, 
-                       __FILE__, 
-                       $token);
-
-                $tmp_preferred_filter_state_HTML = '<div style="padding:0 0 10px 20px; ' .
-                                                   'font-family:Arial, Helvetica, sans-serif; ' . 
-                                                   'font-size:12px; line-height:16px;">
-                    <span ' . $tmp_copy_style . '>' .
-                                                   'The <span ' . $tmp_crnrstn_style . 
-                                                   '>C<span ' . $tmp_crnrstn_R_style . 
-                                                   '>R</span>NRSTN ::</span> ' .
-                                                   '
-                    <span ' . $tmp_lightsaber_style . 
-                                                   '>Lightsaber</span>
-                    RoCEv2 SOAP Services<br>
-                    Layer (CLR-SSL) system approved hash filter is:&nbsp;&nbsp;' .
-                                                   '
-                    <span style="font-size:18px; line-height:5px; vertical-align: ' . 
-                                                   'bottom;"><span ' . 
-                                                   $tmp_crnrstn_R_style . '>' .
-                                                   'ON</span></span></span></div>
-
-                <div style="padding:0 0 0 20px; ' .
-                                                   'font-family:Arial, Helvetica, ' . 
-                                                   'sans-serif; font-size:15px;">
-                    <pre ' . $tmp_pre_style . '>
-/* # C # R # N # R # S # T # N # :: # L # I # G # H # T
- * By restricting internal 
- * system hashes to a set of 
- * hashes that are approved for 
- * use in all of the internal 
- * algorithms that make up 
- * the <span ' . $tmp_crnrstn_style . 
-'>C<span ' . $tmp_crnrstn_R_style . 
-'>R</span>NRSTN ::</span> <span ' . 
-$tmp_lightsaber_style . 
-'>Lightsaber</span>
- * <span ' . $tmp_rdma_style . 
-'>RoCEv2</span> SOAP Services ' . 
-'Layer (CLR-SSL), the 
- * application architecture 
- * is given consistency in 
- * strength for the kinds of 
- * maneuvers that the CLR-SSL ' . 
-'will be back-flip 
- * jumping through hoops 
- * through on the regular 
- * against and doing so 
- * with ease. 
- *
- * The by-pass is <a ' . 
-$tmp_copy_a_style . 
-' href="' . 
-self::$R_data['R_paths']['APPLICATION']['HTTP'] . 
-'?key_gen_count=' . 
-$tmp_cnt_keys_int . 
-'&run=' . 
-$tmp_get_param_run_data . 
-'" target="_self">inactive</a>.
- *
- *
- * 5 ::
- *
- * Monday, July 15, 2024 @ 0723 hrs.
- *
- */</pre>
-                </div>
-
-                ';
-
-            }
-
-            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-             * Buffer (HTML) 
-             * is out now. 
-             *
-             */
-            echo $tmp_html_page_open;
-
-            echo '<div style="width:100%; ' . 
-            'text-align:center; margin:0px auto;">
-            <div style="width:600px; text-align:left; ' . 
-            'font-family:Arial, Helvetica, sans-serif;">
-                ';        // Open page container
-
-            echo '<div style="padding:10px 0 0 20px; ' . 
-            'font-size:26px;"><span ' . 
-            $tmp_title_style . '><span ' . 
-            $tmp_crnrstn_style . '> ' . 
-            'C<span ' . $tmp_crnrstn_R_style . 
-            '>R</span>NRSTN ::</span> <span ' . 
-            $tmp_lightsaber_style . 
-            '>Lightsaber</span></span></div>
-                <div style="padding:5px 0 0 20px; ' . 
-            'margin-bottom:15px; font-size:26px; ' .
-            'font-family:Arial, Helvetica, ' . 
-            'sans-serif;"><span ' . 
-            $tmp_title_style . '>' .
-            'System Resource Registry</span></div>
-
-                ';
-            echo $tmp_preferred_filter_state_HTML;
-
-            echo '<div style="padding:10px 0 10px 20px; ' . 
-            'color:#828282; font-family: \'Courier New\', ' . 
-            'Courier, monospace; font-size:16px;">
-                    ';
-
-            echo '<div style="font-size:14px; ' . 
-            'padding:0 0 10px 0;"><span ' . 
-            $tmp_title_style . '>Native System
-                    <br>
-                    Hashing Algorithms:</span></div>
-                    ';
-
-            echo '<div style="padding:0 0 20px 0; ' . 
-            'width:275px; font-size:65%; height:75px; ' .
-            'overflow-y: scroll; border-bottom: ' . 
-            '2px solid #333; border-top: 2px solid ' . 
-            '#e6e6e6; border-left: 1px solid #F90000; ' . 
-            'margin-bottom:20px;">
-                        <blockquote>' .
-            $this->return_PHP_exception_trace_pretty(
-                   print_r(hash_algos(), true), 
-                   'HTML') .
-            '
-                        </blockquote>
-
-                    </div>
-
-                    <div class="lightbox_helper_lp_5_logo">
-                        <a href="http://evifweb.jony5.com/" ' . 
-                        'target="_blank"><img src="./_lightbox_helper/' . 
-                        'ui/imgs/png/system/5.png" ' .
-                        'alt="eVifweb®" title="eVifweb®" ' . 
-                        'width="70" height="70"></a>
-                    </div>
-
-                    <div style="padding:10px 0 10px 0; ' .
-                'font-size:16px;"><span ' . $tmp_timestamp_style . '>' .
-                $this->return_micro_time() .
-                '</span></div>
-                    ';
-
-            for($i = 0; $i < $tmp_cnt_keys_int; $i++){
-
-                $tmp_raw_key_data_str = $this->generate_new_key(64, -2);
-                //$tmp_raw_key_data_str = $this->generate_new_key(64);
-
-                echo '<div style="padding:20px 0 10px 0; font-size:16px; ' . 
-                'font-weight:normal; padding-bottom:20px; color:#333; ' . 
-                'font-family:Arial, Helvetica, sans-serif;">
-                    <h1><span ' . 
-                    $tmp_title_style . 
-                    '>Hash Generation Components:</span></h1>
-                    ';
-
-                echo '<span ' . $tmp_copy_style . 
-                '>Original Data [len=' . 
-                \strlen($tmp_raw_key_data_str) . 
-                ']:</span><br>
-                    <span ' . $tmp_copy_style . 
-                    '><span style="font-size:12px; ' . 
-                    'font-family: \'Courier New\', ' . 
-                    'Courier, monospace;">' . 
-                    \strval($tmp_raw_key_data_str) . 
-                    '</span></span><br>
-                    ';
-
-                echo '<div ' . $tmp_line_break_style . 
-                '><br><br><br></div>
-
-                    <span ' . $tmp_timestamp_style . 
-                    '>' . $this->return_micro_time() . 
-                    '</span> <span ' . $tmp_copy_style . 
-                    '>[micro]</span><br>
-                    ';
-
-                echo '<span ' . $tmp_timestamp_style . 
-                '>' . $this->return_query_date_time_stamp() . 
-                '</span> <span ' . $tmp_copy_style . 
-                '>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;' . 
-                '&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;' . 
-                '[database]</span><br><br>
-                    ';
-
-                echo '<span ' . $tmp_copy_style . 
-                '>' . '[rtime ' . '<span ' . 
-                $tmp_copy_style . '>' . 
-                $this->wall_time() . 
-                '</span> secs].</span><br><br>
-                    ';
-
-                echo '<div style="border-top:1px ' . 
-                'solid #E6E6E6; width:100%; ' . 
-                'height:2px; line-height:1px;">' . 
-                '&nbsp;</div>
-                </div>
-
-                <div style="font-size:16px; ' . 
-                'font-weight:normal; padding-bottom:' . 
-                '20px; border-bottom:2px solid #333333;">
-                    ';
-
-                for($ii = 0; $ii < $tmp_hash_cnt; $ii++){
-
-                    /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                     * Do we want to skip 
-                     * the application a 
-                     * "preferred" hashing 
-                     * algorithm filter in 
-                     * order to only look 
-                     * at everything in the 
-                     * system insead of just 
-                     * what would be CRNRSTN :: 
-                     * Lightsaber approved? 
-                     *
-                     */
-                    if(!($tmp_bypass_preferred !== false)){
-
-                        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                         * If the hash algorithm 
-                         * is not listed in 
-                         * preferred, please skip 
-                         * this one. 
-                         *
-                         *
-                         * 5 :: Monday, July 15, 2024 @ 0351 hrs.
-                         *
-                         */
-                        if(!(isset($tmp_preferred_hash_ARRAY[$tmp_hash_ARRAY[$ii]]))){
-
-                            $tmp_fire_bypass = true;
-
-                        }else{
-
-                            $tmp_fire_bypass = false;
-
-                        }
-
-                    }
-
-                    /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                     * If we do not fire the CRNRSTN :: 
-                     * Lightsaber RoCEv2 SOAP Services 
-                     * Layer (CLR-SSL) system preferred 
-                     * hash algorithm filter by-pass, enter 
-                     * this conditional statement. 
-                     *
-                     *
-                     * 5 :: Monday, July 15, 2024 @ 0832 hrs.
-                     *
-                     */
-                    if(!($tmp_fire_bypass !== false)){
-
-                        $tmp_key = $this->hash(
-                                          $tmp_raw_key_data_str, 
-                                          $tmp_hash_ARRAY[$ii]);
-
-                        if(\strlen($tmp_key > 0)){
-
-                            $date_str_ARRAY[$tmp_hash_ARRAY[$ii]]['query']      = $this->return_query_date_time_stamp();
-                            $date_str_ARRAY[$tmp_hash_ARRAY[$ii]]['micro']      = $this->return_micro_time();
-                            $date_str_ARRAY[$tmp_hash_ARRAY[$ii]]['system']     = $this->return_system_datetime();
-                            $date_str_ARRAY[$tmp_hash_ARRAY[$ii]]['iso8601']    = $this->timestamp_to_iso8601(time());
-                            $tmp_key_ARRAY[$tmp_hash_ARRAY[$ii]]['key']         = $tmp_key;
-                            $tmp_key_ARRAY[$tmp_hash_ARRAY[$ii]]['rtime']       = $this->wall_time();
-                            $tmp_key_ARRAY[$tmp_hash_ARRAY[$ii]]['DATECREATED'] = $date_str_ARRAY[$tmp_hash_ARRAY[$ii]];
-
-                        }else{
-
-                            $date_str_ARRAY[$tmp_hash_ARRAY[$ii]]['query']      = $this->return_query_date_time_stamp();
-                            $tmp_key_ARRAY[$tmp_hash_ARRAY[$ii]]['rtime']       = $this->wall_time();
-                            $tmp_key_ARRAY[$tmp_hash_ARRAY[$ii]]['key']         = $tmp_key;
-
-                            /* echo '<div style="padding:0; color:#333; ' . 
-                             * 'font-size:14px; font-family: \'Courier New\', ' . 
-                             * 'Courier, monospace;">Algorithm suppressed: ' . 
-                             * '<span style="color:#F90000;">' .
-                             * \strval($tmp_hash_ARRAY[$ii]) . 
-                             * '</span>. [rtime ' .
-                             * $tmp_key_ARRAY[$tmp_hash_ARRAY[$ii]]['rtime'] . 
-                             * ' secs].</div>';
-                             */
-
-                            $clr_ssl_msg = 'Filtered out algorithm: ' .
-                                           \strval($tmp_hash_ARRAY[$ii]) . '. [rtime ' .
-                                           $tmp_key_ARRAY[$tmp_hash_ARRAY[$ii]]['rtime'] . 
-                                           ' secs].';
-                            // 5 :: Mon May xxxxxxxxxxxxxxxxxxxxxxxxxxx
-                            $msg_token = 'd9c5ca131ab8615a1738c340cf44c4ff' . 
-                                         'xxxxxxxxxxxxxxxxxxxxxxxxxxx';
-                            $token_generation_date = '2026xxxxxxxxxxxxxxxxxxxxxxxxxxx';
-                            $token = array(
-                                     'token'                   => $msg_token, 
-                                     'token_generation_date'   => $token_generation_date, 
-                                     'request_type'            => __METHOD__, 
-                                     'code'                    => 200, 
-                                     'clr_ssl_msg'             => $clr_ssl_msg);
-                            $this->error_log(
-                                   $clr_ssl_msg, 
-                                   \LOG_NOTICE, 
-                                   \E_NOTICE, 
-                                   __LINE__, 
-                                   __METHOD__, 
-                                   __FILE__, 
-                                   $token);
-
-                        }
-
-                    }
-
-                }
-
-                echo '<h3 style="padding:10px 0 10px 0; ' . 
-                'margin-bottom:10px; ' . 
-                'font-family:Arial, Helvetica, sans-serif;' . 
-                '"><span ' . $tmp_title_style . '>' . 
-                'Begin hash generation output:</span></h3>
-                    <div style="border-top:1px solid #A6A6A6; ' . 
-                    'width:100%; height:1px; line-height:1px;"' . 
-                    '>&nbsp;</div>';
-
-                foreach($tmp_key_ARRAY as 
-                    $algo => $data_ARRAY0)
-                {
-
-                    if(isset($date_str_ARRAY[$algo]['query'])){
-
-                        if(strval($date_str_ARRAY[$algo]['query'] > 0)){
-
-                            /*if(isset($tmp_key_ARRAY[$tmp_hash_ARRAY[$ii]])){
-                             *if(isset($tmp_key_ARRAY[$tmp_hash_ARRAY[$ii]]['key'])){
-                             *
-                             */
-
-                            echo '<span style="font-size:14px; ' . 
-                            'font-family: \'Courier New\', Courier, ' . 
-                            'monospace;"><span ' . 
-                            $tmp_copy_style . 
-                            '>[' .
-                            \strval($date_str_ARRAY[$algo]['query']) . 
-                            '] ' . '[rtime ' . '<span ' . 
-                            $tmp_timestamp_style . '>' .
-                            \strval($data_ARRAY0['rtime']) . 
-                            '</span> secs] [' .
-                            \strval($algo) . '] ' . 
-                            \strval($data_ARRAY0['key']) . 
-                            '</span></span><br>
-                    ';
-
-                            /*}
-                             *}
-                             *
-                             */
-
-                        }
-
-                    }
-
-                }
-
-                echo '
-                    <div style="padding:30px 0 10px 0;">' .
-                    '<span ' . 
-                    $tmp_copy_style . 
-                    '>[rtime <span ' . 
-                    $tmp_timestamp_style . '>' .
-                    $this->wall_time() .
-                    '</span>]</span></div>
-
-                ';
-
-                echo '</div>
-
-                <div ' . $tmp_hr_style . 
-                '>&nbsp;</div>
-
-                <div class="lightbox_helper_lp_5_logo">
-                    <a href="http://evifweb.jony5.com/" ' . 
-                    'target="_blank"><img src="./_lightbox_helper/' . 
-                    'ui/imgs/png/system/5.png" ' .
-                    'alt="eVifweb®" title="eVifweb®" ' . 
-                    'width="70" height="70"></a>
-                </div>
-
-                <div style="padding:10px 0 10px 0;">' .
-                    '<span ' . $tmp_timestamp_style . '>' .
-                    $this->return_micro_time() .
-                    '</span></div>
-
-                ';
-
-                /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                 * Empty the 
-                 * array. 
-                 *
-                 */
-                array_splice($tmp_key_ARRAY, 0);
-
-            }
-
-            echo '<div style="width:100%; height:1px; ' . 
-            'line-height:1px;">&nbsp;</div>
-        ';
-
-            echo '
-                <div style="padding:40px 0 0 0; ' . 
-                'font-size:14px; line-height:16px; ' . 
-                'font-family:Arial, Helvetica, sans-serif;" ' . 
-                'class="lightbox_helper_lp_footer_wrap">
-                    <span ' . $tmp_footer_copyright_style . 
-                    '>&copy; 2024 <span ' . 
-                    $tmp_eVifweb_style . '>' . 
-                'e<span ' . $tmp_eVifweb_V_style . 
-                ' class="the_V_emphasis">V</span>ifweb</span>. ' . 
-                'All Rights Reserved. <a ' . 
-                $tmp_copy_a_style . ' ' . 
-                'href="https://crnrstn.jony5.com/licensing/" ' . 
-                'target="_blank">MIT&nbsp;License</a>.</span>
-                </div>
-
-                <div style="text-align:left; ' . 
-                'padding:10px 0 0 0;">
-                    <a href="https://jony5.com/" target=' . 
-                '"_blank"><img src="./_lightbox_helper/ui/' . 
-                'imgs/png/system/stache.png" ' . 
-                'alt="Hi, I\'m Jonathan \'5\' Harris, ' . 
-                'a ravenous wolf of the ' . 
-                'tribe of Benjamin and one of the ' . 
-                'King\'s two swords, an ' . 
-                'eternal son of thunder, and ' . 
-                'messenger of the church in ' . 
-                'Philadelphia." title="Hi, I\'m ' . 
-                'Jonathan \'5\' Harris, a ' . 
-                'ravenous wolf of the tribe of ' . 
-                'Benjamin and one of the ' . 
-                'King\'s two swords, an eternal ' . 
-                'son of thunder, and ' . 
-                'messenger of the church ' . 
-                'in Philadelphia." ' . 
-                'width="32" height=""></a>
-                </div>
-            </div>
-        </div>
-
-        <div style="width:100%; height:1px; ' . 
-        'line-height:1px;">&nbsp;</div>
-        ';    // Close container for page. 
-
-            echo $tmp_html_footer_close;
-
-            $clr_ssl_msg = 'End key generation output test.';
-            // 5 :: Mon May xxxxxxxxxxxxxxxxxxxxxxxxxxx
-            $msg_token = 'd9c5ca131ab8615a1738c340cf44c4ff' . 
-                         'xxxxxxxxxxxxxxxxxxxxxxxxxxx';
-            $token_generation_date = '2026xxxxxxxxxxxxxxxxxxxxxxxxxxx';
-            $token = array(
-                     'token'                   => $msg_token, 
-                     'token_generation_date'   => $token_generation_date, 
-                     'request_type'            => __METHOD__, 
-                     'code'                    => 200, 
-                     'clr_ssl_msg'             => $clr_ssl_msg);
-
-            $this->error_log(
-                   $clr_ssl_msg, 
-                   \LOG_NOTICE, 
-                   \E_NOTICE, 
-                   __LINE__, 
-                   __METHOD__, 
-                   __FILE__, 
-                   $token);
-
-            foreach($tmp_register_name as 
-                $tmp_current_name => $set_flag_int)
-            {
-
-                /*
-                [Fri Jul 12 11:52:46.607700 2024] [:error] [pid 85956] 
-                [client 172.16.225.1:51660] [rtime 1720799 secs]
-                [mthd lightbox_helper_by_eVifweb::is_valid_registered_resources_to_load] [lnum 1171]
-                Checking registry for resource load 
-                authorization for, _crnrstn_native_resource_registry[1].
-
-                jony5@localdev:/var/log/apache2$
-
-                */
-
-                $clr_ssl_msg = 'Checking registry for ' . 
-                               'resource load authorization for, ' . 
-                               \strval($tmp_current_name) . 
-                               '[' . 
-                               \strval($set_flag_int) . 
-                               '].';
-                // 5 :: Mon May xxxxxxxxxxxxxxxxxxxxxxxxxxx
-                $msg_token = 'd9c5ca131ab8615a1738c340cf44c4ff' . 
-                             'xxxxxxxxxxxxxxxxxxxxxxxxxxx';
-                $token_generation_date = '2026xxxxxxxxxxxxxxxxxxxxxxxxxxx';
-                $token = array(
-                         'token'                   => $msg_token, 
-                         'token_generation_date'   => $token_generation_date, 
-                         'request_type'            => __METHOD__, 
-                         'code'                    => 200, 
-                         'clr_ssl_msg'             => $clr_ssl_msg);
-                $this->error_log(
-                       $clr_ssl_msg, 
-                       \LOG_NOTICE, 
-                       \E_NOTICE, 
-                       __LINE__, 
-                       __METHOD__, 
-                       __FILE__, 
-                       $token);
-
-                $tmp_valid_resource = true;
-
-                /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                 * Light string 
-                 * data validation. 
-                 *
-                 */
-                if(!is_string($tmp_current_name) && 
-                    !is_numeric($tmp_current_name))
-                {
-
-                    $tmp_err_msg = 'A configuration registry ' . 
-                                   'resource request was ' . 
-                                   'suppressed. The extracted ' . 
-                                   'registry name value, ' . 
-                                   \strval($tmp_current_name) . 
-                                   ' [' . 
-                                   \strval($set_flag_int) . 
-                                   '], was not a proper string. ' . 
-                                   $this->return_PHP_exception_trace_pretty(
-                                          print_r($registry_name, true), 
-                                          'TEXT') . 
-                                   ', was the value that was provided. ' . 
-                                   $this->data_report($registry_name);
-
-                    $tmp_valid_resource = false;
-
-                }else{
-
-                    $tmp_current_name = (string) $tmp_current_name . '';
-
-                    if(\strlen($tmp_current_name) < 1){
-
-                        $tmp_err_msg = 'Data extraction of ' . 
-                                       'resource register name failed. ' . 
-                                        $this->return_PHP_exception_trace_pretty(
-                                               print_r($registry_name, true), 
-                                               'TEXT') .
-                                        ', was the value that was provided. ' . 
-                                        $this->data_report($registry_name);
-
-                        $tmp_valid_resource = false;
-
-                    }
-
-                }
-
-                if(!($tmp_valid_resource !== false)){
-
-                    $clr_ssl_msg = $tmp_err_msg;
-                    // 5 :: Mon May xxxxxxxxxxxxxxxxxxxxxxxxxxx
-                    $msg_token = 'd9c5ca131ab8615a1738c340cf44c4ff' . 
-                                 'xxxxxxxxxxxxxxxxxxxxxxxxxxx';
-                    $token_generation_date = '2026xxxxxxxxxxxxxxxxxxxxxxxxxxx';
-                    $token = array(
-                             'token'                   => $msg_token, 
-                             'token_generation_date'   => $token_generation_date, 
-                             'request_type'            => __METHOD__, 
-                             'code'                    => 200, 
-                             'clr_ssl_msg'             => $clr_ssl_msg);
-                    $this->error_log(
-                           $clr_ssl_msg, 
-                           \LOG_NOTICE, 
-                           \E_NOTICE, 
-                           __LINE__, 
-                           __METHOD__, 
-                           __FILE__, 
-                           $token);
-
-                }else{
-
-                    /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                     * Is the requested resource
-                     * registered with the system?
-                     *
-                     */
-                    if(!($this->ping_registered_resources($tmp_current_name) !== false))
-                    {
-
-                        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                         * The requested resource
-                         * is not registered with
-                         * the system.
-                         *
-                         * Therefore, the requested
-                         * resource is not authorized
-                         * to go to memory.
-                         *
-                         * We will not load any
-                         * PHP file here, friend.
-                         *
-                         * However, system file check
-                         * resources will be given to
-                         * the request sender (for free)
-                         * as a parting gift so that
-                         * they do not have to leave
-                         * with nothing.
-                         *
-                         * 5 :: Friday, July 12, 2024 @ 1303 hrs.
-                         *
-                         */
-                        if(is_string($file_path)){
-
-                            $tmp_err_msg = 'The (invalid file path) ' . 
-                                           'requested resource, ' . 
-                                           $tmp_current_name . 
-                                           ', is not registered with ' . 
-                                           'the system. We will not load any ' . 
-                                           'PHP file here, friend.';
-
-                            if(is_file($file_path)){
-
-                                $tmp_err_msg = 'The (valid file path) ' . 
-                                               'requested resource, ' . 
-                                               $tmp_current_name . 
-                                               ', is not registered with the ' . 
-                                               'system. We will not load any ' . 
-                                               'PHP file here, friend.';
-
-                            }
-
-                        }else{
-
-                            $tmp_err_msg = \strval($tmp_current_name) . 
-                                           ', is not registered with the ' . 
-                                           'system. We will not load any ' . 
-                                           'PHP file here, friend, nor ' . 
-                                           'even could we, with the provided ' . 
-                                           \strval($tmp_current_name) . 
-                                           ' file path ' . 
-                                           'not being recognized as string data. ' . 
-                                           $this->return_PHP_exception_trace_pretty(
-                                                  print_r($file_path, true), 
-                                                  'TEXT') . 
-                                           ', was the file path that was provided. ' . 
-                                           $this->data_report($registry_name);
-
-                        }
-
-                    }else{
-
-                        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                         * The resource is registered
-                         * with the system.
-                         *
-                         * Resources can be released
-                         * in an attempt to load the
-                         * PHP file, now.
-                         *
-                         *
-                         * 5 :: Friday, July 12, 2024 @ 1320 hrs.
-                         *
-                         */
-                        switch($resource_type){
-                            case 'CLASS_DEFINITION':
-
-                                error_log('[lnum ' . 
-                                    __LINE__ . 
-                                    '] register_name[' . 
-                                    $tmp_current_name . 
-                                    '] $resource_type[' . 
-                                    \strval($resource_type) . 
-                                    ']. Success.');
-                                error_log('[lnum ' . 
-                                    __LINE__ . 
-                                    '] load_method[' . 
-                                    $load_method . 
-                                    '] $file_path[' . 
-                                    \strval($file_path) . 
-                                    ']. die();');
-
-                            break;
-                            case 'FUNCTION_DEFINITION':
-
-                                error_log('[lnum ' . 
-                                    __LINE__ . 
-                                    '] register_name[' . 
-                                    $tmp_current_name . 
-                                    '] $resource_type[' . 
-                                    \strval($resource_type) . 
-                                    ']. Success.');
-                                error_log('[lnum ' . 
-                                    __LINE__ . 
-                                    '] load_method[' . 
-                                    $load_method . 
-                                    '] $file_path[' . 
-                                    \strval($file_path) . 
-                                    ']. die();');
-
-                                /*
-                                [Fri Jul 12 14:31:12.244718 2024] [:error] [pid 85958] 
-                                [client 172.16.225.1:52443] [lnum 1338]
-                                register_name[_crnrstn_native_resource_registry]
-                                $resource_type[FUNCTION_DEFINITION]. Success.
-
-                                [Fri Jul 12 14:31:12.244766 2024] [:error] [pid 85958] 
-                                [client 172.16.225.1:52443] [lnum 1339]
-                                load_method[require_once]
-                                $file_path[/var/www/html/lightbox_helper/_lightbox_helper
-                                /_config/_config.resource_registry
-                                /crnrstn.native_resource_registry.function.php]. die();
-                                $file_path[/var/www/html/lightbox_helper/_lightbox_helper
-                                /_config/_config.resource_registry
-                                /crnrstn.native_resource_registry.function.php
-                                $file_path[/var/www/html/lightbox_helper/_lightbox_helper
-                                /_config/_config.resource_registry
-                                /crnrstn.native_resource_registry.function.php
-
-                                */
-
-                                /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                                 * https://www.php.net/manual/en/function.function-exists.php
-                                 * function_exists
-                                 * (PHP 4, PHP 5, PHP 7, PHP 8)
-                                 *
-                                 * function_exists — Return true if the 
-                                 *                   given function has 
-                                 *                   been defined
-                                 *
-                                 * Checks the list of defined functions, 
-                                 * both built-in (internal) and 
-                                 * user-defined, for function. 
-                                 *
-                                 * Returns true if function exists 
-                                 * and is a function, false otherwise.
-                                 *
-                                 *
-                                 * 5 :: Friday, July 12, 2024 @ 1244 hrs.
-                                 *
-                                 */
-                                if(function_exists($tmp_current_name)){
-                                    // 5 :: Friday, July 12, 2024 @ 1246 hrs.
-
-                                    $tmp_err_append = ', is already defined in memory.';
-
-                                    if(isset($this_is_fancy)){
-                                        // 5 :: Friday, July 12, 2024 @ 1246 hrs.
-
-                                        if($this_is_fancy === true){
-
-                                            $tmp_err_append = ', is already defined ' . 
-                                                              'in memory. Thaaaaanks!';
-
-                                        }
-
-                                    }
-
-                                    $tmp_err_msg = 'Resource request ' . 
-                                                   'suppressed. The function, ' .
-                                                   $tmp_current_name . 
-                                                   $tmp_err_append;
-
-                                    $clr_ssl_msg = $tmp_err_msg;
-                                    // 5 :: Mon May xxxxxxxxxxxxxxxxxxxxxxxxxxx
-                                    $msg_token = 'd9c5ca131ab8615a1738c340cf44c4ff' . 
-                                                 'xxxxxxxxxxxxxxxxxxxxxxxxxxx';
-                                    $token_generation_date = '2026xxxxxxxxxxxxxxxxxxxxxxxxxxx';
-                                    $token = array(
-                                             'token'                   => $msg_token, 
-                                             'token_generation_date'   => $token_generation_date, 
-                                             'request_type'            => __METHOD__, 
-                                             'code'                    => 200, 
-                                             'clr_ssl_msg'             => $clr_ssl_msg);
-                                    $this->error_log(
-                                           $clr_ssl_msg, 
-                                           \LOG_NOTICE, 
-                                           \E_NOTICE, 
-                                           __LINE__, 
-                                           __METHOD__, 
-                                           __FILE__, 
-                                           $token);
-
-                                    $tmp_valid_resource = false;
-
-                                }
-
-                                /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                                 * Are we authorized to 
-                                 * load this global function 
-                                 * definition file? 
-                                 *
-                                 */
-                                if($tmp_valid_resource !== false){
-
-                                    /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                                     * Send a "this request 
-                                     * is green lit to 
-                                     * load this function 
-                                     * definition" error_log. 
-                                     *
-                                     */
-                                    $clr_ssl_msg = 'System memory check complete. ' .
-                                                   'Global function definition, ' . 
-                                                   \strval($tmp_current_name) .
-                                                   ', is authorized for memory load.';
-                                    // 5 :: Mon May xxxxxxxxxxxxxxxxxxxxxxxxxxx
-                                    $msg_token = 'd9c5ca131ab8615a1738c340cf44c4ff' . 
-                                                 'xxxxxxxxxxxxxxxxxxxxxxxxxxx';
-                                    $token_generation_date = '2026xxxxxxxxxxxxxxxxxxxxxxxxxxx';
-                                    $token = array(
-                                             'token'                   => $msg_token, 
-                                             'token_generation_date'   => $token_generation_date, 
-                                             'request_type'            => __METHOD__, 
-                                             'code'                    => 200, 
-                                             'clr_ssl_msg'             => $clr_ssl_msg);
-                                    $this->error_log(
-                                           $clr_ssl_msg, 
-                                           \LOG_NOTICE, 
-                                           \E_NOTICE, 
-                                           __LINE__, 
-                                           __METHOD__, 
-                                           __FILE__, 
-                                           $token);
-
-                                }else{
-
-                                    /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                                     * Send a resource load 
-                                     * suppression error_log. 
-                                     *
-                                     *
-                                     * 5 :: Friday, July 12, 2024 @ 1441 hrs.
-                                     *
-                                     */
-                                    $clr_ssl_msg = 'Global function definition ' .
-                                                   \strval($tmp_current_name) . 
-                                                   ' suppressed after system ' . 
-                                                   'memory check completed.';
-                                    // 5 :: Mon May xxxxxxxxxxxxxxxxxxxxxxxxxxx
-                                    $msg_token = 'd9c5ca131ab8615a1738c340cf44c4ff' . 
-                                                 'xxxxxxxxxxxxxxxxxxxxxxxxxxx';
-                                    $token_generation_date = '2026xxxxxxxxxxxxxxxxxxxxxxxxxxx';
-                                    $token = array(
-                                             'token'                   => $msg_token, 
-                                             'token_generation_date'   => $token_generation_date, 
-                                             'request_type'            => __METHOD__, 
-                                             'code'                    => 200, 
-                                             'clr_ssl_msg'             => $clr_ssl_msg);
-                                    $this->error_log(
-                                           $clr_ssl_msg, 
-                                           \LOG_NOTICE, 
-                                           \E_NOTICE, 
-                                           __LINE__, 
-                                           __METHOD__, 
-                                           __FILE__, 
-                                           $token);
-
-                                }
-
-                                return $tmp_valid_resource;
-
-                            break;
-                            default:
-                            case 'RUNTIME_EXECUTABLE':
-
-                                $clr_ssl_msg = 'register_name[' . 
-                                                $tmp_current_name . 
-                                                '] $resource_type[' . 
-                                                \strval($resource_type) . 
-                                                ']. Success. load_method[' . 
-                                                $load_method . 
-                                                '] $file_path[' . 
-                                                \strval($file_path) . 
-                                                '].';
-                                // 5 :: Mon May xxxxxxxxxxxxxxxxxxxxxxxxxxx
-                                $msg_token = 'd9c5ca131ab8615a1738c340cf44c4ff' . 
-                                             'xxxxxxxxxxxxxxxxxxxxxxxxxxx';
-                                $token_generation_date = '2026xxxxxxxxxxxxxxxxxxxxxxxxxxx';
-                                $token = array(
-                                         'token'                   => $msg_token, 
-                                         'token_generation_date'   => $token_generation_date, 
-                                         'request_type'            => __METHOD__, 
-                                         'code'                    => 200, 
-                                         'clr_ssl_msg'             => $clr_ssl_msg);
-                                $this->error_log(
-                                      $clr_ssl_msg, 
-                                      \LOG_NOTICE, 
-                                      \E_NOTICE, 
-                                      __LINE__, 
-                                      __METHOD__, 
-                                      __FILE__, 
-                                      $token);
-
-                            break;
-
-                        }
-
-                    }
-
-                    /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                     * https://www.php.net/manual/en/function.class-exists.php
-                     * class_exists 
-                     * (PHP 4, PHP 5, PHP 7, PHP 8) 
-                     *
-                     * Checks if the class 
-                     * has been defined. 
-                     *
-                     * This function checks 
-                     * whether or not the 
-                     * given class has 
-                     * been defined. 
-                     *
-                     */
-                    if(\class_exists($tmp_current_name)){
-                        // 5 :: Friday, July 12, 2024 @ 1218 hrs.
-
-                        $tmp_err_append = ', is already defined in memory.';
-
-                        if(isset($this_is_fancy))
-                            // 5 :: Friday, July 12, 2024 @ 1222 hrs.
-
-                            if($this_is_fancy === true)
-                                $tmp_err_append = ', is already defined ' . 
-                                                  'in memory. Thaaaaanks!';
-
-                        $clr_ssl_msg = 'Resource request ' . 
-                                       'suppressed. The class, ' . 
-                                       $tmp_current_name . 
-                                       $tmp_err_append;
-                        // 5 :: Mon May xxxxxxxxxxxxxxxxxxxxxxxxxxx
-                        $msg_token = 'd9c5ca131ab8615a1738c340cf44c4ff' . 
-                                     'xxxxxxxxxxxxxxxxxxxxxxxxxxx';
-                        $token_generation_date = '2026xxxxxxxxxxxxxxxxxxxxxxxxxxx';
-                        $token = array(
-                                 'token'                   => $msg_token, 
-                                 'token_generation_date'   => $token_generation_date, 
-                                 'request_type'            => __METHOD__, 
-                                 'code'                    => 200, 
-                                 'clr_ssl_msg'             => $clr_ssl_msg);
-                        $this->error_log(
-                               $clr_ssl_msg, 
-                               \LOG_NOTICE, 
-                               \E_NOTICE, 
-                               __LINE__, 
-                               __METHOD__, 
-                               __FILE__, 
-                               $token);
-
-                        $tmp_valid_resource = false;
-
-                    }else{
-
-                        $clr_ssl_msg = 'System memory check complete. ' .
-                                       'Class, ' . 
-                                       \strval($tmp_current_name) .
-                                       ', is authorized ' . 
-                                       'for memory load.';
-                        // 5 :: Mon May xxxxxxxxxxxxxxxxxxxxxxxxxxx
-                        $msg_token = 'd9c5ca131ab8615a1738c340cf44c4ff' . 
-                                     'xxxxxxxxxxxxxxxxxxxxxxxxxxx';
-                        $token_generation_date = '2026xxxxxxxxxxxxxxxxxxxxxxxxxxx';
-                        $token = array(
-                                 'token'                   => $msg_token, 
-                                 'token_generation_date'   => $token_generation_date, 
-                                 'request_type'            => __METHOD__, 
-                                 'code'                    => 200, 
-                                 'clr_ssl_msg'             => $clr_ssl_msg);
-                        $this->error_log(
-                               $clr_ssl_msg, 
-                               \LOG_NOTICE, 
-                               \E_NOTICE, 
-                               __LINE__, 
-                               __METHOD__, 
-                               __FILE__, 
-                               $token);
-
-                    }
-
-                }
-
-            }
-
-            if($tmp_valid_resource !== false){
-
-                $clr_ssl_msg = 'System memory check complete. ' . 
-                               \strval($tmp_current_name) . 
-                               ', is authorized to load. ' . 
-                               $this->return_PHP_exception_trace_pretty(
-                                      print_r($registry_name, true), 
-                                      'TEXT') . 
-                               ', was the value ' . 
-                               'that was provided. ' . 
-                               $this->data_report($registry_name);
-                // 5 :: Mon May xxxxxxxxxxxxxxxxxxxxxxxxxxx
-                $msg_token = 'd9c5ca131ab8615a1738c340cf44c4ff' . 
-                             'xxxxxxxxxxxxxxxxxxxxxxxxxxx';
-                $token_generation_date = '2026xxxxxxxxxxxxxxxxxxxxxxxxxxx';
-                $token = array(
-                         'token'                   => $msg_token, 
-                         'token_generation_date'   => $token_generation_date, 
-                         'request_type'            => __METHOD__, 
-                         'code'                    => 200, 
-                         'clr_ssl_msg'             => $clr_ssl_msg);
-                $this->error_log(
-                       $clr_ssl_msg, 
-                       \LOG_NOTICE, 
-                       \E_NOTICE, 
-                       __LINE__, 
-                       __METHOD__, 
-                       __FILE__, 
-                       $token);
-
-            }else{
-
-                $clr_ssl_msg = 'System memory check ' . 
-                               'skipped. The extracted ' . 
-                               'register name, (' .
-                               $this->gettype(
-                                      $tmp_current_name, 
-                                      self::$R_data['int_flag']['R_string']) . 
-                               ') ' . \strval($tmp_current_name) . ' [' .
-                               \strval($set_flag_int) . 
-                               '] was not a recognized string. ' .
-                               $this->return_PHP_exception_trace_pretty(
-                                      print_r($registry_name, true), 
-                                      'TEXT') .
-                               ', was the value that was provided. ' . 
-                               $this->data_report($registry_name);
-                // 5 :: Mon May xxxxxxxxxxxxxxxxxxxxxxxxxxx
-                $msg_token = 'd9c5ca131ab8615a1738c340cf44c4ff' . 
-                             'xxxxxxxxxxxxxxxxxxxxxxxxxxx';
-                $token_generation_date = '2026xxxxxxxxxxxxxxxxxxxxxxxxxxx';
-                $token = array(
-                         'token'                   => $msg_token, 
-                         'token_generation_date'   => $token_generation_date, 
-                         'request_type'            => __METHOD__, 
-                         'code'                    => 200, 
-                         'clr_ssl_msg'             => $clr_ssl_msg);
-                $this->error_log(
-                       $clr_ssl_msg, 
-                       \LOG_NOTICE, 
-                       \E_NOTICE, 
-                       __LINE__, 
-                       __METHOD__, 
-                       __FILE__, 
-                       $token);
-
-            }
-
-            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-             * Configuration Management 
-             * by The Lightbox Helper by 
-             * eVifweb® 
-             *
-             * 1 - Answer the question, are we 
-             *     told to load the resource 
-             *     only one time? 
-             *      - Check RESOURCE_TYPE. 
-             *      - If RESOURCE_TYPE = CLASS_DEFINITION 
-             *        or FUNCTION_DEFINITION, only 
-             *        run once. Explicitly. 
-             *          - TODO :: Check to see if The Lightbox Helper 
-             *                    by eVifweb® has already loaded the 
-             *                    configuration resource. 
-             *          - TODO :: Check to see if the server runtime 
-             *                    already registers this resource 
-             *                    as defined in the system. 
-             *      - If RESOURCE_TYPE = RUNTIME_EXECUTABLE should 
-             *        load only one time if the LOAD_METHOD is 
-             *        require_once or include_once. 
-             *          - If LOAD_METHOD = *_once: 
-             *               - TODO :: Check to see if The Lightbox Helper 
-             *                         by eVifweb® has already loaded the 
-             *                         configuration resource. 
-             *               - TODO :: Check to see if the server runtime 
-             *                         already registers this resource 
-             *                         as defined in the system. 
-             *
-             *
-             * 5 :: Thursday, July 11, 2024 @ 0824 hrs.
-             *
-             */
-            $tmp_is_valid = false;
-
-            error_log('[lnum ' . 
-                __LINE__ . 
-                '] [' . 
-                __METHOD__ . 
-                '] Ready. die();');
-            die();
-            switch($resource_type){
-                case 'CLASS_DEFINITION':
-
-                    if($this->is_loaded_config_resource('framework_runtime_check') !== false)
-                    {
-
-                        //self::$registered_resources_loaded_ARRAY;
-                        return false;
-
-                    }
-
-                    //if(){
-
-                    if($this->is_loaded_config_resource('framework_session_check') !== false)
-                    {
-
-                        //self::$registered_resources_loaded_ARRAY;
-                        return false;
-
-                    }
-
-                    //}
-
-                break;
-                case 'FUNCTION_DEFINITION':
-
-
-                break;
-                case 'RUNTIME_EXECUTABLE':
-                default:
-
-
-                break;
-                case 'SOAP_ENDPOINT':
-
-
-                break;
-
-            }
-
-            if(isset(self::$object_boot_ARRAY)){
-
-                if(isset(self::$object_boot_ARRAY['boot_resources'][0][$registry_name])){
-
-                    $tmp_is_valid = true;
-
-                }
-
-            }
-
-            error_log('[lnum ' . 
-                __LINE__ . 
-                '] [' . 
-                __METHOD__ . 
-                '] $registry_name[' . 
-                print_r($registry_name, true) .
-                ']. $file_path[' . 
-                print_r($file_path, true) . 
-                ']. $load_method[' . 
-                print_r($load_method, true) .
-                ']. $resource_type[' . 
-                print_r($resource_type, true) . 
-                ']. ');
-
-            error_log('[lnum ' . 
-                __LINE__ . '] [' . 
-                __METHOD__ .
-                '] Start configuration ' . 
-                'loading construct unit ' . 
-                'test. resource_type[' .
-                \strval($resource_type) . 
-                ']. ');
-
-            /*
-            [Thu Jul 11 02:58:09.320485 2024] [:error] [pid 72513] 
-            [client 172.16.225.1:65303] [lnum 1099]
-            [lightbox_helper_by_eVifweb::is_valid_registered_resources_to_load]
-            $registry_name[Array\n(\n
-                [_lightbox_helper_load_resource_copy] => 1\n)\n].
-
-            $file_path[/var/www/html/lightbox_helper/_lightbox_helper
-            /_config/config.lightbox_helper
-            /lightbox_helper.settings.function.php].
-
-            $load_method[require].
-
-            $resource_type[FUNCTION_DEFINITION].
-
-            [Thu Jul 11 02:58:09.320653 2024] [:error] [pid 72513] 
-            [client 172.16.225.1:65303] [lnum 1103]
-            [lightbox_helper_by_eVifweb::is_valid_registered_resources_to_load] 
-            Start configuration loading construct unit test.
-            resource_type[FUNCTION_DEFINITION].
-            jony5@localdev:/var/log/apache2$
-
-            [Thu Jul 11 06:40:00.133021 2024] [:error] [pid 80553] 
-            [client 172.16.225.1:49539] [lnum 1117]
-            [lightbox_helper_by_eVifweb::is_valid_registered_resources_to_load]
-            $registry_name[Array\n(\n
-                [_lightbox_helper_load_resource_copy] => 1\n)\n].
-                $file_path[/var/www/html/lightbox_helper/_lightbox_helper
-                /_config/config.lightbox_helper
-                /lightbox_helper.settings.function.php].
-                $load_method[require].
-                $resource_type[FUNCTION_DEFINITION].
-
-            [Thu Jul 11 06:40:00.133169 2024] [:error] [pid 80553] 
-            [client 172.16.225.1:49539] [lnum 1121]
-            [lightbox_helper_by_eVifweb::is_valid_registered_resources_to_load]
-            Start configuration loading construct unit test.
-            resource_type[FUNCTION_DEFINITION].
-
-            [Thu Jul 11 06:40:00.133184 2024] [:error] [pid 80553] 
-            [client 172.16.225.1:49539] [lnum 1139]
-            [lightbox_helper_by_eVifweb::is_valid_registered_resources_to_load] die();
-            jony5@localdev:/var/log/apache2$
-
-            */
-
-            error_log('[lnum ' . 
-                __LINE__ . 
-                '] [' . __METHOD__ .
-                '] die();');
-
-            die();
-            return true;
-
-        }catch(\Exception $e){
-
-            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-             * Exception handling performed 
-             * by the Logging Services Layer 
-             * of the CRNRSTN :: Lightsaber 
-             * RoCEv2 SOAP Services 
-             * Layer (CLR-SSL). 
-             *
-             * Allow the CLR-SSL to handle 
-             * this exception per the 
-             * configured logging profile of 
-             * the running application on 
-             * this server. 
-             *
-             *
-             * 5
-             *
-             * Sunday, June 30, 2024 @ 1517 hrs.
-             * Last Modified: Friday, February 27, 2026 @ 0233 hrs.
-             *
-             */
-            $this->catch_exception(
-                   $e, 
-                   \LOG_ERR, 
-                   __METHOD__, 
-                   __NAMESPACE__);
-
-        }
-
-    }
-
-    /**
-     * R :: Content pending. 
-     *
-     * @param
-     * @param
-     * @param
-     * @param
-     * @return
-     * @access public
-     *
-     */
-    function read_registered_resource(
-             $registry_name, 
-             $attribute = NULL, 
-             $file_path = NULL, 
-             $index = NULL)
-    {
-        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-         * Edit: This method, read_registered_resource(), 
-         *       was taken from the Lightbox Helper by eVifweb® 
-         *       on Wednesday, October 29, 2025 @ 0742 hrs. 
-         *       5 :: Saturday, November 1, 2025 @ 2025 hrs.
-         *
-         */
-
-        try{
-
-            $tmp_valid_resource = true;
-
-            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-             * Light string 
-             * data validation. 
-             *
-             */
-            if(!is_string($registry_name) && 
-                !is_numeric($registry_name))
-            {
-
-                $tmp_err_msg = 'Error accessing resource ' . 
-                               'meta. The provided ' . 
-                               'registry name value, ' . 
-                               \strval($registry_name) . 
-                               ', was not a proper string. ' . 
-                               $this->return_PHP_exception_trace_pretty(
-                                      \print_r($registry_name, true), 
-                                      'TEXT') . 
-                               ', was the value that ' . 
-                               'was provided. ' . 
-                               $this->data_report($registry_name);
-
-                $tmp_valid_resource = false;
-
-            }else{
-
-                $registry_name = (string) $registry_name . '';
-
-                if(\strlen($registry_name) < 1){
-
-                    $tmp_err_msg = 'Empty register_name ' . 
-                                   'provided. Cannot return ' . 
-                                   'resource meta. ' . 
-                                   $this->data_report($registry_name);
-
-                    $tmp_valid_resource = false;
-
-                }
-
-            }
-
-            if(!($tmp_valid_resource !== false)){
-
-                $clr_ssl_msg = $tmp_err_msg;
-                // 5 :: Mon May xxxxxxxxxxxxxxxxxxxxxxxxxxx
-                $msg_token = 'd9c5ca131ab8615a1738c340cf44c4ff' . 
-                             'xxxxxxxxxxxxxxxxxxxxxxxxxxx';
-                $token_generation_date = '2026xxxxxxxxxxxxxxxxxxxxxxxxxxx';
-                $token = array(
-                         'token'                   => $msg_token, 
-                         'token_generation_date'   => $token_generation_date, 
-                         'request_type'            => __METHOD__, 
-                         'code'                    => 200, 
-                         'clr_ssl_msg'             => $clr_ssl_msg);
-                $this->error_log(
-                       $clr_ssl_msg, 
-                       \LOG_NOTICE, 
-                       \E_NOTICE, 
-                       __LINE__, 
-                       __METHOD__, 
-                       __FILE__, 
-                       $token);
-
-                return '';
-
-            }else{
-
-                /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                 * Is this a request for an 
-                 * internally or externally 
-                 * registered configuration 
-                 * system resource? 
-                 *
-                 * Let us check with the 
-                 * system resource id array 
-                 * for a quick internal lookup. 
-                 *
-                 *
-                 * 5 :: Thursday, July 4, 2024 @ 0850 hrs.
-                 *
-                 */
-                if($this->ping_registered_resources($registry_name) !== false){
-
-                    /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                     * Initialize a 
-                     * resource request. 
-                     *
-                     */
-                    $this->new_registered_resource_request(
-                           $registry_name, 
-                           $attribute, 
-                           $file_path, 
-                           $index);
-
-                    error_log('[lnum ' . 
-                        __LINE__ . '] [' . 
-                        __METHOD__ . 
-                        '] name[' .
-                        $registry_name . 
-                        ']. attribute[' . 
-                        $attribute . 
-                        ']. filepath[' . 
-                        $file_path . 
-                        ']. index[' .
-                        $index . '].');
-
-                    /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                     * This is a 
-                     * system recognized 
-                     * configuration resource. 
-                     *
-                     */
-                    return _lightbox_helper_by_eVifweb_settings(
-                           'registered_resources_meta_ARRAY', 
-                           $this);
-
-                }
-
-                /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                 * Begin the extraction 
-                 * process to retrieve 
-                 * the requested 
-                 * configuration meta 
-                 * data for an 
-                 * externally registered 
-                 * configuration resource. 
-                 *
-                 *
-                 * 5 :: Thursday, July 4, 2024 @ 1143 hrs.
-                 *
-                 */
-                $tmp_index = 0;
-                if(isset($index)){
-
-                    $tmp_index = (int) $index * 1;
-
-                }
-
-                $tmp_attribute_uppercase = strtoupper($attribute);
-                switch($tmp_attribute_uppercase){
-                    case 'MEMORY_POINTER':
-                    case 'REGISTER_NAME':
-                    case 'EXTENDS_CLASS':
-                    case 'REQUIRED_RESOURCES':
-                    case 'TITLE_HTML':
-                    case 'TITLE_TEXT':
-                    case 'is_active':
-                    case 'LOAD_CONTROL_PROFILE':
-                    case 'LOAD_METHOD':
-                    case 'RESOURCE_TYPE':
-                    case 'SOFTWARE_VERSION':
-                    case 'FILE_PATH':
-                    case 'URL':
-                    case 'CONSTRUCTOR_FUNCTION_HTML':
-                    case 'CONSTRUCTOR_FUNCTION_TEXT':
-                    case 'DESCRIPTION_HTML':
-                    case 'DESCRIPTION_TEXT':
-                    case 'PREVIEW_RESOURCE_HTML':
-                    case 'PREVIEW_RESOURCE_TEXT':
-                    case 'AUTHOR_CONTRIBUTORS_HTML':
-                    case 'AUTHOR_CONTRIBUTORS_TEXT':
-                    case 'COMPANY_NAME_HTML':
-                    case 'COMPANY_NAME_TEXT':
-                    case 'LICENSE_NAME':
-                    case 'LICENSE_URL':
-                    case 'REMOVED_PHP_VERSION':
-                    case 'DEPRECATED_PHP_VERSION':
-                    case 'SUPPORTED_PHP_VERSION':
-                    case 'DATEMODIFIED':
-                    case 'DATECREATED':
-
-                        if(isset($file_path)){
-
-                            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                             * Is the registered 
-                             * configuration 
-                             * resource meta 
-                             * array initialized? 
-                             *
-                             */
-                            if(isset(self::$reg_res_master_ARRAY)){
-
-                                /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                                 * Is the application 
-                                 * resource initialized 
-                                 * by the provided 
-                                 * register name? 
-                                 *
-                                 */
-                                if(isset(self::$reg_res_master_ARRAY[$registry_name])){
-
-                                    if(isset(self::$reg_res_master_ARRAY[$registry_name][$file_path])){
-
-                                        if(isset(self::$reg_res_master_ARRAY[$registry_name][$file_path][$tmp_attribute_uppercase])){
-
-                                            if(isset(self::$reg_res_master_ARRAY[$registry_name][$file_path][$tmp_attribute_uppercase][$tmp_index])){
-
-                                                /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                                                 * Return the stored 
-                                                 * value for this 
-                                                 * registered configuration 
-                                                 * resource attribute. 
-                                                 *
-                                                 */
-                                                return self::$reg_res_master_ARRAY[$registry_name][$file_path][$tmp_attribute_uppercase][$tmp_index];
-
-                                            }
-
-                                        }else{
-
-                                            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                                             * There is no 
-                                             * data here 
-                                             * to return. 
-                                             *
-                                             */
-                                            return '';
-
-                                        }
-
-                                    }else{
-
-                                        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                                         * We have file 
-                                         * path data, but 
-                                         * the path is is 
-                                         * unknown/new...pursuant 
-                                         * to this registered 
-                                         * resource name. 
-                                         *
-                                         */
-                                        $tmp_reg_path_cnt = count(self::$reg_res_master_ARRAY[$registry_name]);
-                                        if($tmp_reg_path_cnt > 1){
-
-                                            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                                             * Because the resource file 
-                                             * $file_path is used as the 
-                                             * second dimension in a 
-                                             * multi-dimensional 
-                                             * architecture, we would really 
-                                             * need a third data point 
-                                             * (dimension) here, if we 
-                                             * ever should decide that we 
-                                             * want to be able to modify 
-                                             * this particular system 
-                                             * resource meta data. 
-                                             *
-                                             * With n+1, and only two 
-                                             * (2) dimensions, we don't 
-                                             * know what $file_path resource 
-                                             * to update...if we want to 
-                                             * change $file_path right now. 
-                                             *
-                                             *
-                                             * 5 :: Wednesday, July 3, 2024 @ 1926 hrs.
-                                             *
-                                             * HOOOSTON, VE HAFF PROBLEM!
-                                             * https://www.wired.com/2011/04/alt-text-spacecraft/
-                                             *
-                                             */
-                                            throw new \Exception('The requested ' . 
-                                                \strval($registry_name) . 
-                                                ' configuration resource meta, ' . 
-                                                $attribute . 
-                                                ', cannot be returned because ' . 
-                                                'the provided file path [' . 
-                                                $file_path . 
-                                                '] does not match with the ' . 
-                                                'registered system resource.');
-
-                                        }
-
-                                        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                                         * Return the meta data 
-                                         * for this registered 
-                                         * configuration resource. 
-                                         *
-                                         */
-                                        foreach(self::$reg_res_master_ARRAY[$registry_name] as 
-                                            $tmp_register_filepath => $tmp_chunkARRAY0)
-                                        {
-
-                                            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                                             * Return the first 
-                                             * stored value for the 
-                                             * registered configuration 
-                                             * resource attribute. 
-                                             *
-                                             */
-                                            return self::$reg_res_master_ARRAY[$registry_name][$tmp_register_filepath][$tmp_attribute_uppercase][$tmp_index];
-
-                                        }
-
-                                    }
-
-                                }else{
-
-                                    /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                                     * HOOOSTON, VE HAFF PROBLEM!
-                                     * https://www.wired.com/2011/04/alt-text-spacecraft/
-                                     *
-                                     */
-                                    throw new \Exception('The registered system resource, ' .
-                                        \strval($registry_name) . 
-                                        ', could not be found.');
-
-                                }
-
-                            }else{
-
-                                /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                                 * HOOOSTON, VE HAFF PROBLEM!
-                                 * https://www.wired.com/2011/04/alt-text-spacecraft/
-                                 *
-                                 */
-                                throw new \Exception('An unknown system resource, ' .
-                                    $registry_name . 
-                                    ', was received. There are no ' .
-                                    'registered system ' . 
-                                    'resources in memory.');
-
-                            }
-
-                        }else{
-
-                            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                             * Is the application resource 
-                             * initialized by the provided 
-                             * register name? 
-                             *
-                             * No filepath was provided, so 
-                             * there should only be one (1) 
-                             * resource registered by 
-                             * this name. 
-                             *
-                             */
-                            if(isset(self::$reg_res_master_ARRAY[$registry_name])){
-
-                                $tmp_reg_path_cnt = count(self::$reg_res_master_ARRAY[$registry_name]);
-                                if($tmp_reg_path_cnt > 1){
-
-                                    /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                                     * With n+1, we don't know what 
-                                     * $file_path resource to update. 
-                                     *
-                                     *
-                                     * 5 :: Wednesday, July 3, 2024 @ 2002 hrs.
-                                     *
-                                     * HOOOSTON, VE HAFF PROBLEM!
-                                     * https://www.wired.com/2011/04/alt-text-spacecraft/
-                                     *
-                                     */
-                                    throw new \Exception('The registered system resource, ' .
-                                        \strval($registry_name) . 
-                                        ', could not receive ' .
-                                        $tmp_attribute_uppercase . 
-                                        ' updates because there are ' .
-                                        $tmp_reg_path_cnt . 
-                                        ' different choices in memory, and ' .
-                                        'there is no clear winner.');
-
-                                }
-
-                                /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                                 * Return the meta
-                                 * for this registered
-                                 * configuration resource.
-                                 *
-                                 * For this loop, there
-                                 * should only be one.
-                                 *
-                                 */
-                                foreach(self::$reg_res_master_ARRAY[$registry_name] as 
-                                    $tmp_register_filepath => $tmp_chunkARRAY0)
-                                {
-
-                                    if(isset(self::$reg_res_master_ARRAY[$registry_name][$tmp_register_filepath][$tmp_attribute_uppercase][$tmp_index])){
-
-                                        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                                         * Return the stored 
-                                         * value for this 
-                                         * registered 
-                                         * configuration 
-                                         * resource attribute. 
-                                         *
-                                         */
-                                        return self::$reg_res_master_ARRAY[$registry_name][$tmp_register_filepath][$tmp_attribute_uppercase][$tmp_index];
-
-                                    }else{
-
-                                        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                                         * HOOOSTON, VE HAFF PROBLEM!
-                                         * https://www.wired.com/2011/04/alt-text-spacecraft/
-                                         *
-                                         */
-                                        throw new \Exception('No ' . 
-                                            \strval($attribute) . 
-                                            ' data at index ' .
-                                            $tmp_index . 
-                                            ' could be found for the ' . 
-                                            'registered system resource, ' .
-                                            $registry_name . 
-                                            '. There are ' .
-                                            count(self::$reg_res_master_ARRAY[$registry_name][$tmp_register_filepath][$tmp_attribute_uppercase]) .
-                                            ' items.');
-
-                                    }
-
-                                }
-
-                            }else{
-
-                                /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                                 * HOOOSTON, VE HAFF PROBLEM!
-                                 * https://www.wired.com/2011/04/alt-text-spacecraft/
-                                 *
-                                 */
-                                throw new \Exception('An unknown system resource, ' .
-                                    $registry_name . 
-                                    ', was received. There are zero (0) ' .
-                                    'registered system resources in memory.');
-
-                            }
-
-                        }
-
-                    break;
-                    default:
-
-                        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                         * HOOOSTON, VE HAFF PROBLEM!
-                         * https://www.wired.com/2011/04/alt-text-spacecraft/
-                         *
-                         */
-                        throw new \Exception('An unknown system ' . 
-                            'resource attribute, ' .
-                            $attribute . 
-                            ', was received. There is ' . 
-                            'no registered ' .
-                            'resource attribute by that ' . 
-                            'name in the system or read ' .
-                            'access permissions were not ' .
-                            'granted to the request.');
-
-                    break;
-
-                }
-
-            }
-
-        }catch(\Exception $e){
-
-            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-             * Exception handling performed 
-             * by the Logging Services Layer 
-             * of the CRNRSTN :: Lightsaber 
-             * RoCEv2 SOAP Services 
-             * Layer (CLR-SSL). 
-             *
-             * Allow the CLR-SSL to handle 
-             * this exception per the 
-             * configured logging profile of 
-             * the running application on 
-             * this server. 
-             *
-             *
-             * 5
-             *
-             * Sunday, June 30, 2024 @ 1517 hrs.
-             * Last Modified: Friday, February 27, 2026 @ 0233 hrs.
-             *
-             */
-            $this->catch_exception(
-                   $e, 
-                   \LOG_ERR, 
-                   __METHOD__, 
-                   __NAMESPACE__);
-
-        }
-
-    }
-
-    /**
-     * R :: Content pending. 
-     *
-     * @param
-     * @param
-     * @param
-     * @param
-     * @param
-     * @return
-     * @access public
-     *
-     */
-    function update_registered_resource(
-             $registry_name, 
-             $attribute, 
-             $value = NULL, 
-             $file_path = NULL, 
-             $index = NULL)
-    {
-        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-         * Edit: This method, update_registered_resource(), 
-         *       was taken from the Lightbox Helper by eVifweb® 
-         *       on Wednesday, October 29, 2025 @ 0742 hrs. 
-         *       5 :: Saturday, November 1, 2025 @ 2025 hrs.
-         *
-         */
-
-        try{
-
-            /*
-            self::$registered_resources_queued_ARRAY[$queue_mem_pointer][]                = $registry_name;
-            self::$reg_res_master_ARRAY[$registry_name][$file_path]['MEMORY_POINTER'][]   = $queue_mem_pointer;
-            self::$reg_res_master_ARRAY[$registry_name][$file_path]['REGISTER_NAME'][]    = $registry_name;
-            self::$reg_res_master_ARRAY[$registry_name][$file_path]['FILE_PATH'][]        = $file_path;
-            self::$reg_res_master_ARRAY[$registry_name][$file_path]['TITLE_HTML'][]       = $title_HTML;
-            self::$reg_res_master_ARRAY[$registry_name][$file_path]['TITLE_TEXT'][]       = $title_TEXT;
-            self::$reg_res_master_ARRAY[$registry_name][$file_path]['DESCRIPTION_HTML'][] = $description_HTML;
-            self::$reg_res_master_ARRAY[$registry_name][$file_path]['DESCRIPTION_TEXT'][] = $description_TEXT;
-            self::$reg_res_master_ARRAY[$registry_name][$tmp_register_filepath]['LASTMODIFIED'][$tmp_index] = $this->return_micro_time();
-            self::$reg_res_master_ARRAY[$registry_name][$tmp_register_filepath]['DATECREATED'][$tmp_index] = $this->return_micro_time();
-
-            */
-
-            $tmp_index = 0;
-            if(isset($index)){
-
-                $tmp_index = (int) $index * 1;
-
-            }
-
-            $tmp_attribute_uppercase = strtoupper($attribute);
-            switch($tmp_attribute_uppercase){
-                case 'LOAD_CONTROL_PROFILE':
-
-                    switch($value){
-                        case 'R_load_1_to_1_session':
-                            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                             * @define('CRNRSTN_LOAD_1_TO_1_SESSION', (int) 9878);
-                             * 5 :: Thursday, July 11, 2024 @ 0938 hrs.
-                             *
-                             */
-
-                        break;
-                        case 'R_load_on_ttl_expire':
-                            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                             * @define('CRNRSTN_LOAD_ON_TTL_EXPIRE', (int) 9879);
-                             * 5 :: Thursday, July 11, 2024 @ 0937 hrs.
-                             *
-                             */
-
-                        break;
-                        case 'R_load_1_to_1_request':
-                            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                             * @define('CRNRSTN_LOAD_1_TO_1_REQUEST', (int) 9877);
-                             * 5 :: Thursday, July 11, 2024 @ 0937 hrs.
-                             *
-                             */
-
-                        break;
-                        case 'R_load_many_to_1_request':
-                            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                             * @define('CRNRSTN_LOAD_MANY_TO_1_REQUEST', (int) 9876);
-                             * 5 :: Wednesday, April 8, 2026 @ 1820 hrs.
-                             *
-                             */
-
-                        break;
-                        default:
-
-                            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                             * It would certainly appear 
-                             * that this is not a valid 
-                             * number for the 
-                             * requested operation. 
-                             *
-                             * We shall run a genuinely 
-                             * invalid calculation and 
-                             * use the system error that 
-                             * is generated to clearly 
-                             * communicate that the input 
-                             * datum is an "invalid number". 
-                             *
-                             * This may be the only way 
-                             * that an application which 
-                             * absolutely loves numbers as 
-                             * much as the CRNRSTN :: 
-                             * Lightsaber RoCEv2 SOAP 
-                             * Services Layer (CLR-SSL) 
-                             * loves numbers would be able 
-                             * to produce a respectable 
-                             * error message on this, the 
-                             * subject matter. 
-                             * 
-                             * And the CLR-SSL has really 
-                             * been loving the numbers 
-                             * lately, man. We happily pay 
-                             * the price ($$$) of compute 
-                             * to acquire an authentic NAN 
-                             * (not a number), real bad data. 
-                             *
-                             * We buy a properly shit value 
-                             * that can be consistently 
-                             * and reliably returned with 
-                             * confidence by the CLR-SSL. 
-                             *
-                             * And all this...even in the 
-                             * midst of "these economic 
-                             * times", at that! 
-                             *
-                             * CRNRSTN :: <3's... 
-                             * ...(int) CRNRSTN_INTEGER 4 LIFE! 
-                             *
-                             *
-                             * 5 :: Monday, December 4, 2023 @ 1117 hrs.
-                             * Last Modified: Friday, February 27, 2026 @ 0151 hrs.
-                             *
-                             * See, https://www.php.net/manual/en/function.is-nan.php
-                             *
-                             */
-                            $tmp_int = sqrt(-1);
-
-                            $tmp_err_str = 'A configuration ' . 
-                                           'update has failed. The ' . 
-                                           'Lightbox Helper by eVifweb® ' .
-                                           'is unable to identify the ' . 
-                                           'provided configuration load ' . 
-                                           'control profile integer, (' . 
-                                           $this->gettype($tmp_int) . 
-                                           ') ' . \strval($tmp_int) . 
-                                           '. ' . \strval($value) . 
-                                           ', was the value provided. ' . 
-                                           $this->data_report($value);
-
-                            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                             * HOOOSTON, VE HAFF PROBLEM!
-                             * https://www.wired.com/2011/04/alt-text-spacecraft/
-                             *
-                             */
-                            throw new \Exception($tmp_err_str);
-
-                        break;
-
-                    }
-
-
-                break;
-                case 'EXTENDS_CLASS':
-                case 'REQUIRED_RESOURCES':
-                case 'TITLE_HTML':
-                case 'TITLE_TEXT':
-                case 'is_active':
-                case 'LOAD_METHOD':
-                case 'RESOURCE_TYPE':
-                case 'SOFTWARE_VERSION':
-                case 'FILE_PATH':
-                case 'URL':
-                case 'CONSTRUCTOR_FUNCTION_HTML':
-                case 'CONSTRUCTOR_FUNCTION_TEXT':
-                case 'DESCRIPTION_HTML':
-                case 'DESCRIPTION_TEXT':
-                case 'PREVIEW_RESOURCE_HTML':
-                case 'PREVIEW_RESOURCE_TEXT':
-                case 'AUTHOR_CONTRIBUTORS_HTML':
-                case 'AUTHOR_CONTRIBUTORS_TEXT':
-                case 'COMPANY_NAME_HTML':
-                case 'COMPANY_NAME_TEXT':
-                case 'LICENSE_NAME':
-                case 'LICENSE_URL':
-                case 'REMOVED_PHP_VERSION':
-                case 'DEPRECATED_PHP_VERSION':
-                case 'SUPPORTED_PHP_VERSION':
-                case 'DATEMODIFIED':
-
-                    if(isset($file_path)){
-
-                        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                         * Is the registered 
-                         * configuration resource 
-                         * meta array initialized? 
-                         *
-                         */
-                        if(isset(self::$reg_res_master_ARRAY)){
-
-                            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                             * Is the application 
-                             * resource initialized 
-                             * by the provided 
-                             * register name? 
-                             *
-                             */
-                            if(isset(self::$reg_res_master_ARRAY[$registry_name])){
-
-                                if(isset(self::$reg_res_master_ARRAY[$registry_name][$file_path])){
-
-                                    /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                                     * Update the stored 
-                                     * value for this 
-                                     * registered configuration 
-                                     * resource attribute. 
-                                     *
-                                     */
-                                    self::$reg_res_master_ARRAY[$registry_name][$file_path][$tmp_attribute_uppercase][$tmp_index] = $value;
-
-                                }else{
-
-                                    /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                                     * We have filepath 
-                                     * data, but the path is 
-                                     * is unknown/new...pursuant 
-                                     * to this registered 
-                                     * resource name. 
-                                     *
-                                     * Is this a request to 
-                                     * modify a registered 
-                                     * resource's file path? 
-                                     *
-                                     */
-                                    if($tmp_attribute_uppercase == 'FILE_PATH'){
-
-                                        $tmp_reg_path_cnt = count(self::$reg_res_master_ARRAY[$registry_name]);
-                                        if($tmp_reg_path_cnt > 1){
-
-                                            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                                             * Because the resource 
-                                             * file path is used as 
-                                             * the second dimension 
-                                             * in a multi-dimensional 
-                                             * architecture, we really 
-                                             * need a third data point 
-                                             * here...to change it. 
-                                             *
-                                             * with n+1, we don't know 
-                                             * what file_path resource 
-                                             * to update. 
-                                             *
-                                             *
-                                             * 5 :: Wednesday, July 3, 2024 @ 1926 hrs.
-                                             *
-                                             * HOOOSTON, VE HAFF PROBLEM!
-                                             * https://www.wired.com/2011/04/alt-text-spacecraft/
-                                             *
-                                             */
-                                            throw new \Exception('A configuration update ' . 
-                                                'has failed. The registered ' . 
-                                                'system resource, ' . 
-                                                \strval($registry_name) . 
-                                                ', could not ' . 
-                                                'receive ' . 
-                                                $tmp_attribute_uppercase . 
-                                                ' updates because there are ' . 
-                                                $tmp_reg_path_cnt . 
-                                                ' different choices in memory, and ' . 
-                                                'there is no clear winner.');
-
-                                        }
-
-                                        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                                         * Update the file path 
-                                         * for this registered 
-                                         * configuration resource. 
-                                         *
-                                         * The array index pointer 
-                                         * and the data value will 
-                                         * now be different. 
-                                         *
-                                         */
-                                        foreach(self::$reg_res_master_ARRAY[$registry_name] as 
-                                            $tmp_register_filepath => $tmp_chunkARRAY0)
-                                        {
-
-                                            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                                             * Update the stored value for 
-                                             * this registered configuration 
-                                             * resource attribute. 
-                                             *
-                                             */
-                                            self::$reg_res_master_ARRAY[$registry_name][$tmp_register_filepath][$tmp_attribute_uppercase][$tmp_index] = $value;
-
-                                            break 1;
-
-                                        }
-
-                                    }else{
-
-                                        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                                         * HOOOSTON, VE HAFF PROBLEM!
-                                         * https://www.wired.com/2011/04/alt-text-spacecraft/
-                                         *
-                                         */
-                                        throw new \Exception('A configuration ' . 
-                                            'update has failed. ' . 
-                                            'The registered system resource, ' . 
-                                            \strval($registry_name) . 
-                                            ', could not be found or the ' . 
-                                            'request did not have adequate ' . 
-                                            'read permissions.');
-
-                                    }
-
-                                }
-
-                            }else{
-
-                                /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                                 * HOOOSTON, VE HAFF PROBLEM!
-                                 * https://www.wired.com/2011/04/alt-text-spacecraft/
-                                 *
-                                 */
-                                throw new \Exception('A configuration ' . 
-                                    'update has failed. ' . 
-                                    'The registered system resource, ' . 
-                                    \strval($registry_name) . 
-                                    ', could not be found or the ' . 
-                                    'request did not have adequate ' . 
-                                    'read permissions.');
-
-                            }
-
-                        }else{
-
-                            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                             * HOOOSTON, VE HAFF PROBLEM!
-                             * https://www.wired.com/2011/04/alt-text-spacecraft/
-                             *
-                             */
-                            throw new \Exception('A configuration ' . 
-                                'update has failed. ' .
-                                'An unknown system resource, ' .
-                                $registry_name . 
-                                ', was received. There are zero (0) ' .
-                                'registered system resources by ' .
-                                'that name in memory or the request ' .
-                                'did not have adequate ' .
-                                'read permissions.');
-
-                        }
-
-                    }else{
-
-                        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                         * Is the application resource
-                         * initialized by the provided
-                         * register name?
-                         *
-                         * No filepath was provided, so
-                         * there should only be one (1)
-                         * resource registered by
-                         * this name. 
-                         *
-                         */
-                        if(isset(self::$reg_res_master_ARRAY[$registry_name])){
-
-                            $tmp_reg_path_cnt = count(self::$reg_res_master_ARRAY[$registry_name]);
-                            if($tmp_reg_path_cnt > 1){
-
-                                /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                                 * With n+1, we don't know what 
-                                 * file_path resource to update. 
-                                 *
-                                 *
-                                 * 5
-                                 *
-                                 * Wednesday, July 3, 2024 @ 2002 hrs.
-                                 *
-                                 * HOOOSTON, VE HAFF PROBLEM!
-                                 * https://www.wired.com/2011/04/alt-text-spacecraft/
-                                 *
-                                 */
-                                throw new \Exception('A configuration update has failed. ' .
-                                    'The registered system resource, ' .
-                                    \strval($registry_name) . 
-                                    ', could not receive ' .
-                                    $tmp_attribute_uppercase . 
-                                    ' updates because there are ' .
-                                    $tmp_reg_path_cnt . 
-                                    ' different choices in memory, ' .
-                                    'and there is no clear winner.');
-
-                            }
-
-                            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                             * Update the meta
-                             * for this registered
-                             * configuration resource.
-                             *
-                             * For this loop, there
-                             * should only ever be one 
-                             * go at it. Hence the 
-                             * break 1.
-                             *
-                             *
-                             * 5
-                             *
-                             * Wednesday, July 3, 2024 @ 2002 hrs.
-                             * Last Modified: Sunday, February 8, 2026 @ 0847 hrs.
-                             *
-                             */
-                            foreach(self::$reg_res_master_ARRAY[$registry_name] as 
-                                $tmp_register_filepath => $tmp_chunkARRAY0)
-                            {
-
-                                /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                                 * Update the stored 
-                                 * value for this 
-                                 * registered configuration 
-                                 * resource attribute. 
-                                 *
-                                 */
-                                self::$reg_res_master_ARRAY[$registry_name][$tmp_register_filepath][$tmp_attribute_uppercase][$tmp_index] = $value;
-                                self::$reg_res_master_ARRAY[$registry_name][$tmp_register_filepath]['LASTMODIFIED'][$tmp_index] = $this->return_micro_time();
-
-                                break 1;
-
-                            }
-
-                        }else{
-
-                            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                             * HOOOSTON, VE HAFF PROBLEM!
-                             * https://www.wired.com/2011/04/alt-text-spacecraft/
-                             *
-                             */
-                            throw new \Exception('A configuration ' . 
-                                'update has failed. ' . 
-                                'An unknown system resource, ' . 
-                                $registry_name . ', was received. ' . 
-                                'There are no registered ' . 
-                                'system resources by ' . 
-                                'that name in memory.');
-
-                        }
-
-                    }
-
-                break;
-                default:
-
-                    /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                     * HOOOSTON, VE HAFF PROBLEM!
-                     * https://www.wired.com/2011/04/alt-text-spacecraft/
-                     *
-                     */
-                    throw new \Exception('A configuration ' . 
-                        'update has failed. An ' . 
-                        'unknown system ' . 
-                        'resource attribute, ' .
-                        $attribute . 
-                        ', was received. There are ' . 
-                        'no resource attributes ' .
-                        'by that name registered ' . 
-                        'in the system or the request ' . 
-                        'does not have adequate ' . 
-                        'read permissions.');
-
-                break;
-
-            }
-
-        }catch(\Exception $e){
-
-            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-             * Exception handling performed 
-             * by the Logging Services Layer 
-             * of the CRNRSTN :: Lightsaber 
-             * RoCEv2 SOAP Services 
-             * Layer (CLR-SSL). 
-             *
-             * Allow the CLR-SSL to handle 
-             * this exception per the 
-             * configured logging profile of 
-             * the running application on 
-             * this server. 
-             *
-             *
-             * 5
-             *
-             * Sunday, June 30, 2024 @ 1517 hrs.
-             * Last Modified: Friday, February 27, 2026 @ 0233 hrs.
-             *
-             */
-            $this->catch_exception(
-                   $e, 
-                   \LOG_ERR, 
-                   __METHOD__, 
-                   __NAMESPACE__);
-
-        }
-
-    }
-
-    /**
-     * R :: Content pending. 
-     *
-     * @param
-     * @param
-     * @param
-     * @param
-     * @param
-     * @param
-     * @param
-     * @return
-     * @access public
-     *
-     */
-    function new_registered_resource(
-             $file_path, 
-             $registry_name, 
-             $title_HTML = NULL, 
-             $title_TEXT = NULL, 
-             $description_HTML = NULL, 
-             $description_TEXT = NULL, 
-             $queue_mem_pointer = NULL)
-    {
-        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-         * Edit: This method, new_registered_resource(), 
-         *       was taken from the Lightbox Helper by eVifweb® 
-         *       on Wednesday, October 29, 2025 @ 0742 hrs. 
-         *       5 :: Saturday, November 1, 2025 @ 2025 hrs.
-         *
-         */
-
-        $tmp_memory_insertion_check = true;
-        $tmp_resource_registered = false;
-
-        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-         * The memory pointer for the
-         * configuration resource
-         * queue can just about be any
-         * string or integer value.
-         *
-         * ...just about.
-         *
-         * 5 :: Thursday, July 4, 2024 @ 1112 hrs.
-         *
-         */
-        if(!isset($queue_mem_pointer)){
-
-            $tmp_memory_insertion_check = false;
-            $queue_mem_pointer = $this->generate_new_key(50, -2);
-
-        }
-
-        if($tmp_memory_insertion_check !== false){
-
-            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-             * Check with current memory 
-             * for pre-existing resource 
-             * storage location. 
-             *
-             */
-            if($this->isset_registered_resource_queue($queue_mem_pointer) !== false){
-
-                self::$registered_resources_queued_ARRAY[$queue_mem_pointer][] = $registry_name;
-                self::$reg_res_master_ARRAY[$registry_name][$file_path]['MEMORY_POINTER'][]     = $queue_mem_pointer;
-                self::$reg_res_master_ARRAY[$registry_name][$file_path]['REGISTER_NAME'][]      = $registry_name;
-                self::$reg_res_master_ARRAY[$registry_name][$file_path]['FILE_PATH'][]          = $file_path;
-                self::$reg_res_master_ARRAY[$registry_name][$file_path]['TITLE_HTML'][]         = $title_HTML;
-                self::$reg_res_master_ARRAY[$registry_name][$file_path]['TITLE_TEXT'][]         = $title_TEXT;
-                self::$reg_res_master_ARRAY[$registry_name][$file_path]['DESCRIPTION_HTML'][]   = $description_HTML;
-                self::$reg_res_master_ARRAY[$registry_name][$file_path]['DESCRIPTION_TEXT'][]   = $description_TEXT;
-                self::$reg_res_master_ARRAY[$registry_name][$file_path]['LASTMODIFIED'][]       = $this->return_micro_time();
-                self::$reg_res_master_ARRAY[$registry_name][$file_path]['DATECREATED'][]        = $this->return_micro_time();
-
-                $tmp_resource_registered = true;
-
-                /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                 * Update the configuration
-                 * resource reporting numbers. 
-                 *
-                 */
-                self::$registered_resources_sequence_flag_ARRAY[$queue_mem_pointer] = sizeof(self::$registered_resources_queued_ARRAY[$queue_mem_pointer]);
-
-            }
-
-        }
-
-        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-         * Register the resource to a 
-         * new memory location. 
-         *
-         */
-        if(!($tmp_resource_registered != false)){
-
-            self::$registered_resources_queued_ARRAY[$queue_mem_pointer][] = $registry_name;
-            self::$reg_res_master_ARRAY[$registry_name][$file_path]['MEMORY_POINTER'][]     = $queue_mem_pointer;
-            self::$reg_res_master_ARRAY[$registry_name][$file_path]['REGISTER_NAME'][]      = $registry_name;
-            self::$reg_res_master_ARRAY[$registry_name][$file_path]['FILE_PATH'][]          = $file_path;
-            self::$reg_res_master_ARRAY[$registry_name][$file_path]['TITLE_HTML'][]         = $title_HTML;
-            self::$reg_res_master_ARRAY[$registry_name][$file_path]['TITLE_TEXT'][]         = $title_TEXT;
-            self::$reg_res_master_ARRAY[$registry_name][$file_path]['DESCRIPTION_HTML'][]   = $description_HTML;
-            self::$reg_res_master_ARRAY[$registry_name][$file_path]['DESCRIPTION_TEXT'][]   = $description_TEXT;
-            self::$reg_res_master_ARRAY[$registry_name][$file_path]['LASTMODIFIED'][]       = $this->return_micro_time();
-            self::$reg_res_master_ARRAY[$registry_name][$file_path]['DATECREATED'][]        = $this->return_micro_time();
-
-            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-             * Update the configuration 
-             * resource reporting numbers. 
-             *
-             */
-            self::$registered_resources_sequence_flag_ARRAY[$queue_mem_pointer] = sizeof(self::$registered_resources_queued_ARRAY[$queue_mem_pointer]);
-
-        }
-
-        return $queue_mem_pointer;
-
-    }
-
-    /**
-     * R :: Content pending. 
-     *
-     * @param
-     * @return
-     * @access public
-     *
-     */
-    function flush_registered_resource_queue($registry_name = NULL)
-    {
-        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-         * Edit: Added the flush_registered_resource_queue() 
-         *       method to the Lightbox Helper by eVifweb® 
-         *       class definition. 
-         *       5 :: Sunday, July 7, 2024 @ 2156 hrs.
-         *
-         * # C # R # N # R # S # T # N # :: # L # I # G # H # T
-         * Edit: This method, flush_registered_resource_queue(), 
-         *       was taken from the Lightbox Helper by eVifweb® 
-         *       on Wednesday, October 29, 2025 @ 0742 hrs. 
-         *       5 :: Saturday, November 1, 2025 @ 2025 hrs.
-         *
-         */
-
-        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-         * Flush the registered 
-         * resource queue. 
-         *
-         *  1) Process any 
-         *     configuration 
-         *     resources that 
-         *     still remain in 
-         *     the configuration 
-         *     resource definition 
-         *     queue, 
-         *
-         *  2) process any unloaded 
-         *     registered resources, 
-         *
-         *  3) process any resources 
-         *     passed into this 
-         *     method as comma or 
-         *     pipe delimited string. 
-         *
-         *
-         * 5
-         *
-         * Wednesday, July 24, 2024 @ 2000 hrs.
-         *
-         */
-        if(isset($registry_name)){
-
-            if(is_array($registry_name)){
-
-                /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                 * Convert the array 
-                 * data into a system 
-                 * char concatenated string, 
-                 *
-                 */
-                $tmp_register_name_str = $this->convert_boot_resource_to_concatenated_str($registry_name);
-
-            }else{
-
-                /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                 * Receive the string 
-                 * register resource 
-                 * name input data. 
-                 *
-                 */
-                $tmp_register_name_str = trim($registry_name);
-
-            }
-
-            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-             * Process the 
-             * input data. 
-             *
-             * Before this runs, 
-             * 1) any configuration 
-             *    resources that 
-             *    still remain in 
-             *    the configuration 
-             *    resource definition 
-             *    queue need to have 
-             *    been loaded, and 
-             *
-             * 2) if there are any 
-             *    OOP method call runtime 
-             *    registered resources,...
-             *
-             *    please see, new_registered_resource()
-             *
-             *    ...yeah, just go ahead 
-             *    and load those too. 
-             *
-             * Initialize flags 
-             * for the delimiter 
-             * is found state. 
-             *
-             *
-             * 5
-             *
-             * Wednesday, July 24, 2024 @ 2213 hrs.
-             *
-             */
-            $tmp_pos_comma = \strpos($tmp_register_name_str, ',');
-            $tmp_pos_pipe  = \strpos($tmp_register_name_str, '|');
-
-            if($tmp_pos_comma !== false){
-
-                /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                 * Produce an array 
-                 * broken down from 
-                 * the midst of 
-                 * a comma delimited 
-                 * string of registered 
-                 * resource names that 
-                 * are requesting to 
-                 * be loaded by the 
-                 * CRNRSTN :: Lightsaber 
-                 * RoCEv2 SOAP Services 
-                 * Layer (CLR-SSL) 
-                 * native system registry. 
-                 *
-                 *
-                 * 5 :: Wednesday, July 24, 2024 @ 2220 hrs.
-                 *
-                 */
-                $tmp_registered_resource_request_ARRAY = explode(',', $tmp_register_name_str);
-
-            }else{
-
-                if($tmp_pos_pipe !== false){
-
-                    /*
-                    5 :: 
-                        error_log('[lnum ' . 
-                            __LINE__ . '] [' . 
-                            __METHOD__ . 
-                            '] Flush the configuration resource queue [' . 
-                            print_r(self::$registered_resources_queued_ARRAY, true) . 
-                            ']. $registry_name[' . 
-                            $registry_name . 
-                            ']. die();');
-
-                        [Wed Jul 24 19:48:57.225179 2024] [:error] [pid 73021]
-                        [client 172.16.225.1:61664]
-                        [lnum 3238]
-                        [lightbox_helper_by_eVifweb::flush_registered_resource_queue]
-                        FLUSH THE CONFIGURATION RESOURCE QUEUE
-                        [Array\n(\n)\n].
-                            $registry_name[
-                                _crnrstn_int_return
-                                |/var/www/html/lightbox_helper/_lightbox_helper/_config
-                                 /config.integer_constants
-                                 /crnrstn.constants_load.runtime_exe.php
-                                |_crnrstn_native_resource_registry_content_library
-                                |_crnrstn_settings
-                                |_lightbox_helper_by_eVifweb_settings
-                                |_lightbox_helper_load_page_data
-                                |_lightbox_helper_load_gallery_data
-                                |_lightbox_helper_load_thumbnail_data
-                                |_lightbox_helper_load_custom_page_data
-                                |_lightbox_helper_load_custom_gallery_data
-                                |_lightbox_helper_load_custom_thumbnail_data
-                                |/var/www/html/lightbox_helper/_lightbox_helper
-                                 /_config/config.lightbox_helper
-                                 /lightbox_helper.admin.runtime_exe.php
-                            ]. die();, 
-                        referer: http://172.16.225.128/lightbox_helper/?key_gen_count=1&run=all
-
-                    */
-
-                    /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                     * Produce an array
-                     * broken down from
-                     * the midst of
-                     * a pipe delimited
-                     * string of registered
-                     * resource names that
-                     * are requesting to
-                     * be loaded by the
-                     * CRNRSTN :: Lightsaber
-                     * RoCEv2 SOAP Services 
-                     * Layer (CLR-SSL) native 
-                     * system registry. 
-                     *
-                     *
-                     * 5 :: Wednesday, July 24, 2024 @ 2221 hrs.
-                     *
-                     */
-                    $tmp_registered_resource_request_ARRAY = explode('|', $tmp_register_name_str);
-
-                }else{
-
-                    $tmp_registered_resource_request_ARRAY = array();
-                    $tmp_registered_resource_request_ARRAY[] = $tmp_register_name_str;
-
-                }
-
-            }
-
-            foreach($tmp_registered_resource_request_ARRAY as 
-                $index => $res)
-                /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                 * Register this request 
-                 * to load a native 
-                 * registered resource. 
-                 *
-                 *
-                 * 5
-                 *
-                 * Wednesday, July 24, 2024 @ 2242 hrs.
-                 *
-                 */
-                $this->register_registered_resource_request(
-                       'flush', 
-                       $res);
-
-            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-             * Perform an articulation 
-             * of the CRNRSTN :: 
-             * Lightsaber RoCEv2 SOAP 
-             * Services Layer (CLR-SSL) 
-             * system registry. 
-             *
-             *
-             * 5
-             *
-             * Wednesday, July 24, 2024 @ 2233 hrs.
-             *
-             * # C # R # N # R # S # T # N # :: # L # I # G # H # T
-             * Edit: Changed the CLR-SSL Resource 
-             *       Registry _crnrstn_native_resource_registry() 
-             *       $request_type input data from 
-             *       'registered_resources_sector' 
-             *       to 
-             *       'resource_return'. 
-             *       5 :: Monday, April 6, 2026 @ 0420 hrs.
-             *
-             */
-            _crnrstn_native_resource_registry(
-                 'resource_return', 
-                 $this, 
-                 NULL, 
-                 NULL, 
-                 self::$R_data['R_debug_mode']);
-
-        }
-
-    }
-
-    /**
-     * R :: Content pending. 
-     *
-     * @param
-     * @param
-     * @return
-     * @access public
-     *
-     */
-    function ________registry_access_is_authorized(
-             $calling_function, 
-             $calling_object)
-    {
-        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-         * 5 :: Tuesday, August 6, 2024 @ 0312 hrs.
-         *
-         * # C # R # N # R # S # T # N # :: # L # I # G # H # T
-         * Edit: Method copied from 
-         *       the crnrstn_registry_user 
-         *       class definition during crnrstn 
-         *       prototype dev & testing. 
-         *       5 :: Friday, April 3, 2026 @ 0208 hrs.
-         *
-         * # C # R # N # R # S # T # N # :: # L # I # G # H # T
-         * Edit: The crnrstn methods, 
-         *       system_registry_access_is_authorized() 
-         *       and registry_access_is_authorized() 
-         *       were deleted as we refactored 
-         *       access authorization protocols to 
-         *       make granting access internal 
-         *       the CLR-SSL Resource Registry. 
-         *       And, we took participation in
-         *       access authorization out of 
-         *       the requesting objects. 
-         *       5 :: Monday, April 6, 2026 @ 0536 hrs.
-         *
-         */
-        //return self::$oCRNRSTN_REGISTRY_ASSISTANT->system_registry_access_is_authorized($calling_function, $calling_object);
-        return _crnrstn_native_resource_registry(
-               __FUNCTION__, 
-               $this, 
-               NULL, 
-               NULL, 
-               self::$R_data['R_debug_mode']);
-
-    }
-
-    /**
-     * R :: Content pending. 
-     *
-     * @param
-     * @param
-     * @return
-     * @access public
-     *
-     */
-    function ______system_registry_access_is_authorized(
-             $calling_function, 
-             $calling_object)
-    {
-        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-         * Edit: This method, system_registry_access_is_authorized(), 
-         *       was taken from the Lightbox Helper by eVifweb® 
-         *       on Wednesday, October 29, 2025 @ 0742 hrs. 
-         *       5 :: Saturday, November 1, 2025 @ 2025 hrs.
-         *
-         * # C # R # N # R # S # T # N # :: # L # I # G # H # T
-         * Edit: The crnrstn methods, 
-         *       system_registry_access_is_authorized() 
-         *       and registry_access_is_authorized() 
-         *       were deleted as we refactored 
-         *       access authorization protocols to 
-         *       make granting access internal 
-         *       the CLR-SSL Resource Registry. 
-         *       And, we took participation in
-         *       access authorization out of 
-         *       the requesting objects. 
-         *       5 :: Monday, April 6, 2026 @ 0536 hrs.
-         *
-         */
-
-        switch($calling_function){
-            case '_crnrstn_native_resource_registry':
-
-                /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                 * Object to
-                 * string conversion.
-                 *
-                 *
-                 * 5
-                 *
-                 * Friday, August 2, 2024 @ 0730 hrs.
-                 *
-                 */
-                $tmp_calling_object_str = $calling_object;
-                if(is_object($calling_object)){
-
-                    $tmp_calling_object_str = get_class($calling_object);
-
-                }
-
-                /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                 * This array data
-                 * structure is
-                 * initialized when
-                 * the object
-                 * initializes itself
-                 * through the CRNRSTN ::
-                 * Lightsaber RoCEv2 SOAP
-                 * Services Layer (CLR-SSL)
-                 * system registry
-                 * boot sector.
-                 *
-                 *
-                 * 5
-                 *
-                 * Sunday, July 28, 2024 @ 0855 hrs.
-                 *
-                 */
-                if(isset(self::$system_registry_access_authorized_objects_ARRAY)){
-
-                    if(isset(self::$system_registry_access_authorized_objects_ARRAY[$tmp_calling_object_str])){
-
-                        switch(self::$system_registry_access_authorized_objects_ARRAY[$tmp_calling_object_str]){
-                            case 1:
-                            case '1':
-                            case 'true':
-                            case 'True':
-                            case 'TRUE':
-
-                                return true;
-
-                            break;
-
-                        }
-
-                    }
-
-                }
-
-                /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                 * There should be 
-                 * a false (boolean) 
-                 * return if the 
-                 * calling object 
-                 * is not positively 
-                 * identified. 
-                 *
-                 *
-                 * 5
-                 *
-                 * Sunday, July 28, 2024 @ 0836 hrs.
-                 *
-                 */
-                return false;
-
-            break;
-
-        }
-
-        return _crnrstn_native_resource_registry(
-               __FUNCTION__, 
-               $calling_object, 
-               NULL, 
-               NULL, 
-               self::$R_data['R_debug_mode']);
 
     }
 
@@ -18414,1401 +13898,6 @@ $tmp_get_param_run_data .
                       $R_data_010, $R_data_011, 
                       $R_data_012, $R_data_013, 
                       $R_data_014, $R_data_015);
-
-    }
-
-    /**
-     * R :: Content pending. 
-     *
-     * @return
-     * @access private
-     *
-     */
-    private function initialize_registered_resource_initialization_batch()
-    {
-        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-         * Edit: Added the initialize_registered_resource_initialization_batch() 
-         *       method to the Lightbox Helper by eVifweb® 
-         *       class definition. 
-         *       5 :: Sunday, July 28, 2024 @ 1054 hrs.
-         *
-         * # C # R # N # R # S # T # N # :: # L # I # G # H # T
-         * Edit: This method, flush_registry_resource(), 
-         *       was taken from the Lightbox Helper by eVifweb® 
-         *       on Wednesday, October 29, 2025 @ 0742 hrs. 
-         *       5 :: Saturday, November 1, 2025 @ 2025 hrs.
-         *
-         */
-
-        $tmp_batch_cnt = 0;
-
-        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-         * Generate a batch id 
-         * for this specific 
-         * extraction of all 
-         * registered (native 
-         * and runtime) 
-         * resources that are 
-         * ready to be loaded 
-         * into server memory 
-         * by the CRNRSTN :: 
-         * Lightsaber RoCEv2 
-         * SOAP Services 
-         * Layer (CLR-SSL). 
-         *
-         *
-         * 5
-         *
-         * Sunday, July 28, 2024 @ 1039 hrs.
-         *
-         */
-        $tmp_batch_id = $this->generate_new_key(64, -2);
-
-        $tmp_batch_ARRAY = $this->return_registered_resource_queue();
-
-        $tmp_batch_cnt = sizeof($tmp_batch_ARRAY);
-        self::$registered_resource_batch_ARRAY[$tmp_batch_id] = $tmp_batch_ARRAY;
-        self::$registered_resource_batch_flag_ARRAY[] = $tmp_batch_id;
-        self::$registered_resource_batch_state_ARRAY[$tmp_batch_id][] = 'Resource batch complete. ' . 
-                                                                        $tmp_batch_cnt . 
-                                                                        ' registered resources ' . 
-                                                                        'are ready to be sent ' . 
-                                                                        'to the CRNRSTN :: ' . 
-                                                                        'Lightsaber RoCEv2 SOAP ' . 
-                                                                        'Services Layer (CLS-SSL) ' . 
-                                                                        'system registry to be ' . 
-                                                                        'loaded into runtime.';
-        self::$registered_resource_batch_state_rtime_ARRAY[] = $this->wall_time();
-
-    }
-
-    /**
-     * R :: Content pending. 
-     *
-     * @param
-     * @param
-     * @return
-     * @access public
-     *
-     */
-    function load_registered_resource_queue(
-             $calling_method, 
-             $name = NULL)
-    {
-        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-         * Edit: Added the 
-         *       load_registered_resource_queue() 
-         *       method to the Lightbox Helper 
-         *       by eVifweb® class definition. 
-         *       5 :: Sunday, July 28, 2024 @ 0418 hrs.
-         *
-         * # C # R # N # R # S # T # N # :: # L # I # G # H # T
-         * Edit: This method, flush_registry_resource(), 
-         *       was taken from the Lightbox Helper by eVifweb® 
-         *       on Wednesday, October 29, 2025 @ 0742 hrs. 
-         *       5 :: Saturday, November 1, 2025 @ 2025 hrs.
-         *
-         */
-
-        switch($calling_method){
-            case '_crnrstn_native_resource_registry':
-
-                /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                 * Is access to the 
-                 * CRNRSTN :: Lightsaber 
-                 * RoCEv2 SOAP Services 
-                 * Layer (CLR-SSL) 
-                 * system resource 
-                 * (native and runtime) 
-                 * registry authorized 
-                 * for the 
-                 * calling object? 
-                 *
-                 *
-                 * 5
-                 *
-                 * Sunday, July 28, 2024 @ 0645 hrs.
-                 *
-                 * # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                 * Edit: The crnrstn methods, 
-                 *       system_registry_access_is_authorized() 
-                 *       and registry_access_is_authorized() 
-                 *       were deleted as we refactored 
-                 *       access authorization protocols to 
-                 *       make granting access internal 
-                 *       the CLR-SSL Resource Registry. 
-                 *       And, we took participation in
-                 *       access authorization out of 
-                 *       the requesting objects. 
-                 *       5 :: Monday, April 6, 2026 @ 0536 hrs.
-                 *
-                 */
-                //if($this->registry_access_is_authorized(
-                //          __FUNCTION__, 
-                //          $this) !== false)
-                //{
-
-                    /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                     * Produce a fresh snapshot 
-                     * of runtime executables, 
-                     * and class and function 
-                     * definition resources to 
-                     * go to the CRNRSTN :: 
-                     * Lightsaber SOAP Services 
-                     * Layer system registry to 
-                     * be loaded into server 
-                     * runtime memory. 
-                     *
-                     *
-                     * 5
-                     *
-                     * Sunday, July 28, 2024 @ 1024 hrs.
-                     *
-                     */
-                    $this->initialize_registered_resource_initialization_batch();
-
-                    error_log('[lnum ' . __LINE__ .
-                        '] [' . __METHOD__ .
-                        ']  . $name[' .
-                        \strval($name) .
-                        ']. access authorized objects[' .
-                        print_r(self::$system_registry_access_authorized_objects_ARRAY, true) .
-                        ']. die();');
-
-                    /*
-                    [Sun Jul 28 04:16:10.836745 2024]
-                    [:error]
-                    [pid 99781]
-                    [client 172.16.225.1:57570]
-                    [lnum 3561]
-                    [lightbox_helper_by_eVifweb::load_registered_resource_queue]
-
-                    tmp_resource_pointer_ARRAY[Array\n(\n)\n].
-                    $name[registered_resources_sector].
-                    die();, referer: http://172.16.225.128/
-                    lightbox_helper/?key_gen_count=1&run=all
-
-                    */
-
-                //}
-
-                die();
-
-                /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                 * Clear out 
-                 * the configuration 
-                 * resource queue. 
-                 *
-                 */
-                $this->clear_config_resource_queue();
-
-            break;
-
-        }
-
-    }
-
-    /**
-     * R :: Content pending. 
-     *
-     * @param
-     * @return
-     * @access public
-     *
-     */
-    function queue_registered_resource($name)
-    {
-        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-         * Edit: This method, 
-         *       queue_registered_resource(), 
-         *       was taken from the Lightbox 
-         *       Helper by eVifweb® 
-         *       on Wednesday, October 29, 2025 @ 0742 hrs. 
-         *       5 :: Saturday, November 1, 2025 @ 2025 hrs.
-         *
-         */
-
-        $tmp_queue_mem_pointer = $this->generate_new_key(50, -2);
-
-        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-         * Initialize the sequence
-         * control array with the
-         * requested configuration resource.
-         *
-         */
-        self::$registered_resources_sequence_mem_pointer_ARRAY[] = $tmp_queue_mem_pointer;
-        self::$registered_resources_sequence_flag_ARRAY[$tmp_queue_mem_pointer] = 1;
-
-        /*
-        error_log('[lnum ' . 
-            __LINE__ . '] [mthd ' . 
-            __METHOD__ . '] mem_pointer[' . 
-            $tmp_queue_mem_pointer . ']');
-
-        [Wed Apr 01 03:57:17.156709 2026] [:error] [pid 57069] 
-        [client 172.16.225.1:62464] [lnum 8426] 
-        [mthd CRNRSTN\\crnrstn::queue_registered_resource] 
-        mem_pointer[3RKiU?(Eof[H-6ut#j$Q4;NP}q64wIbDmzFi[u uN{0LGcCD9~]
-
-        */
-
-        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-         * Remove all spaces 
-         * before proceeding. 
-         *
-         */
-        $tmp_name_clean_str = $this->str_sanitize($name, 'remove_all_spaces');
-
-        $tmp_str_pos_comma = $tmp_str_pos_pipe = NULL;
-
-        $tmp_str_pos_pipe = strpos($tmp_name_clean_str, '|');
-        if($tmp_str_pos_pipe !== false){
-
-            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-             * This is pipe
-             * delimited data.
-             *
-             */
-            $tmp_resource_name_ARRAY = explode('|', $tmp_name_clean_str);
-            foreach($tmp_resource_name_ARRAY as 
-                $index => $ugc_name)
-            {
-
-                self::$registered_resources_queued_ARRAY[$tmp_queue_mem_pointer][] = $ugc_name;
-
-            }
-
-        }else{
-
-            $tmp_str_pos_comma = strpos($tmp_name_clean_str, ',');
-            if($tmp_str_pos_comma !== false){
-
-                /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                 * This is comma 
-                 * delimited data. 
-                 *
-                 */
-                $tmp_resource_name_ARRAY = explode(',', $tmp_name_clean_str);
-                foreach($tmp_resource_name_ARRAY as 
-                    $index => $ugc_name)
-                {
-
-                    self::$registered_resources_queued_ARRAY[$tmp_queue_mem_pointer][] = $ugc_name;
-
-                }
-
-            }else{
-
-                /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                 * There are no 
-                 * delimiters present 
-                 * in the data. 
-                 *
-                 */
-                self::$registered_resources_queued_ARRAY[$tmp_queue_mem_pointer][] = $tmp_name_clean_str;
-
-            }
-
-        }
-
-        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-         * Store the integer 
-         * count of the number 
-         * of resources in the 
-         * queue in our 
-         * flag array. 
-         *
-         *
-         * 5 ::
-         *
-         * Wednesday, July 3, 2024 @ 0657 hrs.
-         *
-         */
-        self::$registered_resources_sequence_flag_ARRAY[$tmp_queue_mem_pointer] = sizeof(self::$registered_resources_queued_ARRAY[$tmp_queue_mem_pointer]);
-
-        /*
-        error_log('[lnum ' . 
-            __LINE__ . '] [mthd ' . 
-            __METHOD__ . '] mem_pointer[' . 
-            $tmp_queue_mem_pointer . ']');
-
-        error_log('[lnum ' . 
-            __LINE__ . '] [mthd ' . 
-            __METHOD__ . '] ' . 
-            'resources_queued=' . 
-            print_r(self::$registered_resources_queued_ARRAY, true) . ']');
-
-        error_log('[lnum ' . 
-            __LINE__ . '] [mthd ' . 
-            __METHOD__ . '] ' . 
-            'sequence_flags=' . 
-            print_r(self::$registered_resources_sequence_flag_ARRAY, true) . ']');
-
-        [Wed Apr 01 04:03:15.153587 2026] [:error] [pid 57070] 
-        [client 172.16.225.1:64605] [lnum 8519] 
-        [mthd CRNRSTN\\crnrstn::queue_registered_resource] 
-        mem_pointer[j( j&Pa!B*uuH{!1((8A8$de)a+jca&qDO8F!svoy 3i2]Eq%a]
-
-        [Wed Apr 01 04:03:15.153691 2026] [:error] [pid 57070] 
-        [client 172.16.225.1:64605] [lnum 8524] 
-        [mthd CRNRSTN\\crnrstn::queue_registered_resource] 
-        resources_queued=Array\n(\n 
-           [j( j&Pa!B*uuH{!1((8A8$de)a+jca&qDO8F!svoy 3i2]Eq%a] => Array\n        (\n 
-                [0] => crnrstn_registry_user\n
-                [1] => crnrstn_registry_assistant\n
-                [2] => crnrstn_bitflip_manager\n
-                [3] => _crnrstn_system_paths_initialization\n 
-                [4] => crnrstn.system_path_initialization.runtime_exe.php\n
-                [5] => _crnrstn_int_return\n
-                [6] => crnrstn.constants_load.runtime_exe.php\n 
-                [7] => crnrstn_ip_authorization_manager\n 
-                [8] => _crnrstn_system_link_library\n 
-                [9] => initialization_request_for_boot_data\n        )\n\n)\n]
-
-        [Wed Apr 01 04:03:15.153717 2026] [:error] [pid 57070] 
-        [client 172.16.225.1:64605] [lnum 8530] 
-        [mthd CRNRSTN\\crnrstn::queue_registered_resource] 
-        sequence_flags=Array\n(\n
-        [j( j&Pa!B*uuH{!1((8A8$de)a+jca&qDO8F!svoy 3i2]Eq%a] => 10\n)\n]
-
-        */
-
-        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-         * Return the queue 
-         * memory pointer to 
-         * support future 
-         * references to this 
-         * resource queue. 
-         *
-         *
-         * 5 ::
-         *
-         * Wednesday, July 3, 2024 @ 0618 hrs.
-         *
-         */
-        return $tmp_queue_mem_pointer;
-
-    }
-
-    /**
-     * R :: Content pending. 
-     *
-     * @param
-     * @param
-     * @param    $param_0
-     * @param    $param_996
-     * @return
-     * @access public
-     *
-     */
-    function return_registered_resource(
-             $R_action, 
-             $name, 
-             $R_data_000 = NULL, 
-             $R_data_001 = NULL, 
-             $R_data_002 = NULL, 
-             $R_data_003 = NULL, 
-             $R_data_004 = NULL, 
-             $R_data_005 = NULL, 
-             $R_data_006 = NULL, 
-             $R_data_007 = NULL, 
-             $R_data_008 = NULL, 
-             $R_data_009 = NULL, 
-             $R_data_010 = NULL, 
-             $R_data_011 = NULL, 
-             $R_data_012 = NULL, 
-             $R_data_013 = NULL, 
-             $R_data_014 = NULL, 
-             $R_data_015 = NULL)
-    {
-        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-         * $this->oCRNRSTN = $this->return_registered_resource(
-         *                          'new', 
-         *                          'crnrstn', 
-         *                          'CRNRSTN_ROOT, 
-         *                           self::$framework_directory);
-         * 5 :: Wednesday, July 3, 2024 @ 0132 hrs.
-         *
-         * # C # R # N # R # S # T # N # :: # L # I # G # H # T
-         * Edit: This method, return_registered_resource(), 
-         *       was taken from the Lightbox Helper by eVifweb® 
-         *       on Wednesday, July 3, 2024 @ 0132 hrs. 
-         *       5 :: Saturday, November 1, 2025 @ 2025 hrs.
-         *
-         */
-
-        $this->err();
-
-        error_log('[lnum ' . 
-            __LINE__ . 
-            '] [' . 
-            __METHOD__ . 
-            '] name[' . 
-            $name . ']. die()');
-        die();
-
-        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-         * Initialize the CRNRSTN :: Lightsaber
-         * RoCEv2 SOAP Services Layer (CLR-SSL)
-         * Registry User if this has not
-         * happened yet, and return the object
-         * resource if this is the request.
-         *
-         *
-         * 5
-         *
-         * Saturday, October 25, 2025 @ 0320 hrs.
-         *
-         */
-        if(!isset(self::$_R['kivotos']->R['registry_usr'])){
-
-            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-             * Is access to the
-             * CRNRSTN :: Lightsaber
-             * RoCEv2 SOAP Services
-             * Layer (CLR-SSL) system
-             * resource (native and
-             * runtime) registry
-             * authorized for the
-             * calling process?
-             *
-             *
-             * 5
-             *
-             * Sunday, July 28, 2024 @ 0645 hrs.
-             *
-             * 
-             * # C # R # N # R # S # T # N # :: # L # I # G # H # T
-             * Edit: Changed the CLR-SSL Resource 
-             *       Registry _crnrstn_native_resource_registry() 
-             *       $request_type input data from 
-             *       'registered_resources_sector'
-             *       to 
-             *       'resource_return', and also, 
-             *       we got smokes.
-             *       5 :: Monday, April 6, 2026 @ 0420 hrs.
-             *
-             * # C # R # N # R # S # T # N # :: # L # I # G # H # T
-             * Edit: The crnrstn methods, 
-             *       system_registry_access_is_authorized() 
-             *       and registry_access_is_authorized() 
-             *       were deleted as we refactored 
-             *       access authorization protocols to 
-             *       make granting access exclusively 
-             *       an internal process of the CLR-SSL 
-             *       Resource Registry. And, we took 
-             *       participation in requesting 
-             *       access authorization (i.e. sending 
-             *       a 'registry_access_is_authorized' 
-             *       call) out of any requesting objects 
-             *       like this one. 
-             *       5 :: Monday, April 6, 2026 @ 0536 hrs.
-             *
-             */
-            //if(_crnrstn_native_resource_registry(
-            //   'registry_access_is_authorized', 
-            //   $this) !== false){
-
-                self::$_R['kivotos']->R['registry_usr'] = _crnrstn_native_resource_registry(
-                                                          'resource_return', 
-                                                          $this, 
-                                                          $R_action, 
-                                                          $name, 
-                                                          self::$R_data['R_debug_mode'], 
-                                                          $R_data_000, 
-                                                          $R_data_001, 
-                                                          $R_data_002, 
-                                                          $R_data_003, 
-                                                          $R_data_004, 
-                                                          $R_data_005, 
-                                                          $R_data_006, 
-                                                          $R_data_007, 
-                                                          $R_data_008, 
-                                                          $R_data_009, 
-                                                          $R_data_010, 
-                                                          $R_data_011, 
-                                                          $R_data_012, 
-                                                          $R_data_013, 
-                                                          $R_data_014, 
-                                                          $R_data_015);
-
-                /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                 * Return the CRNRSTN :: Lightsaber
-                 * RoCEv2 SOAP Services Layer (CLR-SSL)
-                 * Registry User object resource if 
-                 * this is the request. 
-                 *
-                 *
-                 * 5
-                 *
-                 * Saturday, October 25, 2025 @ 0617 hrs.
-                 *
-                 */
-                if($name == 'crnrstn_registry_user') 
-                    return self::$_R['kivotos']->R['registry_usr'];
-
-            //}else{
-
-                /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                 * The CRNRSTN :: System Registry 
-                 * User has not been instantiated, 
-                 * and access to the System Registry 
-                 * is not authorized for the 
-                 * requesting process. 
-                 *
-                 *
-                 * 5
-                 *
-                 * Saturday, October 25, 2025 @ 0606 hrs.
-                 *
-                 */
-                /*
-                error_log('[lnum ' . 
-                    __LINE__ . 
-                    '] [' . 
-                    __METHOD__ . 
-                    '] CRNRSTN :: System ' . 
-                    'Registry Access Denied. ' . 
-                    'Unable to return resource, [' . 
-                    $name . '].');
-                    $tmp_err_str = 'Unable to ' . 
-                                   'return resource. ' . 
-                                   'Access to the System ' . 
-                                   'Registry is not authorized ' . 
-                                   'for the requesting process. ';
-
-                $this->err_message_queue_push(NULL, $tmp_err_str);
-                */
-                /**
-                TODO :: Evaluate the internalization of a 
-                        trailing space for $tmp_err_str as 
-                        input preprocessing inside of 
-                        $this->error_log(). 
-                        5 :: Sunday, February 8, 2026 @ 0915 hrs.
-
-                */
-
-                return '';
-
-            //}
-
-        }
-
-        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-         * Return the requested registered 
-         * resource from the CRNRSTN :: 
-         * Lightsaber SOAP Services Layer 
-         * System Registry Assistant. 
-         *
-         *
-         * 5
-         *
-         * Tuesday, August 6, 2024 @ 0331 hrs.
-         *
-         */
-        return self::$_R['kivotos']->R['registry_usr']->return_registered_resource(
-                                                        $R_action, 
-                                                        $name, 
-                                                        $R_data_000, 
-                                                        $R_data_001, 
-                                                        $R_data_002, 
-                                                        $R_data_003, 
-                                                        $R_data_004, 
-                                                        $R_data_005, 
-                                                        $R_data_006, 
-                                                        $R_data_007, 
-                                                        $R_data_008, 
-                                                        $R_data_009, 
-                                                        $R_data_010, 
-                                                        $R_data_011, 
-                                                        $R_data_012, 
-                                                        $R_data_013, 
-                                                        $R_data_014, 
-                                                        $R_data_015);
-
-        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-         * Return the system 
-         * resource meta array 
-         * so that any class 
-         * of global function 
-         * definition file(s) 
-         * can be sure to be 
-         * loaded first. 
-         *
-         *
-         * 5 ::
-         *
-         * Wednesday, July 3, 2024 @ 0459 hrs.
-
-        $R_meta = _crnrstn_settings('config_resource_meta_ARRAY', $this);
-        error_log('[lnum ' . 
-            __LINE__ . '] [' . 
-            __METHOD__ . '] name[' . 
-            $name . '] meta_data[' . 
-            print_r($R_meta, true) . 
-            '].');
-
-        Below is The first data output of
-        CRNRSTN :: meta from the CLR-SSL
-        System Registry.
-        // # C # R # N # R # S # T # N # :: # L # I # G # H # T
-        [Thu Jul 04 14:57:21.448131 2024] [:error] [pid 28791] 
-        [client 172.16.225.1:63773] [lnum 1761]
-        [lightbox_helper_by_eVifweb::return_registered_config_resource]
-
-        name[crnrstn].
-
-        meta_data[Array\n(\n    [0] => Array\n        (\n        )\n\n
-            [1] => Array\n        (\n        )\n\n    [2] => Array\n  (\n
-            )\n\n    [3] => Array\n        (\n        )\n\n
-            [4] => Array\n        (\n            [/var/www/html/lightbox_helper
-            /_lightbox_helper/class/crnrstn/crnrstn.inc.php] => Array\n   (\n
-            [MEMORY_POINTER] => Array\n                        (\n
-            [0] => mtE~a7yDBwi@OgAd9i*T9Cghqo3ERWH88rO]CtILSa=k$ZZC%a
-            \n                        )\n\n
-            [REGISTER_NAME] => Array\n                        (\n
-            [0] => crnrstn\n                        )\n\n
-            [FILE_PATH] => Array\n                        (\n
-            [0] => /var/www/html/lightbox_helper/_lightbox_helper
-            /class/crnrstn/crnrstn.inc.php\n                        )\n\n
-            [TITLE_HTML] => Array\n                        (\n
-            [0] => C<span style="color:#F90000;">R</span>NRSTN :: Lightsaber
-            \n                        )\n\n
-            [TITLE_TEXT] => Array\n                        (\n
-            [0] => CRNRSTN :: Lightsaber\n                        )\n\n
-            [DESCRIPTION_HTML] => Array\n                        (\n
-            [0] => The first class instantiated in the joining of the<br>
-            \n&quot;wall of server&quot; to the 
-            &quot;wall of application&quot;.\n
-            )\n\n
-            [DESCRIPTION_TEXT] => Array\n                        (\n
-            [0] => The first class instantiated in the joining of the
-            \n"wall of server" to the "wall of application".\n
-            )\n\n                    [LASTMODIFIED] => 
-            Array\n                        (\n
-            [0] => 2024-07-04 14:57:21.445575
-            \n                        )\n\n
-            [DATECREATED] => Array\n                        (\n
-            [0] => 2024-07-04 14:57:21.445109
-            \n                        )\n\n
-            [LOAD_METHOD] => Array\n                        (\n
-            [0] => include_once\n                        )\n\n
-            [URL] => Array\n                        (\n
-            [0] => http://evifweb.jony5.com
-            \n                        )\n\n
-            [LICENSE_NAME] => Array\n                        (\n
-            [0] => MIT License\n                        )\n\n
-            [LICENSE_URL] => Array\n                        (\n
-            [0] => https://crnrstn.jony5.com/licensing/\n
-            )\n\n                )\n\n        )\n\n)\n].
-
-        [Fri Jul 05 02:33:24.035720 2024] [:error] [pid 28792] 
-        [client 172.16.225.1:65496] [lnum 1797]
-        [lightbox_helper_by_eVifweb::return_registered_config_resource]
-
-        name[crnrstn].
-
-        meta_data[Array\n(\n    [0] => Array\n        (\n
-            )\n\n    [1] => Array\n        (\n        )\n\n
-            [2] => Array\n        (\n        )\n\n 
-            [3] => Array\n        (\n        )\n\n    [4] => Array\n
-            (\n            [/var/www/html/lightbox_helper/_lightbox_helper
-            /class/crnrstn/crnrstn.inc.php] => Array\n
-            (\n                    [MEMORY_POINTER] => Array\n    (\n
-            [0] => 2pT2xC$I;1V&Gysgvb;pu]Z_q._w~oufcq-YoJ{J76N0iTT5OZ\n   )\n\n
-            [REGISTER_NAME] => Array\n                        (\n
-            [0] => crnrstn\n                        )\n\n
-            [FILE_PATH] => Array\n
-            (\n                            [0] => 
-            /var/www/html/lightbox_helper
-            /_lightbox_helper/class/crnrstn/crnrstn.inc.php\n
-            )\n\n                    [TITLE_HTML] => Array\n    (\n
-            [0] => C<span style="color:#F90000;">R</span>NRSTN :: 
-            Lightsaber\n                        )\n\n
-            [TITLE_TEXT] => Array\n                        (\n
-            [0] => CRNRSTN :: Lightsaber\n
-            )\n\n                    [DESCRIPTION_HTML] => Array\n    (\n
-            [0] => The first class instantiated in the joining of 
-            the<br>\n&quot;wall of server&quot; to the 
-            &quot;wall of application&quot;.\n
-            )\n\n                    [DESCRIPTION_TEXT] => Array\n   (\n
-            [0] => The first class instantiated in the joining 
-            of the\n"wall of server" to the "wall of application".\n
-            )\n\n                    [LASTMODIFIED] => Array\n        (\n
-            [0] => 2024-07-05 02:33:24.033038\n
-            )\n\n                    [DATECREATED] => Array\n
-            (\n
-            [0] => 2024-07-05 02:33:24.032567\n   )\n\n
-            [RESOURCE_TYPE] => Array\n
-            (\n
-            [0] => CLASS_DEFINITION\n
-            )\n\n                    [LOAD_METHOD] => Array\n     (\n
-            [0] => include_once\n
-            )\n\n                    [URL] => Array\n
-            (\n                            [0] => 
-            http://evifweb.jony5.com\n     )\n\n
-            [LICENSE_NAME] => Array\n
-            (\n                            [0] => MIT License\n
-            )\n\n
-            [LICENSE_URL] => Array\n      (\n
-            [0] => https://crnrstn.jony5.com/licensing/
-            \n                        )\n\n     )\n\n
-            )\n\n)\n].
-
-        // # C # R # N # R # S # T # N # :: # L # I # G # H # T
-        // End of the first data output of
-        // CRNRSTN :: meta from the CLR-SSL
-        // System Registry.
-
-        */
-
-    }
-
-    /**
-     * R :: Content pending. 
-     *
-     * @param
-     * @return
-     * @access public
-     *
-     */
-    function flush_registry_resource($name = 'crnrstn_registry_user')
-    {
-        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-         * Edit: Added the flush_registry_resource() 
-         *       method to the Lightbox Helper by eVifweb® 
-         *       class definition. 
-         *       5 :: Wednesday, August 7, 2024 @ 0313 hrs.
-         *
-         * # C # R # N # R # S # T # N # :: # L # I # G # H # T
-         * Edit: This method, flush_registry_resource(), 
-         *       was taken from the Lightbox Helper by eVifweb® 
-         *       on Wednesday, October 29, 2025 @ 0742 hrs. 
-         *       5 :: Saturday, November 1, 2025 @ 2025 hrs.
-         *
-         */
-
-        try{
-
-            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-             * Is the registry
-             * loaded into memory.
-             *
-             */
-            switch($name){
-                case 'crnrstn_registry_user':
-
-                    /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                     * We will manually load 
-                     * this resource if it 
-                     * does not exists 
-                     * in memory. 
-                     *
-                     *
-                     * 5
-                     *
-                     */
-                    if(!class_exists($name)){
-
-                        $this->load_res_crnrstn_registry_user();
-                        if(!class_exists($name)){
-
-                            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                             * HOOOSTON, VE HAFF PROBLEM!
-                             * https://www.wired.com/2011/04/alt-text-spacecraft/
-                             *
-                             */
-                            throw new \Exception('Resource failed to load: ' . 
-                                \strval($name) . 
-                                ' or insufficient read ' . 
-                                'access permissions on request.');
-
-                        }
-
-                    }
-
-                    /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                     * Test for PHP text HTML 
-                     * CSS treatment on #FFF 
-                     * background and #333. 
-                     *
-                     */
-                    echo '<!DOCTYPE html>
-<html lang="en">
-<head>
-    <title>' . $this->get_crnrstn('CLR_SSL_long_TEXT') .
-    ' PHP CSS HTML Output Test</title>
-</head>
-<body>
-    ';
-
-                    $background_hex = '#111';
-                    echo '<div style="width:100%; ' . 
-                    'text-align:center; margin:0 auto;">
-
-        <div style="padding:20px 0 20px 0; font-size: ' . 
-        '18px; margin-top:40px; font-family: Arial, ' . 
-        'Helvetica, sans-serif; background-color: ' . 
-        $background_hex . ';">
-
-            <div ' . $this->return_dom_style_tag(
-                            'php_title_text', 
-                            $background_hex) . '>PHP</div>
-
-        </div>
-
-    </div>
-    ';
-
-                    $background_hex = '#FFF';
-                    echo '<div style="padding-top:10px; ' . 
-                    'width:100%; text-align:center; ' . 
-                    'margin:0 auto;">
-
-        <div style="padding:10px 0 20px 0; font-size: ' . 
-        '18px; font-family: Arial, Helvetica, ' . 
-        'sans-serif; background-color: ' . 
-        $background_hex . ';">
-
-            <div ' . $this->return_dom_style_tag(
-                            'php_title_text', 
-                            $background_hex) . '>PHP</div>
-
-        </div>
-
-    </div>
-
-    ';
-
-                    echo '</body>
-</html>';
-
-                    error_log('[lnum ' . 
-                        __LINE__ . 
-                        '] [' . 
-                        __METHOD__ . 
-                        '] PHP CSS HTML ' . 
-                        'output test. die().');
-                    die();
-
-                break;
-                default:
-
-                    /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                     * HOOOSTON, VE HAFF PROBLEM!
-                     * https://www.wired.com/2011/04/alt-text-spacecraft/
-                     *
-                     */
-                    throw new \Exception('Unknown system ' .
-                        'registry resource requested: ' . 
-                        \strval($name) . 
-                        ' or insufficient ' . 
-                        'read access permissions ' . 
-                        'on request.');
-
-                break;
-
-            }
-
-        }catch(\Exception $e){
-
-            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-             * Exception handling performed 
-             * by the Logging Services Layer 
-             * of the CRNRSTN :: Lightsaber 
-             * RoCEv2 SOAP Services 
-             * Layer (CLR-SSL). 
-             *
-             * Allow the CLR-SSL to handle 
-             * this exception per the 
-             * configured logging profile of 
-             * the running application on 
-             * this server. 
-             *
-             *
-             * 5
-             *
-             * Wednesday, July 31, 2024 @ 0753 hrs.
-             * Last Modified: Friday, February 27, 2026 @ 0233 hrs.
-             *
-             */
-            $this->catch_exception(
-                   $e, 
-                   \LOG_ERR, 
-                   __METHOD__, 
-                   __NAMESPACE__);
-
-            return '';
-
-        }
-
-    }
-
-    /**
-     * R :: Content pending. 
-     *
-     * @return
-     * @access private
-     *
-     */
-    private function load_res_crnrstn_registry_user()
-    {
-        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-         * Edit: Added the load_res_crnrstn_registry_user() 
-         *       method to the Lightbox Helper by eVifweb® 
-         *       class definition. 
-         *       5 :: Wednesday, August 7, 2024 @ 0316 hrs.
-         *
-         * # C # R # N # R # S # T # N # :: # L # I # G # H # T
-         * Edit: This method, load_res_crnrstn_registry_user(), 
-         *       was taken from the Lightbox Helper by eVifweb® 
-         *       on Wednesday, October 29, 2025 @ 0742 hrs. 
-         *       5 :: Saturday, November 1, 2025 @ 2025 hrs.
-         *
-         */
-
-        try{
-
-            $tmp_slsh = \DIRECTORY_SEPARATOR;
-
-            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-             * We might not have 
-             * CRNRSTN :: Lightsaber 
-             * SOAP Services Layer 
-             * integer constants 
-             * defined yet. 
-             *
-             * Please see, 
-             * /_lightbox_helper/_config
-             * /integer_constants
-             * /crnrstn.integer_return.function.php
-             *
-             *
-             * 5
-             *
-             * Wednesday, August 7, 2024 @ 0318 hrs.
-             *
-             */
-            $clr_ssl_msg = 'Manually loading the ' . 
-                           'system registry user. ' . 
-                           '$framework_directory[' . 
-                           self::$R_data['R_framework_directory'] .
-                           '] $framework_directory[' . 
-                           self::$R_data['R_framework_directory'] .
-                           '] $application_directory[' . 
-                           print_r(self::$R_data['application_directory'], true) . 
-                           '].';
-            // 5 :: Mon May xxxxxxxxxxxxxxxxxxxxxxxxxxx
-            $msg_token = 'd9c5ca131ab8615a1738c340cf44c4ff' . 
-                         'xxxxxxxxxxxxxxxxxxxxxxxxxxx';
-            $token_generation_date = '2026xxxxxxxxxxxxxxxxxxxxxxxxxxx';
-            $token = array(
-                     'token'                   => $msg_token, 
-                     'token_generation_date'   => $token_generation_date, 
-                     'request_type'            => __METHOD__, 
-                     'code'                    => 200, 
-                     'clr_ssl_msg'             => $clr_ssl_msg);
-            $this->error_log(
-                   $clr_ssl_msg, 
-                   \LOG_NOTICE, 
-                   \E_NOTICE, 
-                   __LINE__, 
-                   __METHOD__, 
-                   __FILE__, 
-                   $token);
-
-            /*
-            5 :: Wednesday, August 7, 2024 @ 0530 hrs.
-            Last Modified: Saturday, August 1, 2026 @ 0201 hrs.
-
-            switch(strtolower($path_type)){
-                case 'R_framework_directory':
-                    return self::$R_data['R_framework_directory'];
-                case 'application_directory':
-                    return self::$R_data['application_directory'];
-                case 'registry_directory_endpoints':
-                    return self::$R_data['R_paths']['RESOURCE_REGISTRY'];
-                case 'http': 
-                    return self::$R_data['R_paths']['HTTP']['uri'];
-                case 'https': 
-                    return self::$R_data['R_paths']['HTTPS']['uri'];
-                case 'directory': 
-                    return self::$R_data['R_paths']['HTTPS']['path'];
-                case 'application_http': 
-                    return self::$R_data['R_paths']['HTTP']['APPLICATION']['uri'];
-                case 'application_https': 
-                    return self::$R_data['R_paths']['HTTPS']['APPLICATION']['uri'];
-                case 'application_path': 
-                    return self::$R_data['R_paths']['HTTPS']['APPLICATION']['path'];
-                case 'framework_http': 
-                    return self::$R_data['R_paths']['HTTP']['FRAMEWORK']['uri'];
-                case 'framework_https': 
-                    return self::$R_data['R_paths']['HTTPS']['FRAMEWORK']['uri'];
-                case 'framework_path': 
-                    return self::$R_data['R_paths']['HTTPS']['FRAMEWORK']['path'];
-                case 'framework_path': 
-                    return self::$R_data['R_paths']['HTTPS']['FRAMEWORK']['path'];
-                case 'running_http':
-                    return self::$R_data['R_paths']['RUNNING']['HTTP'];
-                case 'running_https':
-                    return self::$R_data['R_paths']['RUNNING']['HTTPS'];
-                case 'running_directory':
-                    return self::$R_data['R_paths']['RUNNING']['DIRECTORY'];
-                case 'clr_ssl_rasl_http':
-                    return self::$R_data['R_paths']['CSS-RASL']['HTTP'];
-                case 'clr_ssl_rasl_https':
-                    return self::$R_data['R_paths']['CSS-RASL']['HTTPS'];
-                case 'clr_ssl_rasl_directory':
-                    return self::$R_data['R_paths']['CSS-RASL']['DIRECTORY'];
-                case 'crnrstn_soap_http':
-                    return self::$R_data['R_paths']['CRNRSTN_SOAP']['HTTP'];
-                case 'crnrstn_soap_https':
-                    return self::$R_data['R_paths']['CRNRSTN_SOAP']['HTTPS'];
-                case 'crnrstn_soap_directory':
-                    return self::$R_data['R_paths']['CRNRSTN_SOAP']['DIRECTORY'];
-            }
-
-            */
-
-            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-             * CRNRSTN :: Lightsaber
-             * RoCEv2 SOAP Services 
-             * Layer system registry 
-             * root path initialization.
-             *
-             *
-             * 5
-             *
-             * Friday, August 2, 2024 @ 0512 hrs.
-             *
-             */
-            $tmp_dir_root_registry = self::$R_data['R_framework_directory'] .
-                                     $tmp_slsh . 
-                                     'class' . 
-                                     $tmp_slsh . 
-                                     'registry' . 
-                                     $tmp_slsh;
-
-            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-             * The Lightbox Helper
-             * by eVifweb®
-             * will load the native
-             * resource registry.
-             *
-             *
-             * 5 :: Friday, July 12, 2024 @ 0640 hrs.
-             *
-             */
-            $tmp_registered_name                = array('crnrstn_registry_user' => 1);
-            $tmp_file_path                      = array($tmp_dir_root_registry . 
-                                                  'crnrstn.registry_user.class.php');
-            $tmp_load_method                    = 'require_once';
-            $tmp_resource_type                  = 'CLASS_DEFINITION';
-            $tmp_file_hash_algorithm_override   = self::$R_data['hmac_algorithm'];
-
-            if($this->is_valid_registered_resource(
-                      $tmp_registered_name, 
-                      $tmp_file_path, 
-                      $tmp_load_method, 
-                      $tmp_resource_type) !== false)
-            {
-
-                /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                 * This is a valid resource 
-                 * for which to be looking 
-                 * to load the resource 
-                 * definition file. 
-                 *
-                 *
-                 * 5 :: Monday, July 8, 2024 @ 0302 hrs.
-                 *
-                 */
-                if(!($this->crnrstn_include_file(
-                            __METHOD__, 
-                            $tmp_file_path, 
-                            $tmp_load_method, 
-                            $tmp_file_hash_algorithm_override) !== false))
-                {
-
-                    /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                     * Global function 
-                     * definition file 
-                     * load error. 
-                     *
-                     *
-                     * 5
-                     *
-                     * Monday, July 8, 2024 @ 0303 hrs.
-                     *
-                     * HOOOSTON, VE HAFF PROBLEM!
-                     * https://www.wired.com/2011/04/alt-text-spacecraft/
-                     *
-                     */
-                    throw new \Exception('File not found. ' . 
-                        'The CRNRSTN :: Lightsaber RoCEv2 ' . 
-                        'SOAP Services Layer Resource ' . 
-                        'Registry User class definition ' . 
-                        'file ' . 
-                        $tmp_file_path . 
-                        ', could not be found.');
-
-                }
-
-                foreach($tmp_registered_name as 
-                    $tmp_name_str => $index)
-                {
-
-                    switch($tmp_resource_type){
-                        case 'CLASS_DEFINITION':
-
-                            if(class_exists(__NAMESPACE__ . '\\' . $tmp_name_str)){
-
-                                $clr_ssl_msg = 'File load success. ' . 
-                                               'Registered class resource: ' . 
-                                               \strval($tmp_name_str) . '.';
-                                // 5 :: Mon May xxxxxxxxxxxxxxxxxxxxxxxxxxx
-                                $msg_token = 'd9c5ca131ab8615a1738c340cf44c4ff' . 
-                                             'xxxxxxxxxxxxxxxxxxxxxxxxxxx';
-                                $token_generation_date = '2026xxxxxxxxxxxxxxxxxxxxxxxxxxx';
-                                $token = array(
-                                         'token'                   => $msg_token, 
-                                         'token_generation_date'   => $token_generation_date, 
-                                         'request_type'            => __METHOD__, 
-                                         'code'                    => 200, 
-                                         'clr_ssl_msg'             => $clr_ssl_msg);
-                                $this->error_log(
-                                      $clr_ssl_msg, 
-                                      \LOG_NOTICE, 
-                                      \E_NOTICE, 
-                                      __LINE__, 
-                                      __METHOD__, 
-                                      __FILE__, 
-                                      $token);
-
-                                /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                                 * Return true for 
-                                 * file load success. 
-                                 *
-                                 *
-                                 * 5
-                                 *
-                                 * Wednesday, August 7, 2024 @ 0546 hrs.
-                                 *
-                                 */
-                                return true;
-
-                            }else{
-
-                                $clr_ssl_msg = 'File load failed. ' . 
-                                               'Class resource: ' . 
-                                               \strval($tmp_name_str) . 
-                                               '.';
-                                // 5 :: Mon May xxxxxxxxxxxxxxxxxxxxxxxxxxx
-                                $msg_token = 'd9c5ca131ab8615a1738c340cf44c4ff' . 
-                                             'xxxxxxxxxxxxxxxxxxxxxxxxxxx';
-                                $token_generation_date = '2026xxxxxxxxxxxxxxxxxxxxxxxxxxx';
-                                $token = array(
-                                         'token'                   => $msg_token, 
-                                         'token_generation_date'   => $token_generation_date, 
-                                         'request_type'            => __METHOD__, 
-                                         'code'                    => 200, 
-                                         'clr_ssl_msg'             => $clr_ssl_msg);
-                                $this->error_log(
-                                       $clr_ssl_msg, 
-                                       \LOG_ERR, 
-                                       \E_ERROR, 
-                                       __LINE__, 
-                                       __METHOD__, 
-                                       __FILE__, 
-                                       $token);
-
-                            }
-
-                        break;
-                        case 'FUNCTION_DEFINITION':
-
-                            if(function_exists(__NAMESPACE__ . '\\' . $tmp_name_str)){
-
-                                $clr_ssl_msg = 'File load success. ' . 
-                                               'Registered function resource: ' . 
-                                               \strval($tmp_name_str) . 
-                                               '.';
-                                // 5 :: Mon May xxxxxxxxxxxxxxxxxxxxxxxxxxx
-                                $msg_token = 'd9c5ca131ab8615a1738c340cf44c4ff' . 
-                                             'xxxxxxxxxxxxxxxxxxxxxxxxxxx';
-                                $token_generation_date = '2026xxxxxxxxxxxxxxxxxxxxxxxxxxx';
-                                $token = array(
-                                         'token'                   => $msg_token, 
-                                         'token_generation_date'   => $token_generation_date, 
-                                         'request_type'            => __METHOD__, 
-                                         'code'                    => 200, 
-                                         'clr_ssl_msg'             => $clr_ssl_msg);
-                                $this->error_log(
-                                      $clr_ssl_msg, 
-                                      \LOG_NOTICE, 
-                                      \E_NOTICE, 
-                                      __LINE__, 
-                                      __METHOD__, 
-                                      __FILE__, 
-                                      $token);
-
-                                /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                                 * Return true for 
-                                 * file load success. 
-                                 *
-                                 *
-                                 * 5
-                                 *
-                                 * Wednesday, August 7, 2024 @ 0546 hrs.
-                                 *
-                                 */
-                                return true;
-
-                            }else{
-
-                                $clr_ssl_msg = 'File load failed. ' . 
-                                               'Function resource: ' . 
-                                               \strval($tmp_name_str) . 
-                                               '.';
-                                // 5 :: Mon May xxxxxxxxxxxxxxxxxxxxxxxxxxx
-                                $msg_token = 'd9c5ca131ab8615a1738c340cf44c4ff' . 
-                                             'xxxxxxxxxxxxxxxxxxxxxxxxxxx';
-                                $token_generation_date = '2026xxxxxxxxxxxxxxxxxxxxxxxxxxx';
-                                $token = array(
-                                         'token'                   => $msg_token, 
-                                         'token_generation_date'   => $token_generation_date, 
-                                         'request_type'            => __METHOD__, 
-                                         'code'                    => 200, 
-                                         'clr_ssl_msg'             => $clr_ssl_msg);
-                                $this->error_log(
-                                       $clr_ssl_msg, 
-                                       \LOG_ERR, 
-                                       \E_ERROR, 
-                                       __LINE__, 
-                                       __METHOD__, 
-                                       __FILE__, 
-                                       $token);
-
-                            }
-
-                        break;
-                        case 'RUNTIME_EXECUTABLE':
-
-                            $clr_ssl_msg = 'File load success. ' . 
-                                           'Registered runtime ' . 
-                                           'executable resource: ' . 
-                                           \strval($tmp_name_str) . 
-                                           '.';
-                            // 5 :: Mon May xxxxxxxxxxxxxxxxxxxxxxxxxxx
-                            $msg_token = 'd9c5ca131ab8615a1738c340cf44c4ff' . 
-                                         'xxxxxxxxxxxxxxxxxxxxxxxxxxx';
-                            $token_generation_date = '2026xxxxxxxxxxxxxxxxxxxxxxxxxxx';
-                            $token = array(
-                                     'token'                   => $msg_token, 
-                                     'token_generation_date'   => $token_generation_date, 
-                                     'request_type'            => __METHOD__, 
-                                     'code'                    => 200, 
-                                     'clr_ssl_msg'             => $clr_ssl_msg);
-                            $this->error_log(
-                                   $clr_ssl_msg, 
-                                   \LOG_NOTICE, 
-                                   \E_NOTICE, 
-                                   __LINE__, 
-                                   __METHOD__, 
-                                   __FILE__, 
-                                   $token);
-
-                            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                             * Return true for 
-                             * file load success. 
-                             *
-                             *
-                             * 5
-                             *
-                             * Wednesday, August 7, 2024 @ 0546 hrs.
-                             *
-                             */
-                            return true;
-
-                        break;
-
-                    }
-
-                }
-
-            }else{
-
-                $clr_ssl_msg = 'File load suppressed. ' . 
-                               'The system file for the ' . 
-                               'definition of ' . 
-                               $tmp_registered_name . ', ' . 
-                               $tmp_file_path . 
-                               ', was not loaded ' . 
-                               'during construction.';
-                // 5 :: Mon May xxxxxxxxxxxxxxxxxxxxxxxxxxx
-                $msg_token = 'd9c5ca131ab8615a1738c340cf44c4ff' . 
-                             'xxxxxxxxxxxxxxxxxxxxxxxxxxx';
-                $token_generation_date = '2026xxxxxxxxxxxxxxxxxxxxxxxxxxx';
-                $token = array(
-                         'token'                   => $msg_token, 
-                         'token_generation_date'   => $token_generation_date, 
-                         'request_type'            => __METHOD__, 
-                         'code'                    => 200, 
-                         'clr_ssl_msg'             => $clr_ssl_msg);
-                $this->error_log(
-                       $clr_ssl_msg, 
-                       \LOG_NOTICE, 
-                       \E_NOTICE, 
-                       __LINE__, 
-                       __METHOD__, 
-                       __FILE__, 
-                       $token);
-
-            }
-
-            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-             * Return false for 
-             * file load suppressed. 
-             *
-             *
-             * 5
-             *
-             * Wednesday, August 7, 2024 @ 0545 hrs.
-             *
-             */
-            return false;
-
-        }catch(\Exception $e){
-
-            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-             * Exception handling performed 
-             * by the Logging Services Layer 
-             * of the CRNRSTN :: Lightsaber 
-             * RoCEv2 SOAP Services 
-             * Layer (CLR-SSL). 
-             *
-             * Allow the CLR-SSL to handle 
-             * this exception per the 
-             * configured logging profile of 
-             * the running application on 
-             * this server. 
-             *
-             *
-             * 5
-             *
-             * Sunday, June 30, 2024 @ 1547 hrs.
-             * Last Modified: Friday, February 27, 2026 @ 0233 hrs.
-             *
-             */
-            $this->catch_exception(
-                   $e, 
-                   \LOG_ERR, 
-                   __METHOD__, 
-                   __NAMESPACE__);
-
-            return false;
-
-        }
 
     }
 
@@ -20628,7 +14717,7 @@ $tmp_get_param_run_data .
                      * See, system_file_active_attributes_profile(), 
                      * for the runtime settings 
                      * overrides in the file: 
-                     * _lightbox_helper/_config
+                     * _R/_config
                      * /defaults
                      * /_crnrstn.system_settings.inc.php.
                      *
@@ -21034,141 +15123,14 @@ $tmp_get_param_run_data .
                          <b>$framework_directory:</b> ' . 
                          self::$R_data['R_framework_directory'] . '</div></body></html>';
 
-                    $this->crnrstn_boot('_crnrstn_native_resource_registry');
 
-                    error_log('[lnum ' . 
-                        __LINE__ . '] [class ' . 
-                        __CLASS__ . 
-                        '] Finished!');
-
-                    $tmp_batch_resource_pipe = 'bitmask|' . 
-                                               'crnrstn_bitflip_manager|' . 
-                                               '_crnrstn_system_paths_initialization|' .
-                                               'crnrstn.system_path_initialization.runtime_exe.php|' . 
-                                               '_crnrstn_int_return|' . 
-                                               'crnrstn.constants_load.runtime_exe.php|' . 
-                                               '_crnrstn_system_link_library|';
-                    $this->queue_registered_resource($tmp_batch_resource_pipe);
-                    $this->flush_registered_resource_queue();
-
-                    /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                     * Initialize Integer Constants 
-                     * for the CLR-SSL Icy Digital 
-                     * ITCC Bitmask Integer State 
-                     * (Bit Flip) Management 
-                     * Services Layer. 
-                     *
-                     *
-                     * 5 :: Tuesday, March 10, 2026 @ 1158 hrs.
-                     *
-                     */
-                    $this->crnrstn_boot('crnrstn_bitflip_manager');
-
-                    error_log('[lnum ' . 
-                        __LINE__ . '] [class ' . 
-                        __METHOD__ . 
-                        '] R_bitflip_mgr class=[' . 
-                        \get_class(self::$_R['kivotos']->R['bitflip_mgr']) .
-                        ']Finished when the class is right!');
 
                     die();
 
-                    $tmp_path              = array();
-                    $application_directory = $this->get_crnrstn('application_directory');
-                    $framework_directory   = $this->get_crnrstn('R_framework_directory');
-
-                    $tmp_path['config_system_paths']            = $_SERVER['DOCUMENT_ROOT'] . \DIRECTORY_SEPARATOR .
-                                                                    $application_directory . \DIRECTORY_SEPARATOR .
-                                                                    $framework_directory . \DIRECTORY_SEPARATOR .
-                                                                    '_config' . \DIRECTORY_SEPARATOR .
-                                                                    'system_paths' . \DIRECTORY_SEPARATOR ;
-                    $tmp_path['config_integer_constants']       = $_SERVER['DOCUMENT_ROOT'] . \DIRECTORY_SEPARATOR .
-                                                                    $application_directory . \DIRECTORY_SEPARATOR .
-                                                                    $framework_directory . \DIRECTORY_SEPARATOR .
-                                                                    '_config' . \DIRECTORY_SEPARATOR .
-                                                                    'integer_constants' . \DIRECTORY_SEPARATOR ;
-
-                    /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                     * This static system registry 
-                     * resource object initialization 
-                     * resource array was copied from 
-                     * The CRNRSTN :: Lightsaber 
-                     * RoCEv2 SOAP Services Layer 
-                     * (CLR-SSL) Object System 
-                     * Registry Boot Sector. 
-                     *
-                     *
-                     * 5 ::
-                     *
-                     * Monday, October 27, 2025 @ 0847 hrs.
-                     *
-                     */
-                    return array(
-                        '_crnrstn_hash'                           => 'FUNCTION_DEFINITION', 
-                        '_crnrstn_crypto_rand_secure'             => 'FUNCTION_DEFINITION', 
-                        '_crnrstn_generate_new_key'               => 'FUNCTION_DEFINITION', 
-                        '_crnrstn_return_micro_time'              => 'FUNCTION_DEFINITION', 
-                        '_crnrstn_wall_time'                      => 'FUNCTION_DEFINITION', 
-                        '_crnrstn_pretty_elapsed_time'            => 'FUNCTION_DEFINITION', 
-                        '_crnrstn_elapsed_time_multi_' . 
-                        'language_cache'                          => 'FUNCTION_DEFINITION', 
-                        '_crnrstn_system_paths_initialization'    => 'FUNCTION_DEFINITION', 
-                        $tmp_path['config_system_paths'] . 
-                        'crnrstn.system_path_initialization.' . 
-                        'runtime_exe.php'                         => 'RUNTIME_EXECUTABLE', 
-                        '_crnrstn_int_return'                     => 'FUNCTION_DEFINITION', 
-                        $tmp_path['config_integer_constants'] . 
-                        'crnrstn.constants_load.runtime_exe.php'  => 'RUNTIME_EXECUTABLE', 
-                        'crnrstn_ip_authorization_manager'        => 'CLASS_DEFINITION', 
-                        '_crnrstn_system_link_library'            => 'FUNCTION_DEFINITION');
+            
 
                 break;
                 default:
-
-                    /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                     * Initialize the data 
-                     * load queue sequence 
-                     * position tracking 
-                     * integer. 
-                     *
-                     */
-                    $tmp_load_queue_pos = 0;
-
-                    if($name != __NAMESPACE__ . '\crnrstn::object_boot'){
-
-                        error_log(
-                            __LINE__ . 
-                            ' ' . 
-                            __METHOD__ . 
-                            ' UNKNOWN $name[' . 
-                            \strval($name) . 
-                            '].');
-
-                    }else{
-
-                        error_log(
-                            __LINE__ . 
-                            ' ' . 
-                            __METHOD__ . 
-                            ' $name[' . 
-                            \strval($name) . 
-                            '].');
-                        die();
-
-                        $tmp_path_ARRAY = array();
-                        $tmp_slsh                               = \DIRECTORY_SEPARATOR;
-                        $tmp_path                               = $tmp_slsh . 
-                                                                  self::$R_data['R_framework_directory'] .
-                                                                  $tmp_slsh;
-                        $tmp_crnrstn_root                       = self::$R_data['application_directory'];
-                        $tmp_path_ARRAY['config_defaults']      = $tmp_crnrstn_root . 
-                                                                  $tmp_path . 
-                                                                  '_config' . 
-                                                                  $tmp_slsh . 
-                                                                  'defaults';
-
-
-                    }
 
                     /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                      * Return an instantiation of 
@@ -21183,10 +15145,12 @@ $tmp_get_param_run_data .
                      *
                      * self::$oCRNRSTN_ORESL_MGR = new crnrstn_openssl_encryption_rotation_services_manager($this);
                      *
-                     *
-                    self::$_R['kivotos']->R['oersl_mgr'] = $this->return_registered_resource(
-                                                                  'new', 
-                                                                  'crnrstn_openssl_encryption_rotation_services_manager');
+                     * CLR-SSL Resource Registry 
+                     * Prototyping (2024-2026): 
+                     * -----
+                     * self::$_R['kivotos']->R['oersl_mgr'] = $this->return_registered_resource(
+                     *                                               'new', 
+                     *                                               'crnrstn_openssl_encryption_rotation_services_manager');
                      *
                      */
 
@@ -21208,10 +15172,12 @@ $tmp_get_param_run_data .
                      *
                      * self::$oCRNRSTN_DATABASE = new crnrstn_database_crnrstn($this);
                      *
-                     *
-                    self::$_R['kivotos']->R['db'] = $this->return_registered_resource(
-                                                           'new', 
-                                                           'crnrstn_database_crnrstn');
+                     * CLR-SSL Resource Registry 
+                     * Prototyping (2024-2026): 
+                     * -----
+                     * self::$_R['kivotos']->R['db'] = $this->return_registered_resource(
+                     *                                        'new', 
+                     *                                        'crnrstn_database_crnrstn');
                      */
 
                     /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
@@ -21292,11 +15258,7 @@ $tmp_get_param_run_data .
                         'iso_language_html_default'                 => 1, 
                         'iso_language_html_available_ARRAY'         => 1, 
                         'encryptable_data_types_ARRAY'              => 1, 
-                        'system_creative_element_keys_ARRAY'        => 1, 
-                        'eVifweb_long_HTML'                         => 1, 
-                        'eVifweb_long_TEXT'                         => 1, 
-                        'eVifweb_short_HTML'                        => 1, 
-                        'eVifweb_short_TEXT'                        => 1);
+                        'system_creative_element_keys_ARRAY'        => 1);
 
                         foreach($tmp_static_load_data_key_ARRAY as 
                             $tmp_static_load_data_key => $tmp_flag_int)
@@ -21559,7 +15521,7 @@ $tmp_get_param_run_data .
          * -----
          * In order to properly support 
          * the Lightbox Helper 
-         * by eVifweb, upon client request, 
+         * by eVifweb®, upon client request, 
          * the CSS-RAE will buffer 
          * output raw PNG and JPG 
          * image data, as well as PDF, 
@@ -22011,7 +15973,7 @@ $tmp_get_param_run_data .
          * Initialize CLR-SSL data 
          * structures for:
          *
-         * - locale timezone awareness, 
+         * - locale time zone awareness, 
          * - more robust calculations in 
          *   units of time, 
          * - $_GET channel data 
@@ -22023,15 +15985,13 @@ $tmp_get_param_run_data .
          * Sips coffee.
          *
          * # C # R # N # R # S # T # N # :: # L # I # G # H # T
-         * Initialize timezones.
+         * Initialize time zones.
          *
          * 5 :: Wednesday, November 1, 2023 @ 2331 hrs.
          *
-         * SOURCE :: https://www.php.net/manual/en/timezones.php
+         * SOURCE  :: https://www.php.net/manual/en/timezones.php
          * COMMENT :: https://www.php.net/manual/en/timezones.php#128799
-         *
-         *
-         * info at scheduleplus dot xyz
+         * AUTHOR  :: info at scheduleplus dot xyz
          *
          */
         $this->R_data_write(__METHOD__, 'R_timezone_syntax');
@@ -22080,103 +16040,6 @@ $tmp_get_param_run_data .
         return NULL;
 
     }
-
-/*    function return_runtime_registered_resource_meta($registry_name)
- *    {
- *
- *        /*
- *        5 :: Thursday, July 4, 2024 @ 1219 hrs.
- *
- *        The registered configuration 
- *        resource meta array just 
- *        after initialization. 
- *        -----
- *        self::$reg_res_master_ARRAY[$registry_name][$file_path]['MEMORY_POINTER'][]     = $queue_mem_pointer;
- *        self::$reg_res_master_ARRAY[$registry_name][$file_path]['REGISTER_NAME'][]      = $registry_name;
- *        self::$reg_res_master_ARRAY[$registry_name][$file_path]['FILE_PATH'][]          = $file_path;
- *        self::$reg_res_master_ARRAY[$registry_name][$file_path]['TITLE_HTML'][]         = $title_HTML;
- *        self::$reg_res_master_ARRAY[$registry_name][$file_path]['TITLE_TEXT'][]         = $title_TEXT;
- *        self::$reg_res_master_ARRAY[$registry_name][$file_path]['DESCRIPTION_HTML'][]   = $description_HTML;
- *        self::$reg_res_master_ARRAY[$registry_name][$file_path]['DESCRIPTION_TEXT'][]   = $description_TEXT;
- *        self::$reg_res_master_ARRAY[$registry_name][$file_path]['LASTMODIFIED'][]       = $this->return_micro_time();
- *        self::$reg_res_master_ARRAY[$registry_name][$file_path]['DATECREATED'][]        = $this->return_micro_time();
- *        * /
- *
- *        try{
- *
- *            if(isset(self::$reg_res_master_ARRAY[$registry_name])){
- *
- *                return self::$reg_res_master_ARRAY[$registry_name];
- *
- *            }
- *
- *            //
- *            // HOOOSTON, VE HAFF PROBLEM!
- *            // https://www.wired.com/2011/04/alt-text-spacecraft/
- *            throw new \Exception('Failed to load data for ' .
- *                $registry_name . '. The requested configuration ' .
- *                'resource cannot be loaded.');
- *
- *        }catch(\Exception $e){
- *
- *            if(isset($this->oCRNRSTN)){
- *
- *
- */
-                /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                 * Exception handling performed 
-                 * by the Logging Services Layer 
-                 * of the CRNRSTN :: Lightsaber 
-                 * RoCEv2 SOAP Services 
-                 * Layer (CLR-SSL). 
-                 *
-                 * Allow the CLR-SSL to handle 
-                 * this exception per the 
-                 * configured logging profile of 
-                 * the running application on 
-                 * this server. 
-                 *
-                 *
-                 * 5
-                 *
-                 * Sunday, June 30, 2024 @ 1547 hrs.
-                 * Last Modified: Friday, February 27, 2026 @ 0233 hrs.
-                 *
-                 */
-/*
- *                $this->oCRNRSTN->catch_exception(
- *                                 $e, 
- *                                 \LOG_ERR, 
- *                                 __METHOD__, 
- *                                 __NAMESPACE__);
- *
- *            }else{
- *
- *                //
- *                // ...no CRNRSTN :: eh?
- *                // You silly...
- *                //
- *                // Still gonna send it!
- *                //
- *                //
- *                // 5
- *                //
- *                // Wednesday, June 12, 2024 @ 0152 hrs.
- *                $this->catch_exception(
- *                       $e, 
- *                       \LOG_ERR, 
- *                       __METHOD__, 
- *                       __NAMESPACE__);
- *
- *            }
- *
- *            return '';
- *
- *        }
- *
- *    }
- *
- */
 
     /**
      * R :: Content pending. 
@@ -22568,1627 +16431,6 @@ $tmp_get_param_run_data .
     /**
      * R :: Content pending. 
      *
-     * @param
-     * @param
-     * @param
-     * @return
-     * @access public
-     *
-     */
-    function return_valid_constant(
-             $data, 
-             $system_source_key, 
-             $default_override = NULL)
-    {
-
-        switch($system_source_key){
-            case 'R_debug_mode':
-            case 'R_debug_mode_ARRAY':
-
-                $tmp_has_data = $tmp_message_added = false;
-
-                if(isset($data)){
-
-                    $tmp_has_data = true;
-
-                    /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                     * System input check. 
-                     *
-                     */
-                    if(isset(self::$R_debug_mode_ARRAY[$data]))
-                        return (int) self::$R_debug_mode_ARRAY[$data];
-
-                    $tmp_err_str = 'CRNRSTN :: does not ' . 
-                                   'recognize the debug ' . 
-                                   'mode that has been ' . 
-                                   'provided: (' .
-                                    $this->gettype($data) . 
-                                    ') ' . \strval($data) . '. ';
-
-                    $this->err_message_queue_push(NULL, $tmp_err_str);
-
-                }
-
-                /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                 * System input 
-                 * override check. 
-                 *
-                 */
-                if(isset($default_override)){
-
-                    if($tmp_has_data !== false){
-
-                        $tmp_message_added = true;
-
-                        $tmp_err_str = 'Processing an ' . 
-                                       'internal override for ' . 
-                                       'an unknown system ' . 
-                                       'debug mode. ';
-                        $this->err_message_queue_push(NULL, $tmp_err_str);
-
-                    }
-
-                    if(isset(self::$R_debug_mode_ARRAY[$default_override]))
-                        return (int) self::$R_debug_mode_ARRAY[$default_override];
-
-                }
-
-                /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                 * System settings 
-                 * override check. 
-                 *
-                 */
-                $tmp_R_debug_mode = $this->get_resource(
-                                           'R_debug_mode', 
-                                           0, 
-                                           'CRNRSTN::RESOURCE::DEBUG_MODE');
-
-                if(\is_numeric($tmp_R_debug_mode)){
-
-                    if(($tmp_has_data !== false) && !($tmp_message_added !== false)){
-
-                        $tmp_err_str = 'Processing a system ' . 
-                                       'settings override for ' . 
-                                       'an unknown system ' . 
-                                       'debug mode. ';
-                        $this->err_message_queue_push(NULL, $tmp_err_str);
-
-                    }
-
-                    if(isset(self::$R_debug_mode_ARRAY[$tmp_R_debug_mode])){
-
-                        self::$R_data['R_debug_mode'] = (int) self::$R_debug_mode_ARRAY[$tmp_R_debug_mode];
-                        return (int) self::$R_debug_mode_ARRAY[$tmp_R_debug_mode];
-
-                    }
-
-                }
-
-                return (int) self::$R_data['R_debug_mode'];
-
-            break;
-            case 'phpmailer_debug_mode_ARRAY':
-
-                $tmp_has_data = $tmp_message_added = false;
-
-                if(isset($data)){
-
-                    $tmp_has_data = true;
-
-                    /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                     * System input 
-                     * check. 
-                     *
-                     */
-                    if(isset(self::$phpmailer_debug_mode_ARRAY[$data]))
-                        return (int) self::$phpmailer_debug_mode_ARRAY[$data];
-
-                    $tmp_err_str = 'CRNRSTN :: does not ' . 
-                                   'recognize the PHPMAILER ' . 
-                                   'debug mode that has ' . 
-                                   'been provided: (' .
-                                   $this->gettype($data) . 
-                                   ') ' . \strval($data) . '. ';
-
-                    $this->err_message_queue_push(NULL, $tmp_err_str);
-
-                }
-
-                /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                 * System input 
-                 * override check. 
-                 *
-                 */
-                if(isset($default_override)){
-
-                    if($tmp_has_data !== false){
-
-                        $tmp_message_added = true;
-
-                        $tmp_err_str = 'Processing an internal ' . 
-                                       'override for an unknown ' . 
-                                       'PHPMAILER debug mode. ';
-                        $this->err_message_queue_push(NULL, $tmp_err_str);
-
-                    }
-
-                    if(isset(self::$phpmailer_debug_mode_ARRAY[$default_override]))
-                        return (int) self::$phpmailer_debug_mode_ARRAY[$default_override];
-
-                }
-
-                /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                 * System settings 
-                 * override check. 
-                 *
-                 */
-                $tmp_phpmailer_debug_mode = $this->get_resource(
-                                                   'phpmailer_debug_mode', 
-                                                   0, 
-                                                   'CRNRSTN::RESOURCE::DEBUG_MODE');
-
-                if(is_numeric($tmp_phpmailer_debug_mode)){
-
-                    if(($tmp_has_data !== false) && 
-                        !($tmp_message_added !== false))
-                    {
-
-                        $tmp_err_str = 'Processing a PHPMAILER ' . 
-                                       'settings override for an ' . 
-                                       'unknown PHPMAILER debug mode. ';
-                        $this->err_message_queue_push(NULL, $tmp_err_str);
-
-                    }
-
-                    if(isset(self::$phpmailer_debug_mode_ARRAY[$tmp_phpmailer_debug_mode])){
-
-                        self::$R_data['phpmailer_debug_mode'] = self::$phpmailer_debug_mode_ARRAY[$tmp_phpmailer_debug_mode];
-                        return (int) self::$phpmailer_debug_mode_ARRAY[$tmp_phpmailer_debug_mode];
-
-                    }
-
-                }
-
-                return self::$R_data['phpmailer_debug_mode'];
-
-            break;
-            case 'system_log_output_profile_constants_ARRAY':
-
-                $tmp_has_data = $tmp_message_added = false;
-
-                if(isset($data)){
-
-                    $tmp_has_data = true;
-
-                    /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                     * System input check. 
-                     *
-                     */
-                    if(isset(self::$system_log_output_profile_constants_ARRAY[$data]))
-                        return (int) self::$system_log_output_profile_constants_ARRAY[$data];
-
-                    /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                     * Check all CLR-SSL Logging 
-                     * supported integer constants 
-                     * and bitwise combinations. 
-                     *
-                     */
-                    if(self::$_R['kivotos']->R['logging']->is_valid_output_profile($data) !== false)
-                        return (int) $data;
-
-                    $tmp_err_str = 'CRNRSTN :: does not ' . 
-                                   'recognize the CLR-SSL ' . 
-                                   'Logging output profile ' . 
-                                   'constant that has ' . 
-                                   'been provided: (' . 
-                                   $this->gettype($data) . 
-                                   ') ' . \strval($data) . 
-                                   '. ';
-
-                    $this->err_message_queue_push(NULL, $tmp_err_str);
-
-                }
-
-                /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                 * System input 
-                 * override check. 
-                 *
-                 */
-                if(isset($default_override)){
-
-                    if($tmp_has_data !== false){
-
-                        $tmp_message_added = true;
-
-                        $tmp_err_str = 'Processing an internal ' . 
-                                       'override for an unknown ' . 
-                                       'CLR-SSL Logging output ' . 
-                                       'profile constant. ';
-                        $this->err_message_queue_push(NULL, $tmp_err_str);
-
-                    }
-
-                    if(isset(self::$system_log_output_profile_constants_ARRAY[$default_override]))
-                        return (int) self::$system_log_output_profile_constants_ARRAY[$default_override];
-
-                    /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                     * Check all CLR-SSL 
-                     * Logging supported 
-                     * integer constants 
-                     * and bitwise 
-                     * combinations. 
-                     *
-                     */
-                    if(self::$_R['kivotos']->R['logging']->is_valid_output_profile($default_override) !== false)
-                        return (int) $default_override;
-
-                }
-
-                /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                 * System settings 
-                 * override check. 
-                 *
-                 */
-                $tmp_crnrstn_logging_output_profile = $this->get_resource(
-                                                             'system_logging_output_profile', 
-                                                             0, 
-                                                             'CRNRSTN::RESOURCE::LOGGING');
-                if(is_numeric($tmp_crnrstn_logging_output_profile)){
-
-                    if(($tmp_has_data !== false) && 
-                        !($tmp_message_added !== false))
-                    {
-
-                        $tmp_err_str = 'Processing a CRNRSTN :: settings ' . 
-                                       'override for an unknown CLR-SSL ' . 
-                                       'Logging Output Mode profile ' . 
-                                       'constant. ';
-                        $this->err_message_queue_push(NULL, $tmp_err_str);
-
-                    }
-
-                    if(isset(self::$system_log_output_profile_constants_ARRAY[$tmp_crnrstn_logging_output_profile])){
-
-                        self::$system_default_logging_output_profile = self::$system_log_output_profile_constants_ARRAY[$tmp_crnrstn_logging_output_profile];
-                        return (int) self::$system_log_output_profile_constants_ARRAY[$tmp_crnrstn_logging_output_profile];
-
-                    }
-
-                    /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                     * Check all CLR-SSL Logging 
-                     * supported integer constants 
-                     * and bitwise combinations. 
-                     *
-                     */
-                    if(self::$_R['kivotos']->R['logging']->is_valid_output_profile($tmp_crnrstn_logging_output_profile) !== false){
-
-                        self::$system_default_logging_output_profile = $tmp_crnrstn_logging_output_profile;
-                        return (int) $tmp_crnrstn_logging_output_profile;
-
-                    }
-
-                }
-
-                return self::$system_default_logging_output_profile;
-
-            break;
-            case 'env_err_reporting_profile_ARRAY':
-
-                /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                 * This should, at 
-                 * least, be a number. 
-                 *
-                 */
-                if(!is_numeric($data))
-                    return $default_override;
-
-                return (int) $data;
-
-            break;
-            case 'env_html_comments_mode_ARRAY':
-                /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                 * Where, $system_html_comments_mode = 
-                 * - CRNRSTN_HTML_COMMENTS_SILENT_GOLD
-                 * - CRNRSTN_HTML_COMMENTS_NONE
-                 * - CRNRSTN_HTML_COMMENTS_CDN_STABILITY_CONTROL_ENABLED
-                 * - CRNRSTN_HTML_COMMENTS_ENLARGED_PHYLACTERIES
-                 * - CRNRSTN_HTML_COMMENTS_FULL
-                 *
-                 */
-
-                /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                 * The input should 
-                 * match an existing 
-                 * integer value. 
-                 *
-                 */
-                if(isset(self::$html_comments_profile_ARRAY[$data]))
-                    return (int) $data;
-
-                /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                 * There is a string 
-                 * value we can 
-                 * lookup, too. 
-                 *
-                 */
-                switch($data){
-                    case 'CRNRSTN_HTML_COMMENTS_SILENT_GOLD':
-                    case self::$R_data['int_flag']['CRNRSTN_HTML_COMMENTS_SILENT_GOLD']:
-
-                        return self::$R_data['int_flag']['CRNRSTN_HTML_COMMENTS_SILENT_GOLD'];
-
-                    case 'CRNRSTN_HTML_COMMENTS_NONE':
-                    case self::$R_data['int_flag']['CRNRSTN_HTML_COMMENTS_NONE']:
-
-                        return self::$R_data['int_flag']['CRNRSTN_HTML_COMMENTS_NONE'];
-
-                    case 'CRNRSTN_HTML_COMMENTS_CDN_STABILITY_CONTROL_ENABLED':
-                    case self::$R_data['int_flag']['CRNRSTN_HTML_COMMENTS_CDN_STABILITY_CONTROL_ENABLED']:
-
-                        return self::$R_data['int_flag']['CRNRSTN_HTML_COMMENTS_CDN_STABILITY_CONTROL_ENABLED'];
-
-                    case 'CRNRSTN_HTML_COMMENTS_ENLARGED_PHYLACTERIES':
-                    case self::$R_data['int_flag']['CRNRSTN_HTML_COMMENTS_ENLARGED_PHYLACTERIES']:
-
-                        return self::$R_data['int_flag']['CRNRSTN_HTML_COMMENTS_ENLARGED_PHYLACTERIES'];
-
-                    case 'CRNRSTN_HTML_COMMENTS_FULL':
-                    case self::$R_data['int_flag']['CRNRSTN_HTML_COMMENTS_FULL']:
-
-                        return self::$R_data['int_flag']['CRNRSTN_HTML_COMMENTS_FULL'];
-
-                    break;
-
-                }
-
-                /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                 * The input should 
-                 * be a number. 
-                 *
-                 */
-                if(!is_numeric($data))
-                    return self::$R_data['int_flag']['CRNRSTN_HTML_COMMENTS_FULL'];
-
-                return self::$R_data['int_flag']['CRNRSTN_HTML_COMMENTS_FULL'];
-
-            break;
-            default:
-                /* [Sun Dec 17 23:32:29.788837 2023] [:error] [pid 40134] 
-                 * [client 172.16.225.1:51217] 1985 crnrstn UNKNOWN SWITCH 
-                 * CASE[env_err_reporting_profile_ARRAY].
-                 *
-                 * [Sun Dec 17 23:32:29.788907 2023] [:error] [pid 40134] 
-                 * [client 172.16.225.1:51217] 1985 crnrstn UNKNOWN SWITCH 
-                 * CASE[env_html_comments_mode_ARRAY].
-                 *
-                 */
-
-                error_log(__LINE__ . 
-                    ' crnrstn Unknown switch case [' . 
-                    \strval($system_source_key) . '].');
-
-            break;
-
-        }
-
-        return '';
-
-    }
-
-    /**
-     * R :: Content pending. 
-     *
-     * @param
-     * @param
-     * @param
-     * @return
-     * @access private
-     *
-     */
-    private function _______demo_(
-                     $data, 
-                     $data_key, 
-                     $data_type_family)
-    {
-        $index = $ttl = $spool_resource = $env_key = '';
-
-        switch('xxxxxxxxxxxx'){
-            case 'xxxxxxxxxxxx_openssl_cipher_lib':
-
-                $tmp_cipher = strtolower(trim($data));
-
-                /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                 * Persist the results 
-                 * of this costly 
-                 * decision in session. 
-                 *
-                 */
-                if(!$this->isset_resource(
-                           'data_value', 
-                           $data_key, 
-                           $data_type_family, 
-                           self::$R_data['int_flag']['R_channel_SESSION']) == true)
-                {
-
-                    /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                     * Do we need to [RUNTIME] 
-                     * load the server 
-                     * OpenSSL ciphers? 
-                     *
-                     */
-                    if(self::$R_data[self::$R_data['R_cluster_id']][self::$R_data['R_node_id']]['R_OpenSSL_config']['cipher']['default'][self::$R_data['int_flag']['R_integer']] == -1){
-
-                        if(!isset(self::$_R['kivotos']->R['env'])){
-
-                            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                             * Return an instantiation of 
-                             * The CRNRSTN :: Lightsaber 
-                             * RoCEv2 SOAP Services Layer 
-                             * (CLR-SSL) Server 
-                             * environment's objectification. 
-                             *
-                             *
-                             * 5 :: Monday, July 8, 2024 @ 0639 hrs.
-                             *
-                             * $this->oCRNRSTN_ENV = new crnrstn_environment($this);
-                             *
-                             */
-                            self::$_R['kivotos']->R['env'] = $this->return_registered_resource(
-                                                                    'new', 
-                                                                    'crnrstn_environment');
-
-                            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                             * Initialization of 
-                             * CRNRSTN :: User. 
-                             *
-                             */
-                            self::$_R['kivotos']->R['usr'] = self::$_R['kivotos']->R['env']->return_ENV_oCRNRSTN_USR();
-
-                        }
-
-                        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                         * Load available 
-                         * (on the server) 
-                         * OpenSSL ciphers. 
-                         *
-                         */
-                        self::$R_data[self::$R_data['R_cluster_id']][self::$R_data['R_node_id']]['R_OpenSSL_config']['cipher']['options']['server'] = self::$_R['kivotos']->R['env']->openssl_get_cipher_methods(
-                                                                                                                                                                                      false, 
-                                                                                                                                                                                      false);
-
-                        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                         * Update the internal 
-                         * reference data structure 
-                         * per the server's available 
-                         * OpenSSL ciphers and the 
-                         * input data. 
-                         *
-                         * CRNRSTN :: UGC Data 
-                         * Validation [_openssl_cipher_lib]
-                         *
-                         */
-                        foreach((array) self::$R_data[self::$R_data['R_cluster_id']][self::$R_data['R_node_id']]['R_OpenSSL_config']['cipher']['options']['server'] as 
-                            $cipher_index => $cipher_name)
-                        {
-                            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                             * TODO :: Is it a guarantee that 
-                             *         the server hash name 
-                             *         will always be lowercase? 
-                             *
-                             */
-
-                            /*error_log(__LINE__ . 
-                             *    ' crnrstn [\'OPTIONS\'][\'SERVER\'] ' . 
-                             *    'openssl_cipher $cipher_name[' . 
-                             *    $cipher_name . 
-                             *    '].');
-                             *
-                             */
-
-                            $tmp_lower_hash = \strtolower($cipher_name);
-                            self::$R_data[self::$R_data['R_cluster_id']][self::$R_data['R_node_id']]['R_OpenSSL_config']['cipher']['options']['ISACTIVE'][$tmp_lower_hash] = $cipher_index;
-
-                            if($tmp_lower_hash == $tmp_cipher){
-
-                                self::$openssl_cipher_int = $cipher_index;
-                                self::$R_data[self::$R_data['R_cluster_id']][self::$R_data['R_node_id']]['R_OpenSSL_config']['cipher']['default'][self::$R_data['int_flag']['R_integer']] = $cipher_index;
-                                self::$R_data[self::$R_data['R_cluster_id']][self::$R_data['R_node_id']]['R_OpenSSL_config']['cipher']['default']['name']          = $tmp_cipher = $cipher_name;
-
-                                /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                                 * Set the environment 
-                                 * OpenSSL cipher 
-                                 * profile. 
-                                 *
-                                 */
-                                self::$_R['kivotos']->R['env']->set_openssl_cipher_profile(
-                                                                $cipher_name, 
-                                                                $data_key, 
-                                                                $data_type_family);
-
-                                /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                                 * The CRNRSTN :: Lightsaber 
-                                 * RoCEv2 SOAP Services Layer 
-                                 * (CLR-SSL) Multi-Channel 
-                                 * Decoupled Data Object 
-                                 * (MC-DDO) Data Storage 
-                                 * Services Layer. 
-                                 *
-                                 *
-                                 * 5
-                                 *
-                                 * CRNRSTN :: UGC data 
-                                 * input [_openssl_cipher_lib]
-                                 *
-                                 */
-                                $tmp_output = $this->add_resource(
-                                                     $data_key, 
-                                                     $tmp_cipher, 
-                                                     $data_type_family, 
-                                                     self::$R_data['int_flag']['R_channel_SESSION'], 
-                                                     0);
-                                $this->add_resource(
-                                       $data_key . '_index', 
-                                       $cipher_index, 
-                                       $data_type_family, 
-                                       self::$R_data['int_flag']['R_channel_SESSION'], 
-                                       0);
-
-                                $tmp_ddo_write = true;
-
-                            }
-
-                        }
-
-                        if(!$this->isset_resource(
-                                   'data_value', 
-                                   $data_key, 
-                                   $data_type_family, 
-                                   self::$R_data['int_flag']['R_channel_SESSION']) == true)
-                        {
-
-                            $tmp_force_data_err = true;
-                            $tmp_graceful_err   = false;
-
-                            //foreach(self::$openssl_cipher_preferred_ARRAY as $openssl_cipher_index => $openssl_cipher_name){
-                            foreach(self::$R_data[self::$R_data['R_cluster_id']][self::$R_data['R_node_id']]['R_OpenSSL_config']['cipher']['preferred'] as 
-                                $openssl_cipher_index => $openssl_cipher_name)
-                            {
-
-                                //if(isset(self::$openssl_ARRAY['cipher']['options']['ISACTIVE'][strtolower($openssl_cipher_index)])){
-                                if(isset(self::$R_data[self::$R_data['R_cluster_id']][self::$R_data['R_node_id']]['R_OpenSSL_config']['cipher']['options']['ISACTIVE'][\strtolower($openssl_cipher_index)])){
-
-                                    /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                                     * Use this system 
-                                     * verified and 
-                                     * compatible algorithm. 
-                                     *
-                                     */
-                                    $tmp_cipher = $openssl_cipher_name;
-
-                                    $tmp_graceful_err = true;
-
-                                    break 1;
-
-                                }
-
-                            }
-
-                            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                             * CRNRSTN :: UGC Data 
-                             * Validation error 
-                             * Message [_openssl_cipher_lib]
-                             *
-                             */
-                            if($tmp_graceful_err == true){
-
-                                /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                                 * Set environment 
-                                 * OpenSSL profile 
-                                 * from list of 
-                                 * preferred. 
-                                 *
-                                 */
-                                self::$_R['kivotos']->R['env']->set_openssl_cipher_profile(
-                                                                $tmp_cipher, 
-                                                                $data_key, 
-                                                                $data_type_family);
-                                $tmp_err_str = 'CRNRSTN :: could not ' . 
-                                               'recognize the provided ' . 
-                                               'OpenSSL cipher, ' . 
-                                               \strval($data) . 
-                                               ', that is to be used ' . 
-                                               'when encrypting and ' . 
-                                               'decrypting data. The ' . 
-                                               'system OpenSSL cipher has ' . 
-                                               'been manually set to, "' . 
-                                               $tmp_cipher . '". ' . 
-                                               $this->data_report(
-                                                      $data, 
-                                                      'CRNRSTN :: MC-DDO UGC Input Data Report');
-
-                            }else{
-
-                                /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                                 * Set environment 
-                                 * OpenSSL profile 
-                                 * from default. 
-                                 *
-                                 */
-                                self::$_R['kivotos']->R['env']->set_openssl_cipher_profile(
-                                                                NULL, 
-                                                                $data_key, 
-                                                                $data_type_family);
-                                $tmp_err_str = 'CRNRSTN :: could not ' . 
-                                               'recognize the provided ' . 
-                                               'OpenSSL cipher, ' . 
-                                               \strval($data) . 
-                                               ', that is to be used when ' . 
-                                               'encrypting and decrypting ' . 
-                                               'data. No OpenSSL cipher ' . 
-                                               'could be selected. ' . 
-                                               $this->data_report(
-                                                      $data, 
-                                                      'CRNRSTN :: MC-DDO UGC Input Data Report');
-
-                            }
-
-                            /*error_log(__LINE__ . ' crnrstn $tmp_cipher[' . 
-                             *    $tmp_cipher . ']. $data_key[' . $data_key . ']. 
-                             *    self::$openssl_ARRAY[' . 
-                             *    print_r(self::$openssl_ARRAY['cipher']['options']['ISACTIVE'], true) . 
-                             *    '].');
-                             *
-                             */
-
-                            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                             * The CRNRSTN :: Lightsaber 
-                             * RoCEv2 SOAP Services Layer 
-                             * (CLR-SSL) Multi-Channel 
-                             * Decoupled Data Object 
-                             * (MC-DDO) Data Storage 
-                             * Services Layer. 
-                             *
-                             *
-                             * 5
-                             *
-                             * # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                             * CRNRSTN :: UGC data 
-                             * input [_openssl_cipher_lib]
-                             *
-                             * $tmp_output = $this->input_data_value(
-                             *                      $tmp_cipher, 
-                             *                      $data_key, 
-                             *                      $data_type_family, 
-                             *                      $index, 
-                             *                (int) self::$R_data['int_flag']['R_channel_SESSION'],  // 5 :: Saturday, July 11, 2026 @ 0248 hrs.
-                             *                      $ttl, 
-                             *                      $spool_resource, 
-                             *                      $env_key);
-                             *
-                             */
-                            $this->input_data_value(
-                                   self::$R_data[self::$R_data['R_cluster_id']][self::$R_data['R_node_id']]['R_OpenSSL_config']['cipher']['options']['ISACTIVE'][strtolower(trim($tmp_cipher))], 
-                                   $data_key . '_index', 
-                                   $data_type_family, 
-                                   $index, 
-                                   self::$R_data['int_flag']['R_channel_SESSION'], 
-                                   $ttl, 
-                                   $spool_resource, 
-                                   $env_key);
-
-                            $tmp_ddo_write = true;
-
-                        }
-
-                    }else{
-
-                        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                         * Set session 
-                         * from runtime. 
-                         *
-                         */
-                        $tmp_cipher = self::$R_data[self::$R_data['R_cluster_id']][self::$R_data['R_node_id']]['R_OpenSSL_config']['cipher']['default']['name'];
-
-                        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                         * The CRNRSTN :: Lightsaber 
-                         * RoCEv2 SOAP Services Layer 
-                         * (CLR-SSL) Multi-Channel 
-                         * Decoupled Data Object 
-                         * (MC-DDO) Data Storage 
-                         * Services Layer. 
-                         *
-                         *
-                         * 5
-                         *
-                         * # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                         * CRNRSTN :: UGC data 
-                         * input [_openssl_cipher_lib]
-                         *
-                         * $tmp_output = $this->input_data_value(
-                         *                      $tmp_cipher, 
-                         *                      $data_key, 
-                         *                      $data_type_family, 
-                         *                      $index, 
-                         *                (int) self::$R_data['int_flag']['R_channel_SESSION'], // 5 :: Saturday, July 11, 2026 @ 0249 hrs.
-                         *                      $ttl, 
-                         *                      $spool_resource, 
-                         *                      $env_key);
-                         *
-                         */
-                        $this->input_data_value(
-                               self::$R_data[self::$R_data['R_cluster_id']][self::$R_data['R_node_id']]['R_OpenSSL_config']['cipher']['options']['ISACTIVE'][strtolower(trim($tmp_cipher))], 
-                               $data_key . '_index', 
-                               $data_type_family, 
-                               $index, 
-                               self::$R_data['int_flag']['R_channel_SESSION'], 
-                               $ttl, 
-                               $spool_resource, 
-                               $env_key);
-
-                        $tmp_ddo_write = true;
-
-                    }
-
-                }else{
-
-                    /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                     * This CRNRSTN :: DDO 
-                     * session powered 
-                     * initialization 
-                     * by-passes server 
-                     * setting lookup 
-                     * and processing. 
-                     *
-                     */
-                    self::$R_data[self::$R_data['R_cluster_id']][self::$R_data['R_node_id']]['R_OpenSSL_config']['cipher']['default'][self::$R_data['int_flag']['R_integer']] = $this->get_resource(
-                                                                                                                                                         $data_key . '_index', 
-                                                                                                                                                         0, 
-                                                                                                                                                         $data_type_family, 
-                                                                                                                                                         self::$R_data['int_flag']['R_channel_SESSION']);
-                    $tmp_cipher = self::$R_data[self::$R_data['R_cluster_id']][self::$R_data['R_node_id']]['R_OpenSSL_config']['cipher']['default']['name'] = $this->get_resource(
-                                                                                                                                                              $data_key, 
-                                                                                                                                                              0, 
-                                                                                                                                                              $data_type_family, 
-                                                                                                                                                              self::$R_data['int_flag']['R_channel_SESSION']);
-
-                }
-
-                /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                 * CRNRSTN :: UGC Data 
-                 * Validation error 
-                 * message [_openssl_cipher_lib] 
-                 *
-                 */
-                if($tmp_force_data_err == true){
-
-                    $clr_ssl_msg = $tmp_err_str;
-                    // 5 :: Mon May xxxxxxxxxxxxxxxxxxxxxxxxxxx
-                    $msg_token = 'd9c5ca131ab8615a1738c340cf44c4ff' . 
-                                 'xxxxxxxxxxxxxxxxxxxxxxxxxxx';
-                    $token_generation_date = '2026xxxxxxxxxxxxxxxxxxxxxxxxxxx';
-                    $token = array(
-                             'token'                   => $msg_token, 
-                             'token_generation_date'   => $token_generation_date, 
-                             'request_type'            => __METHOD__, 
-                             'code'                    => 200, 
-                             'clr_ssl_msg'             => $clr_ssl_msg);
-                    $this->error_log(
-                           $clr_ssl_msg, 
-                           \LOG_ERR, 
-                           \E_ERROR, 
-                           __LINE__, 
-                           __METHOD__, 
-                           __FILE__, 
-                           $token);
-
-                }
-
-            break;
-            case 'xxxxxxxxxxxx_openssl_digest_lib':
-
-                $tmp_digest = strtolower(trim($data));
-
-                /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                 * Persist the results 
-                 * of this costly 
-                 * decision in session. 
-                 *
-                 */
-                if(!$this->isset_resource(
-                           'data_value', 
-                           $data_key, 
-                           $data_type_family, 
-                           self::$R_data['int_flag']['R_channel_SESSION']) == true)
-                {
-
-                    /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                     * Do we need to [RUNTIME] 
-                     * load the server 
-                     * OpenSSL ciphers? 
-                     *
-                     */
-                    if(self::$R_data[self::$R_data['R_cluster_id']][self::$R_data['R_node_id']]['R_OpenSSL_config']['digest_method']['default'][self::$R_data['int_flag']['R_integer']] == -1){
-
-                        if(!isset(self::$_R['kivotos']->R['env'])){
-
-                            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                             * Return an instantiation of 
-                             * The CRNRSTN :: Lightsaber 
-                             * RoCEv2 SOAP Services Layer 
-                             * (CLR-SSL) server environment's 
-                             * objectification. 
-                             *
-                             *
-                             * 5 :: Monday, July 8, 2024 @ 0641 hrs.
-                             *
-                             * $this->oCRNRSTN_ENV = new crnrstn_environment();
-                             *
-                             */
-                            self::$_R['kivotos']->R['env'] = $this->return_registered_resource(
-                                                                    'new', 
-                                                                    'crnrstn_environment');
-
-                            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                             * Initialization of 
-                             * CRNRSTN :: User. 
-                             *
-                             */
-                            self::$_R['kivotos']->R['usr'] = self::$_R['kivotos']->R['env']->return_ENV_oCRNRSTN_USR();
-
-                        }
-
-                        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                         * Load the available 
-                         * (on the server) 
-                         * OpenSSL digest methods. 
-                         *
-                         */
-                        self::$R_data[self::$R_data['R_cluster_id']][self::$R_data['R_node_id']]['R_OpenSSL_config']['digest_method']['options']['server'] = self::$_R['kivotos']->R['env']->openssl_get_md_methods();
-
-                        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                         * Update the internal 
-                         * reference data 
-                         * structure per the 
-                         * server's available 
-                         * OpenSSL ciphers and 
-                         * the input data. 
-                         * # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                         * CRNRSTN :: UGC Data 
-                         * Validation [xxxxxxxxxxxx]
-                         *
-                         */
-                        foreach((array) self::$R_data[self::$R_data['R_cluster_id']][self::$R_data['R_node_id']]['R_OpenSSL_config']['digest_method']['options']['server'] as 
-                            $digest_index => $digest_name)
-                        {
-                            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                             * TODO :: Is it a guarantee 
-                             *         that the server 
-                             *         hash name will 
-                             *         always be 
-                             *         lowercase? 
-                             *
-                             */
-
-                            /*error_log(__LINE__ . 
-                             *' crnrstn [\'OPTIONS\'][\'SERVER\'] ' . 
-                             *'openssl_digest $digest_name[' . 
-                             *$digest_name . '].');
-                             *
-                             */
-
-                            $tmp_lower_hash = strtolower($digest_name);
-                            self::$R_data[self::$R_data['R_cluster_id']][self::$R_data['R_node_id']]['R_OpenSSL_config']['digest_method']['options']['ISACTIVE'][$tmp_lower_hash] = $digest_index;
-
-                            if($tmp_lower_hash == $tmp_digest){
-
-                                self::$openssl_cipher_int = $digest_index;
-                                self::$R_data[self::$R_data['R_cluster_id']][self::$R_data['R_node_id']]['R_OpenSSL_config']['digest_method']['default'][self::$R_data['int_flag']['R_integer']]      = $digest_index;
-                                self::$R_data[self::$R_data['R_cluster_id']][self::$R_data['R_node_id']]['R_OpenSSL_config']['digest_method']['default']['name'] = $tmp_digest = $digest_name;
-
-                                /*error_log(__LINE__ . 
-                                 *    ' crnrstn read openssl_digest ' . 
-                                 *    '$digest_name[' . $digest_name . '].');
-                                 *
-                                 */
-
-                                /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                                 * Set environment 
-                                 * OpenSSL profile. 
-                                 *
-                                 */
-                                self::$_R['kivotos']->R['env']->set_openssl_digest_profile(
-                                                                $tmp_digest, 
-                                                                $data_key, 
-                                                                $data_type_family);
-
-                                /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                                 * The CRNRSTN :: Lightsaber 
-                                 * RoCEv2 SOAP Services Layer 
-                                 * (CLR-SSL) Multi-Channel 
-                                 * Decoupled Data Object 
-                                 * (MC-DDO) Data Storage 
-                                 * Services Layer. 
-                                 *
-                                 *
-                                 * 5
-                                 *
-                                 * # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                                 * CRNRSTN :: UGC Data 
-                                 * input [_openssl_digest_lib]
-                                 *
-                                 */
-                                $tmp_output = $this->add_resource(
-                                                     $data_key, 
-                                                     $tmp_digest, 
-                                                     $data_type_family, 
-                                                     self::$R_data['int_flag']['R_channel_SESSION'], 
-                                                     0);
-                                $this->add_resource(
-                                       $data_key .'_index', 
-                                       $digest_index, 
-                                       $data_type_family, 
-                                       self::$R_data['int_flag']['R_channel_SESSION'], 
-                                       0);
-
-                                $tmp_ddo_write = true;
-
-                            }
-
-                        }
-
-                        if(!$this->isset_resource(
-                                   'data_value', 
-                                   $data_key, 
-                                   $data_type_family, 
-                                   self::$R_data['int_flag']['R_channel_SESSION']) == true)
-                        {
-
-                            $tmp_force_data_err = true;
-                            $tmp_graceful_err   = false;
-
-                            //foreach(self::$openssl_digest_preferred_ARRAY as $openssl_digest_index => $openssl_digest_name){
-                            foreach(self::$R_data[self::$R_data['R_cluster_id']][self::$R_data['R_node_id']]['R_OpenSSL_config']['digest_method']['preferred'] as 
-                                $openssl_digest_index => $openssl_digest_name)
-                            {
-
-                                if(isset(self::$R_data[self::$R_data['R_cluster_id']][self::$R_data['R_node_id']]['R_OpenSSL_config']['digest_method']['options']['ISACTIVE'][\strtolower($openssl_digest_index)])){
-
-                                    /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                                     * Use this system 
-                                     * verified and 
-                                     * compatible algorithm. 
-                                     *
-                                     */
-                                    $tmp_digest = $openssl_digest_name;
-
-                                    $tmp_graceful_err = true;
-
-                                    break 1;
-
-                                }
-
-                            }
-
-                            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                             * CRNRSTN :: UGC Data 
-                             * Validation Error 
-                             * Message [xxxxxxxxxxxx]
-                             *
-                             */
-                            if($tmp_graceful_err == true){
-
-                                /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                                 * Set environment 
-                                 * OpenSSL digest 
-                                 * profile from list 
-                                 * of preferred. 
-                                 *
-                                 */
-                                self::$_R['kivotos']->R['env']->set_openssl_digest_profile(
-                                                                $tmp_digest, 
-                                                                $data_key, 
-                                                                $data_type_family);
-                                $tmp_err_str = 'CRNRSTN :: could not ' . 
-                                               'recognize the provided ' . 
-                                               'OpenSSL digest, ' . 
-                                               \strval($data) . 
-                                               ', that is to be used ' . 
-                                               'when encrypting and ' . 
-                                               'decrypting data. The ' . 
-                                               'system OpenSSL digest ' . 
-                                               'has been manually set ' . 
-                                               'to, "' . $tmp_digest . 
-                                               '". ' . 
-                                               $this->data_report(
-                                                      $data, 
-                                                      'CRNRSTN :: MC-DDO UGC Input Data Report');
-
-                            }else{
-
-                                /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                                 * Set environment 
-                                 * OpenSSL digest 
-                                 * profile from 
-                                 * default. 
-                                 *
-                                 */
-                                self::$_R['kivotos']->R['env']->set_openssl_digest_profile(
-                                                                NULL, 
-                                                                $data_key, 
-                                                                $data_type_family);
-                                $tmp_err_str = 'CRNRSTN :: could not ' . 
-                                               'recognize the provided ' . 
-                                               'OpenSSL digest, ' . 
-                                               \strval($data) . 
-                                               ', that is to be used ' . 
-                                               'when encrypting and ' . 
-                                               'decrypting data. No ' . 
-                                               'OpenSSL digest could be ' . 
-                                               'selected. ' . 
-                                               $this->data_report(
-                                                      $data, 
-                                                      'CRNRSTN :: MC-DDO UGC Input Data Report');
-
-                            }
-
-                            /*error_log(__LINE__ . ' crnrstn $tmp_digest[' . 
-                             *      $tmp_digest . 
-                             *      ']. $data_key[' . 
-                             *      $data_key . ']. self::$openssl_ARRAY[' . 
-                             *      print_r(self::$openssl_ARRAY['DIGEST_METHOD']['options']['ISACTIVE'], true) . 
-                             *      '].');
-                             */
-
-                            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                             * The CRNRSTN :: Lightsaber 
-                             * RoCEv2 SOAP Services Layer 
-                             * (CLR-SSL) Multi-Channel 
-                             * Decoupled Data Object 
-                             * (MC-DDO) Data Storage 
-                             * Services Layer. 
-                             *
-                             *
-                             * 5
-                             *
-                             * # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                             * CRNRSTN :: UGC data 
-                             * input [xxxxxxxxxxxx]
-                             *
-                             * $tmp_output = $this->input_data_value(
-                             *                      $tmp_digest, 
-                             *                      $data_key, 
-                             *                      $data_type_family, 
-                             *                      $index, 
-                             *                (int) self::$R_data['int_flag']['R_channel_SESSION'], // 5 :: Saturday, July 11, 2026 @ 0252 hrs.
-                             *                      $ttl, 
-                             *                      $spool_resource, 
-                             *                      $env_key);
-                             *
-                             */
-                            $this->input_data_value(
-                                   self::$R_data[self::$R_data['R_cluster_id']][self::$R_data['R_node_id']]['R_OpenSSL_config']['digest_method']['options']['ISACTIVE'][\strtolower(\trim($tmp_digest))], 
-                                   $data_key . '_index', 
-                                   $data_type_family, 
-                                   $index, 
-                                   self::$R_data['int_flag']['R_channel_SESSION'], 
-                                   $ttl, 
-                                   $spool_resource, 
-                                   $env_key);
-
-                            $tmp_ddo_write = true;
-
-                        }
-
-                    }else{
-
-                        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                         * Set session 
-                         * from runtime. 
-                         *
-                         */
-                        $tmp_digest = self::$R_data[self::$R_data['R_cluster_id']][self::$R_data['R_node_id']]['R_OpenSSL_config']['digest_method']['default']['name'];
-
-                        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                         * The CRNRSTN :: Lightsaber RoCEv2 
-                         * SOAP Services Layer (CLR-SSL) 
-                         * Multi-Channel Decoupled Data 
-                         * Object (MC-DDO) Data Storage 
-                         * Services Layer. 
-                         *
-                         *
-                         * 5
-                         *
-                         * # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                         * CRNRSTN :: UGC data 
-                         * input [xxxxxxxxxxxx]
-                         *
-                         * $tmp_output = $this->input_data_value(
-                         *                      $tmp_digest, $data_key, 
-                         *                      $data_type_family, 
-                         *                      $index, 
-                         *                (int) self::$R_data['int_flag']['R_channel_SESSION'], // 5 :: Saturday, July 11, 2026 @ 0253 hrs.
-                         *                      $ttl, 
-                         *                      $spool_resource, 
-                         *                      $env_key);
-                         *
-                         */
-                        $this->input_data_value(
-                               self::$R_data[self::$R_data['R_cluster_id']][self::$R_data['R_node_id']]['R_OpenSSL_config']['digest_method']['options']['ISACTIVE'][\strtolower(\trim($tmp_digest))], 
-                               $data_key . '_index', 
-                               $data_type_family, 
-                               $index, 
-                               self::$R_data['int_flag']['R_channel_SESSION'], 
-                               $ttl, $spool_resource, 
-                               $env_key);
-
-                        $tmp_ddo_write = true;
-
-                    }
-
-                }else{
-
-                    /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                     * This CLR-SSL DDO session 
-                     * powered initialization 
-                     * by-passes server setting 
-                     * lookup and processing. 
-                     *
-                     */
-                    self::$R_data[self::$R_data['R_cluster_id']][self::$R_data['R_node_id']]['R_OpenSSL_config']['digest_method']['default'][self::$R_data['int_flag']['R_integer']] = $this->get_resource(
-                                                                                                                                                                $data_key . '_index', 
-                                                                                                                                                                0, 
-                                                                                                                                                                $data_type_family, 
-                                                                                                                                                                self::$R_data['int_flag']['R_channel_SESSION']);
-                    $tmp_digest = self::$R_data[self::$R_data['R_cluster_id']][self::$R_data['R_node_id']]['R_OpenSSL_config']['digest_method']['default']['name'] = $this->get_resource(
-                                                                                                                                                                     $data_key, 
-                                                                                                                                                                     0, 
-                                                                                                                                                                     $data_type_family, 
-                                                                                                                                                                     self::$R_data['int_flag']['R_channel_SESSION']);
-
-                }
-
-                /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                 * CRNRSTN :: UGC Data 
-                 * Validation Error 
-                 * Message [xxxxxxxxxxxx]
-                 *
-                 */
-                if($tmp_force_data_err == true){
-
-                    $clr_ssl_msg = $tmp_err_str;
-                    // 5 :: Mon May xxxxxxxxxxxxxxxxxxxxxxxxxxx
-                    $msg_token = 'd9c5ca131ab8615a1738c340cf44c4ff' . 
-                                 'xxxxxxxxxxxxxxxxxxxxxxxxxxx';
-                    $token_generation_date = '2026xxxxxxxxxxxxxxxxxxxxxxxxxxx';
-                    $token = array(
-                             'token'                   => $msg_token, 
-                             'token_generation_date'   => $token_generation_date, 
-                             'request_type'            => __METHOD__, 
-                             'code'                    => 200, 
-                             'clr_ssl_msg'             => $clr_ssl_msg);
-                    $this->error_log(
-                           $clr_ssl_msg, 
-                           \LOG_ERR, 
-                           \E_ERROR, 
-                           __LINE__, 
-                           __METHOD__, 
-                           __FILE__, 
-                           $token);
-
-                }
-
-            break;
-            case 'xxxxxxxxxxxx_hmac_lib':
-
-                $tmp_hmac = strtolower(trim($data));
-
-                /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                 * Persist the results 
-                 * of this costly 
-                 * decision in session. 
-                 *
-                 */
-                if(!$this->isset_resource(
-                           'data_value', 
-                           $data_key, 
-                           $data_type_family, 
-                           self::$R_data['int_flag']['R_channel_SESSION']) == true)
-                {
-
-                    /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                     * Do we need to 
-                     * [RUNTIME] load 
-                     * the server 
-                     * HMAC library?
-                     *
-                     */
-                    if(self::$R_data['hmac']['default'][self::$R_data['int_flag']['R_integer']] == -1){
-
-                        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                         * Load available 
-                         * (on the server) 
-                         * HMAC hash algorithms. 
-                         *
-                         */
-                        self::$R_data['hmac']['options']['server'] = hash_algos();
-
-                        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                         * Update the internal 
-                         * reference data 
-                         * structure per the 
-                         * server's available 
-                         * HMAC algorithms and 
-                         * the input data.
-                         *
-                         * # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                         * CRNRSTN :: UGC Data 
-                         * Validation [xxxxxxxxxxxx]
-                         *
-                         */
-                        foreach((array) self::$R_data['hmac']['options']['server'] as 
-                            $hash_index => $hash_name)
-                        {
-
-                            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                             * TODO :: Is it a guarantee 
-                             *         that the server hash 
-                             *         name will always 
-                             *         be lowercase? 
-                             *
-                             */
-
-                            $tmp_lower_hash = strtolower($hash_name);
-                            self::$R_data['hmac']['options']['ISACTIVE'][$tmp_lower_hash] = $hash_index;
-
-                            if($tmp_lower_hash == $tmp_hmac){
-
-                                self::$R_data['hmac']['default'][self::$R_data['int_flag']['R_integer']] = $hash_index;
-                                self::$R_data['hmac']['default']['name'] = $tmp_hmac = $hash_name;
-
-                                /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                                 * Pre-Initialization 
-                                 * Default:
-                                 * $tmp_hash_name = self::$hmac_hash_algorithm_ARRAY['DEFAULT']['NAME'];
-                                 *
-                                 * 
-                                 * Post-Initialization 
-                                 * Default:
-                                 * $tmp_hash_name = self::$hmac_hash_algorithm_ARRAY['options']['server'][self::$hmac_hash_algorithm_ARRAY['DEFAULT'][self::$R_data['int_flag']['R_integer']]];
-                                 *
-                                 * System available:
-                                 * $tmp_hash_name = self::$hmac_hash_algorithm_ARRAY['options']['server'][self::$hmac_hash_algorithm_int];
-                                 *
-                                 *$tmp_openssl_cipher_best_ARRAY = self::$_R['kivotos']->R['env']->openssl_get_cipher_methods();
-                                 *$tmp_openssl_cipher_all_ARRAY = self::$_R['kivotos']->R['env']->openssl_get_cipher_methods(false, false);
-                                 *
-                                 *error_log(__LINE__ . 
-                                 *    ' crnrstn best [' . 
-                                 *    print_r($tmp_openssl_cipher_best_ARRAY, true) . 
-                                 *    '].');
-                                 *
-                                 *error_log(__LINE__ . 
-                                 *    ' crnrstn all [' . 
-                                 *    print_r($tmp_openssl_cipher_all_ARRAY, true) . 
-                                 *    '].');
-                                 *
-                                 *error_log(__LINE__ . 
-                                 *    ' crnrstn hmac [' . 
-                                 *    print_r(self::$hmac_hash_algorithm_ARRAY, true) . 
-                                 *    ']. die();');
-                                 *
-                                 */
-
-                                /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                                 * The CRNRSTN :: Lightsaber 
-                                 * RoCEv2 SOAP Services Layer 
-                                 * (CLR-SSL) Multi-Channel 
-                                 * Decoupled Data Object (MC-DDO) 
-                                 * Data Storage Services Layer. 
-                                 *
-                                 *
-                                 * 5
-                                 *
-                                 * # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                                 * CRNRSTN :: UGC data 
-                                 * input [xxxxxxxxxxxx]
-                                 *
-                                 */
-                                $tmp_output = $this->add_resource(
-                                                     $data_key, 
-                                                     $tmp_hmac, 
-                                                     $data_type_family, 
-                                                     self::$R_data['int_flag']['R_channel_SESSION'], 
-                                                     0);
-                                $this->add_resource(
-                                       $data_key .'_index', 
-                                       $hash_index, 
-                                       $data_type_family, 
-                                       self::$R_data['int_flag']['R_channel_SESSION'], 
-                                       0);
-
-                                $tmp_ddo_write = true;
-
-                            }
-
-                        }
-
-                        if(!$this->isset_resource(
-                                   'data_value', 
-                                   $data_key, 
-                                   $data_type_family, 
-                                   self::$R_data['int_flag']['R_channel_SESSION']) == true)
-                        {
-
-                            $tmp_force_data_err = true;
-                            $tmp_graceful_err = false;
-
-                            //foreach(self::$hmac_algorithm_preferred_ARRAY as $hmac_alg_index => $hmac_alg_name)
-                            foreach(self::$R_data['R_hmac_hash_config']['preferred'] as 
-                                $hmac_alg_index => $hmac_alg_name)
-                            {
-
-                                if(isset(self::$R_data['hmac']['options']['ISACTIVE'][$hmac_alg_index])){
-
-                                    /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                                     * A list of preferred hashing 
-                                     * algorithms has been prepared 
-                                     * by the architect of The 
-                                     * CRNRSTN :: Lightsaber RoCEv2 
-                                     * SOAP Services Layer (CLR-SSL). 
-                                     *
-                                     * In support of the CLR-SSL 
-                                     * Multi-Channel Decoupled Data 
-                                     * Object (MC-DDO) Architecture, 
-                                     * the hash_algos() system 
-                                     * registered return ARRAY has 
-                                     * been reduced or filtered by 
-                                     * the more trusted or 
-                                     * preferred and mentioned just 
-                                     * afore hashing algorithms. 
-                                     *
-                                     * By restricting internal 
-                                     * system hashes to a set of 
-                                     * approved for CRNRSTN :: 
-                                     * internals algorithms, the 
-                                     * architecture is given 
-                                     * consistency in strength for 
-                                     * the kinds of maneuvers that 
-                                     * CRNRSTN :: Lightsaber will 
-                                     * be back-flip hoop 
-                                     * jumping through. 
-                                     *
-                                     * This guarantees that 5, the 
-                                     * system architect, does not 
-                                     * end up hearing reports about 
-                                     * admin's production sites 
-                                     * found doing MD1 hashing in 
-                                     * some messaging table shard 
-                                     * in the database. 
-                                     *
-                                     * Use this system verified 
-                                     * and compatible algorithm. 
-                                     *
-                                     */
-                                    $tmp_hmac = $hmac_alg_name;
-                                    $tmp_graceful_err = true;
-
-                                    /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                                     * CRNRSTN :: UGC Data 
-                                     * Validation Error 
-                                     * Message [xxxxxxxxxxxx]
-                                     *
-                                     */
-                                    if($tmp_graceful_err == true){
-
-                                        $tmp_err_str = 'CRNRSTN :: could not ' . 
-                                                       'recognize the provided HMAC ' . 
-                                                       'library algorithm, ' . 
-                                                       \strval($data) . 
-                                                       ', that is to be used when ' . 
-                                                       'generating keyed hash ' . 
-                                                       'values. The system HMAC ' . 
-                                                       'library algorithm has been ' . 
-                                                       'manually set to, "' . 
-                                                       $tmp_hmac . '". ' . 
-                                                       $this->data_report(
-                                                              $data, 
-                                                              'CRNRSTN :: MC-DDO UGC Input Data Report');
-
-                                    }else{
-
-                                        $tmp_err_str = 'CRNRSTN :: could not ' . 
-                                                       'recognize the provided ' . 
-                                                       'HMAC library algorithm, ' . 
-                                                       \strval($data) . 
-                                                       ', that is to be used ' . 
-                                                       'when generating keyed ' . 
-                                                       'hash values. No OpenSSL ' . 
-                                                       'cipher could be selected. ' . 
-                                                       $this->data_report(
-                                                              $data, 
-                                                              'CRNRSTN :: MC-DDO UGC Input Data Report');
-
-                                    }
-
-                                }
-
-                            }
-
-                            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                             * The CRNRSTN :: Lightsaber 
-                             * RoCEv2 SOAP Services Layer 
-                             * (CLR-SSL) Multi-Channel 
-                             * Decoupled Data Object (MC-DDO) 
-                             * Data Storage Services Layer. 
-                             *
-                             *
-                             * 5
-                             *
-                             * # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                             * CRNRSTN :: UGC data 
-                             * input [xxxxxxxxxxxx]
-                             *
-                             * $tmp_output = $this->input_data_value(
-                             *                      $tmp_hmac, 
-                             *                      $data_key, 
-                             *                      $data_type_family, 
-                             *                      $index, 
-                             *                (int) self::$R_data['int_flag']['R_channel_SESSION'], // 5 :: Saturday, July 11, 2026 @ 0255 hrs.
-                             *                      $ttl, 
-                             *                      $spool_resource, 
-                             *                      $env_key);
-                             *
-                             */
-                            $this->input_data_value(
-                                   self::$R_data['hmac']['options']['ISACTIVE'][strtolower(trim($tmp_hmac))], 
-                                   $data_key . '_index', 
-                                   $data_type_family, 
-                                   $index, 
-                                   self::$R_data['int_flag']['R_channel_SESSION'], 
-                                   $ttl, 
-                                   $spool_resource, 
-                                   $env_key);
-
-                            $tmp_ddo_write = true;
-
-                        }
-
-                    }else{
-
-                        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                         * Set session 
-                         * from runtime. 
-                         *
-                         */
-                        $tmp_hmac = self::$R_data['hmac']['default']['name'];
-
-                        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                         * The CRNRSTN :: Lightsaber RoCEv2 SOAP 
-                         * Services Layer (CLR-SSL) Multi-Channel 
-                         * Decoupled Data Object (MC-DDO) 
-                         * Data Storage Services Layer. 
-                         *
-                         *
-                         * 5
-                         *
-                         * # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                         * CRNRSTN :: UGC data 
-                         * input [xxxxxxxxxxxx]
-                         *
-                         * $tmp_output = $this->input_data_value(
-                         *                      $tmp_hmac, 
-                         *                      $data_key, 
-                         *                      $data_type_family, 
-                         *                      $index, 
-                         *                (int) self::$R_data['int_flag']['R_channel_SESSION'], // 5 :: Saturday, July 11, 2026 @ 0256 hrs.
-                         *                      $ttl, 
-                         *                      $spool_resource, 
-                         *                      $env_key);
-                         *
-                         */
-                        $this->input_data_value(
-                               self::$R_data['hmac']['options']['ISACTIVE'][strtolower(trim($tmp_hmac))], 
-                               $data_key . '_index', 
-                               $data_type_family, 
-                               $index, 
-                               self::$R_data['int_flag']['R_channel_SESSION'], 
-                               $ttl, 
-                               $spool_resource, 
-                               $env_key);
-
-                        $tmp_ddo_write = true;
-
-                    }
-
-                }else{
-
-                    /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                     * This CLR-SSL DDO session 
-                     * powered initialization 
-                     * by-passes server setting 
-                     * lookup and processing. 
-                     *
-                     */
-                    self::$R_data['hmac']['default'][self::$R_data['int_flag']['R_integer']] = $this->get_resource(
-                                                                                               $data_key . '_index', 
-                                                                                               0, 
-                                                                                               $data_type_family, 
-                                                                                               self::$R_data['int_flag']['R_channel_SESSION']);
-                    $tmp_hmac = self::$R_data['hmac']['default']['name'] = $this->get_resource(
-                                                                                  $data_key, 
-                                                                                  0, 
-                                                                                  $data_type_family, 
-                                                                                  self::$R_data['int_flag']['R_channel_SESSION']);
-
-                }
-
-                if($tmp_force_data_err == true){
-
-                    $clr_ssl_msg = $tmp_err_str;
-                    // 5 :: Mon May xxxxxxxxxxxxxxxxxxxxxxxxxxx
-                    $msg_token = 'd9c5ca131ab8615a1738c340cf44c4ff' . 
-                                 'xxxxxxxxxxxxxxxxxxxxxxxxxxx';
-                    $token_generation_date = '2026xxxxxxxxxxxxxxxxxxxxxxxxxxx';
-                    $token = array(
-                             'token'                   => $msg_token, 
-                             'token_generation_date'   => $token_generation_date, 
-                             'request_type'            => __METHOD__, 
-                             'code'                    => 200, 
-                             'clr_ssl_msg'             => $clr_ssl_msg);
-                    $this->error_log(
-                           $clr_ssl_msg, 
-                           \LOG_ERR, 
-                           \E_ERROR, 
-                           __LINE__, 
-                           __METHOD__, 
-                           __FILE__, 
-                           $token);
-
-                }
-
-                /*
-                [Thu Oct 12 01:55:06.735017 2023] [:error] [pid 80241] 
-                [client 172.16.225.1:56141] 10387 crnrstn hmac [
-                Array(
-                    [DEFAULT] => Array(
-                            [INTEGER] => 5
-                            [NAME] => sha256)
-                    [OPTIONS] => Array(
-                            [SERVER] => Array(
-                                [0] => md2              [1] => md4              [2] => md5
-                                [3] => sha1             [4] => sha224           [5] => sha256
-                                [6] => sha384           [7] => sha512           [8] => ripemd128
-                                [9] => ripemd160        [10] => ripemd256       [11] => ripemd320
-                                [12] => whirlpool       [13] => tiger128,3      [14] => tiger160,3
-                                [15] => tiger192,3      [16] => tiger128,4      [17] => tiger160,4
-                                [18] => tiger192,4      [19] => snefru          [20] => snefru256
-                                [21] => gost            [22] => gost-crypto     [23] => adler32
-                                [24] => crc32           [25] => crc32b          [26] => fnv132
-                                [27] => fnv1a32         [28] => fnv164          [29] => fnv1a64
-                                [30] => joaat           [31] => haval128,3      [32] => haval160,3
-                                [33] => haval192,3      [34] => haval224,3      [35] => haval256,3
-                                [36] => haval128,4      [37] => haval160,4      [38] => haval192,4
-                                [39] => haval224,4      [40] => haval256,4      [41] => haval128,5
-                                [42] => haval160,5      [43] => haval192,5      [44] => haval224,5
-                                [45] => haval256,5
-                                )
-                    [ISACTIVE] => Array(
-                            [sha256] => 5
-                            )
-                    )
-                )].
-
-                */
-
-            break;
-
-        }
-
-    }
-
-    /**
-     * R :: Content pending. 
-     *
      * @return
      * @access private
      *
@@ -24421,9 +16663,9 @@ $tmp_get_param_run_data .
             case self::$R_data['int_flag']['R_null']:
 
                 /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                 * SOURCE :: https://stackoverflow.com/questions/2430655/java-does-null-variable-require-space-in-memory
+                 * SOURCE  :: https://stackoverflow.com/questions/2430655/java-does-null-variable-require-space-in-memory
                  * COMMENT :: https://stackoverflow.com/a/2430672
-                 * AUTHOR :: dsimcha :: https://stackoverflow.com/users/23903/dsimcha
+                 * AUTHOR  :: dsimcha :: https://stackoverflow.com/users/23903/dsimcha
                  *
                  * In Java, null is just a 
                  * value that a reference (which is 
@@ -26291,11 +18533,11 @@ output   * start              N/Y    N/N     ---       ---        ---          -
          * Web Root + the
          * Framework Directory:
          * self::$R_data['R_paths']['APPLICATION']['HTTP'] = 'http://172.16.225.128/lightbox_helper/' .
-         *                                                   '_lightbox_helper/';
+         *                                                   '_R/';
          *
          * Directory Root +
          * the Framework Directory:
-         * self::$dir_root           = '/var/www/html/lightbox_helper/_lightbox_helper';
+         * self::$dir_root           = '/var/www/html/lightbox_helper/_R';
          *
          * # C # R # N # R # S # T # N # :: # L # I # G # H # T
          * Acquired SCRIPT_FILENAME [/var/www/html/lightbox_helper/index.php].
@@ -26325,22 +18567,22 @@ output   * start              N/Y    N/N     ---       ---        ---          -
          * like the following:
          * -----
          * Where the data is:
-         * '/var/www/html/lightbox_helper/_lightbox_helper'
+         * '/var/www/html/lightbox_helper/_R'
          * - self::$R_data['R_paths']['APPLICATION']['PATH'] .
          *   '/ui/imgs/png/system/5.png';
          *
          * Where the data is:
-         * 'http://172.16.225.128/lightbox_helper/' . '_lightbox_helper/'
+         * 'http://172.16.225.128/lightbox_helper/' . '_R/'
          * - self::$R_data['R_paths']['APPLICATION']['HTTP'] .
          *   'ui/imgs/png/system/5.png';  // This will be initialized with string data if valid.
          *
          * Where the data is:
-         * 'https://172.16.225.128/lightbox_helper/' . '_lightbox_helper/'
+         * 'https://172.16.225.128/lightbox_helper/' . '_R/'
          * - self::$R_data['R_paths']['APPLICATION']['HTTPS'] .
          *   'ui/imgs/png/system/5.png';  // This will be initialized if valid.
          *
          * Where the data is:
-         * 'http://172.16.225.128/lightbox_helper/' . '_lightbox_helper/soa/'
+         * 'http://172.16.225.128/lightbox_helper/' . '_R/soa/'
          * - self::$R_data['R_paths']['APPLICATION']['CSS-RASL'] = APPLICATION_ROOT {HTTPS} .
          *   'soa/';       // SOAP WSDL, file buffer output, HTML string data,...
          *
@@ -26551,7 +18793,7 @@ output   * start              N/Y    N/N     ---       ---        ---          -
                  * (WIN/LINUX) compatible leading
                  * directory separator.
                  *
-                 * PHP on the apache server will
+                 * PHP on the Apache server will
                  * handle all directory paths in
                  * the same manner. The $_SERVER
                  * super global can clearly be
@@ -26777,7 +19019,7 @@ output   * start              N/Y    N/N     ---       ---        ---          -
                  * (WIN/LINUX) compatible leading
                  * directory separator.
                  *
-                 * PHP on the apache server will
+                 * PHP on the Apache server will
                  * handle all directory paths in
                  * the same manner. The $_SERVER
                  * super global can clearly be
@@ -26851,7 +19093,7 @@ output   * start              N/Y    N/N     ---       ---        ---          -
                 }
 
                 /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                 * Target output = /var/www/html/lightbox_helper/_lightbox_helper/
+                 * Target output = /var/www/html/lightbox_helper/_R/
                  *
                  * 5 :: Wednesday, July 24, 2024 @ 1629 hrs.
                  *
@@ -27058,7 +19300,7 @@ output   * start              N/Y    N/N     ---       ---        ---          -
                  * (WIN/LINUX) compatible leading
                  * directory separator.
                  *
-                 * PHP on the apache server will
+                 * PHP on the Apache server will
                  * handle all directory paths in
                  * the same manner. The $_SERVER
                  * super global can clearly be
@@ -27089,7 +19331,7 @@ output   * start              N/Y    N/N     ---       ---        ---          -
                 $tmp_str_path = $this->get_crnrstn('R_framework_path');
 
                 /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                 * Target output = /var/www/html/lightbox_helper/_lightbox_helper/
+                 * Target output = /var/www/html/lightbox_helper/_R/
                  *
                  * 5 :: Wednesday, July 24, 2024 @ 1629 hrs.
                  *
@@ -27248,9 +19490,9 @@ output   * start              N/Y    N/N     ---       ---        ---          -
                        $token);
 
                 /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                 * SOURCE :: https://www.php.net/manual/en/function.dirname.php
+                 * SOURCE  :: https://www.php.net/manual/en/function.dirname.php
                  * COMMENT :: https://www.php.net/manual/en/function.dirname.php#115982
-                 * AUTHOR :: y dot a dot dejong at singular dot of dot alumni dot utwente dot nl
+                 * AUTHOR  :: y dot a dot dejong at singular dot of dot alumni dot utwente dot nl
                  *
                  * As of PHP 5.3.0, you can use __DIR__ as
                  * a replacement for dirname(__FILE__).
@@ -27477,7 +19719,7 @@ output   * start              N/Y    N/N     ---       ---        ---          -
                 }
 
                 /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                 * Target output = /var/www/html/lightbox_helper/_lightbox_helper/
+                 * Target output = /var/www/html/lightbox_helper/_R/
                  *
                  * 5 :: Wednesday, July 24, 2024 @ 1629 hrs.
                  *
@@ -27757,89 +19999,6 @@ output   * start              N/Y    N/N     ---       ---        ---          -
 
         }
 
-        /*
-        5 ::
-
-        [Thu Jul 18 04:43:38.855344 2024] [:error] [pid 10714]
-        [client 172.16.225.1:64935] [lnum 1182]
-        [lightbox_helper_by_eVifweb::is_valid_registered_resources_to_load]
-        $registry_name[Array\n(\n
-
-        [_crnrstn_native_resource_registry] => 1\n)\n].
-
-        $file_path[/var/www/html/lightbox_helper/_lightbox_helper/
-        _config/_config.resource_registry/
-        crnrstn.native_resource_registry.function.php].
-
-        $resource_type[FUNCTION_DEFINITION].
-        $load_method[require_once].
-
-        [Thu Jul 18 04:43:38.857857 2024] [:error] [pid 10714]
-        [client 172.16.225.1:64935]
-        [rtime 0.237401 secs]
-        [mthd lightbox_helper_by_eVifweb::is_valid_registered_resources_to_load]
-        [lnum 1252]
-
-        Finding location...
-
-        [Thu Jul 18 04:43:38.857961 2024] [:error] [pid 10714]
-        [client 172.16.225.1:64935]
-        [rtime 0.239906 secs]
-        [mthd lightbox_helper_by_eVifweb::is_valid_registered_resources_to_load]
-        [lnum 1253]
-
-        Acquired CRNRSTN_ROOT[/var/www/html/lightbox_helper].
-
-        [Thu Jul 18 04:43:38.858076 2024] [:error] [pid 10714]
-        [client 172.16.225.1:64935]
-        [rtime 0.239992 secs]
-        [mthd lightbox_helper_by_eVifweb::is_valid_registered_resources_to_load]
-        [lnum 1254]
-
-        Acquired PHP_SELF[/lightbox_helper/index.php].
-
-        [Thu Jul 18 04:43:38.858265 2024] [:error] [pid 10714]
-        [client 172.16.225.1:64935]
-        [rtime 0.240115 secs]
-        [mthd lightbox_helper_by_eVifweb::is_valid_registered_resources_to_load]
-        [lnum 1257]
-
-        Acquired QUERY_STRING[crnrstn_10110010=true].
-
-        [Thu Jul 18 04:43:38.858413 2024] [:error] [pid 10714]
-        [client 172.16.225.1:64935]
-        [rtime 0.240324 secs]
-        [mthd lightbox_helper_by_eVifweb::is_valid_registered_resources_to_load]
-        [lnum 1258]
-
-        Acquired DOCUMENT_ROOT[/var/www/html].
-
-        [Thu Jul 18 04:43:38.858563 2024] [:error] [pid 10714]
-        [client 172.16.225.1:64935]
-        [rtime 0.240522 secs]
-        [mthd lightbox_helper_by_eVifweb::is_valid_registered_resources_to_load]
-        [lnum 1259]
-
-        Acquired SCRIPT_FILENAME[/var/www/html/lightbox_helper/index.php].
-
-        [Thu Jul 18 04:43:38.858622 2024] [:error] [pid 10714]
-        [client 172.16.225.1:64935]
-        [rtime 0.240588 secs]
-        [mthd lightbox_helper_by_eVifweb::is_valid_registered_resources_to_load]
-        [lnum 1260]
-
-        Acquired REQUEST_TIME_FLOAT[1721292218.618].
-
-        [Thu Jul 18 04:43:38.858678 2024] [:error] [pid 10714]
-        [client 172.16.225.1:64935]
-        [rtime 0.24064 secs]
-        [mthd lightbox_helper_by_eVifweb::is_valid_registered_resources_to_load]
-        [lnum 1261]
-
-        Acquired REQUEST_TIME[1721292218].
-
-        */
-
         return NULL;
 
     }
@@ -28059,7 +20218,7 @@ output   * start              N/Y    N/N     ---       ---        ---          -
          *              RETURN (CR or 0x0D (13) in ASCII) 
          *            ~ I just struck the keyboard 
          *              ENTER key, and I let the 
-         *              PhpStorm IDE choose how to 
+         *              PhpStorm® IDE choose how to 
          *              convey this in ASCII. 
          *          - Also screw both \f form feed 
          *            (FF or 0x0C (12) in ASCII) and 
@@ -28232,7 +20391,6 @@ output   * start              N/Y    N/N     ---       ---        ---          -
          *
          *
          * Scott
-         *
          *
          */
         return $this->generate_new_key(
@@ -28440,9 +20598,9 @@ output   * start              N/Y    N/N     ---       ---        ---          -
                 case 'array':
 
                     /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                     * SOURCE :: https://stackoverflow.com/questions/15740507/calculate-cookie-size-in-php
+                     * SOURCE  :: https://stackoverflow.com/questions/15740507/calculate-cookie-size-in-php
                      * COMMENT :: https://stackoverflow.com/a/15740581
-                     * AUTHOR :: https://stackoverflow.com/users/1182195/dino-babu
+                     * AUTHOR  :: https://stackoverflow.com/users/1182195/dino-babu
                      *
                      * How does one get byte
                      * size calculations on
@@ -28452,7 +20610,6 @@ output   * start              N/Y    N/N     ---       ---        ---          -
                      *
                      *
                      * Dino Babu
-                     *
                      *
                      */
                     $serialized_data = serialize($data);
@@ -28464,7 +20621,6 @@ output   * start              N/Y    N/N     ---       ---        ---          -
                      *
                      *
                      * Ulver
-                     *
                      *
                      */
                     $bytes = $this->tidy_boolean(self::$R_data['operating_system']['mbstring_func_overload']) ? \mb_strlen($serialized_data, '8bit') : \strlen($serialized_data);
@@ -28655,9 +20811,9 @@ output   * start              N/Y    N/N     ---       ---        ---          -
             case self::$R_data['int_flag']['R_array']:
 
                 /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                 * SOURCE :: https://stackoverflow.com/questions/15740507/calculate-cookie-size-in-php
+                 * SOURCE  :: https://stackoverflow.com/questions/15740507/calculate-cookie-size-in-php
                  * COMMENT :: https://stackoverflow.com/a/15740581
-                 * AUTHOR :: https://stackoverflow.com/users/1182195/dino-babu
+                 * AUTHOR  :: https://stackoverflow.com/users/1182195/dino-babu
                  *
                  * How does one get byte 
                  * size calculations on 
@@ -28667,7 +20823,6 @@ output   * start              N/Y    N/N     ---       ---        ---          -
                  *
                  *
                  * Dino Babu
-                 *
                  *
                  */
                 $serialized_data = (string) serialize($data);
@@ -28679,7 +20834,6 @@ output   * start              N/Y    N/N     ---       ---        ---          -
                  *
                  *
                  * Ulver
-                 *
                  *
                  */
                 $bytes = $this->tidy_boolean(self::$R_data['operating_system']['mbstring_func_overload']) ? \mb_strlen($serialized_data, '8bit') : \strlen($serialized_data);
@@ -29165,7 +21319,7 @@ output   * start              N/Y    N/N     ---       ---        ---          -
                          *   this asset...
                          * - But if the response return 
                          *   serialized map cache has 
-                         *   ttl expired for the 
+                         *   TTL expired for the 
                          *   requested $_get data...
                          *
                          * If satisfying either of the 
@@ -29202,7 +21356,7 @@ output   * start              N/Y    N/N     ---       ---        ---          -
                          *
                          * CRNRSTN :: SSDTLA XML data, 
                          * the XML response return data 
-                         * supporting oCRNRSTN_JS at the 
+                         * supporting R_JS at the 
                          * browser, is de facto returned 
                          * from the second call 
                          * to client_request_listen().
@@ -29430,7 +21584,7 @@ output   * start              N/Y    N/N     ---       ---        ---          -
          *        design.
          *
          *      - Or, just have the server send the raw 
-         *        file meta data to oCRNRSTN_JS, and build 
+         *        file meta data to R_JS, and build 
          *        whatever DOM object is needed at the 
          *        client, and build it on the fly. This is 
          *        what we have started doing more recently. 
@@ -29442,11 +21596,11 @@ output   * start              N/Y    N/N     ---       ---        ---          -
          *        UI standardization of HTML output between 
          *        email and web with respect to content 
          *        that is in common. With the email HTML 
-         *        generation logic being buried in php @ 
+         *        generation logic being buried in PHP @ 
          *        server, and the tool-tip/share-landing-
-         *        page preview logic in javascript @ client, 
+         *        page preview logic in JavaScript @ client, 
          *        the two sides would never even touch but, 
-         *        they still need to be as one, brotha. 
+         *        they still need to be as one, brutha. 
          *
          *      - Or, something in between the above 
          *        two considerations.
@@ -29579,9 +21733,9 @@ output   * start              N/Y    N/N     ---       ---        ---          -
          *   Relevant Data Points: 
          *   -----
          *   YES :: Overflow-Hidden Container Width ($tmp_new_icon_width)
-         *   YES :: Overflow-Hidden Container Heigth ($tmp_new_icon_height)
+         *   YES :: Overflow-Hidden Container Height ($tmp_new_icon_height)
          *    NO :: Sprite Width ($tmp_sprite_width)
-         *    NO :: Sprite Heigth ($tmp_sprite_height)
+         *    NO :: Sprite Height ($tmp_sprite_height)
          *    NO :: Sprite CSS Top ($tmp_sprite_top)
          *    NO :: Sprite CSS Left ($tmp_sprite_left)
          *
@@ -29746,12 +21900,12 @@ output   * start              N/Y    N/N     ---       ---        ---          -
          *        tablet, absolutely none of this 
          *        should be awkward UI. 
          *      - Add value to life; provide the richest 
-         *        experience (plz read as heart feelings) 
-         *        possible by using system application 
-         *        information for the file...like file 
-         *        permissions...or some other cheeky meta 
-         *        like CPU load to help to make this new 
-         *        file mgmt UI/UX absolute kit in 
+         *        experience (plz read experience as 
+         *        heart feelings) possible by using system 
+         *        application information for the file...like 
+         *        file permissions...or some other cheeky 
+         *        meta like CPU load to help to make this 
+         *        new file mgmt UI/UX absolute kit in 
          *        CRNRSTN :: to be looking really smart, 
          *        and feeling...really smart, too. 
          *      - Use the CRNRSTN :: Lightsaber RoCEv2 
@@ -29777,7 +21931,7 @@ output   * start              N/Y    N/N     ---       ---        ---          -
          *        design.
          *
          *      - Or, just have the server send the raw 
-         *        file meta data to oCRNRSTN_JS, and build 
+         *        file meta data to R_JS, and build 
          *        whatever DOM object is needed at the 
          *        client, and build it on the fly. This is 
          *        what we have started doing more recently. 
@@ -29815,7 +21969,7 @@ output   * start              N/Y    N/N     ---       ---        ---          -
          *   line rate. The architecture needs to account 
          *   for max file content folders (depending on 
          *   what operating system is running) 
-         * - Be extremely frugal (read as eligant) with 
+         * - Be extremely frugal (read as elegant) with 
          *   HTML markup, and depend on the client for 
          *   styling as much as possible. 
          * - Protect your neck from things inside 
@@ -29979,7 +22133,7 @@ output   * start              N/Y    N/N     ---       ---        ---          -
          *   Timestamp :: 2022-12-07 04:20:07.630049
          *
          *   Creative Source :: http://patorjk.com/software/taag/#p=display&f=Isometric3&t=CRNRSTN%20%3A%3A
-         *   Date :: Sunday, Jul 31, 2022 @ 0949 hrs. ::
+         *   Date :: Sunday, Jul 31, 2022 @ 0949 hrs.
          *   -->
          *
          *
@@ -30094,7 +22248,7 @@ output   * start              N/Y    N/N     ---       ---        ---          -
          *        points that allow for mouse over 
          *        effects for system and social sprites 
          *        that behave as is currently with the 
-         *        multi-media bmw m5 lp gallery? 
+         *        multi-media BMW M5 landing page gallery? 
          *
          *        See, 
          *        https://www.bmwusa.com/vehicles/m-models/m5-sedan/gallery.html
@@ -30112,9 +22266,9 @@ output   * start              N/Y    N/N     ---       ---        ---          -
          *   Relevant Data Points: 
          *   -----
          *   Overflow-Hidden Container Width ($tmp_default_icon_width)
-         *   Overflow-Hidden Container Heigth ($tmp_default_icon_height)
+         *   Overflow-Hidden Container Height ($tmp_default_icon_height)
          *   Sprite Width ($tmp_sprite_width)
-         *   Sprite Heigth ($tmp_sprite_height)
+         *   Sprite Height ($tmp_sprite_height)
          *   Sprite CSS Top ($tmp_sprite_top)
          *   Sprite CSS Left ($tmp_sprite_left)
          *
@@ -30354,7 +22508,7 @@ output   * start              N/Y    N/N     ---       ---        ---          -
              * limit per ICON for the final 
              * system ICON HTML; well try to 
              * optimize for better using 
-             * cheeky css runtmime cache and 
+             * cheeky css runtime cache and 
              * injection for HTML DOM output. 
              *
              *
@@ -31115,7 +23269,7 @@ output   * start              N/Y    N/N     ---       ---        ---          -
 
                         /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                          * CRNRSTN :: Lightsaber Icy 
-                         * Digital ITCC Bitmask 
+                         * Digital ITCC® Bitmask 
                          * Integer State (Bit Flip) 
                          * Management Services Layer. 
                          *
@@ -31348,7 +23502,7 @@ output   * start              N/Y    N/N     ---       ---        ---          -
 
         /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
          * Asset mapping fires 
-         * before instantiaton 
+         * before instantiation 
          * of oHTTP_MGR, the 
          * CRNRSTN :: HTTP 
          * Manager Class Object. 
@@ -31495,6 +23649,7 @@ output   * start              N/Y    N/N     ---       ---        ---          -
                      * SOURCE  :: https://www.php.net/manual/en/function.basename.php
                      * COMMENT :: https://www.php.net/manual/en/function.basename.php#85369
                      * AUTHOR  :: (remove) dot nasretdinov at (remove) dot gmail dot com
+                     *
                      */
                     $filename_clean = \basename(\end(\explode(self::$R_data['operating_system']['os_path_dir_separator_char'], $filepath)), $file_extension);
                 else
@@ -32278,7 +24433,7 @@ output   * start              N/Y    N/N     ---       ---        ---          -
 
                         /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                          * CRNRSTN :: Lightsaber Icy 
-                         * Digital ITCC Bitmask 
+                         * Digital ITCC® Bitmask 
                          * Integer State (Bit Flip) 
                          * Management Services Layer. 
                          *
@@ -32315,7 +24470,7 @@ output   * start              N/Y    N/N     ---       ---        ---          -
 
                         /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                          * CRNRSTN :: Lightsaber Icy 
-                         * Digital ITCC Bitmask 
+                         * Digital ITCC® Bitmask 
                          * Integer State (Bit Flip) 
                          * Management Services Layer. 
                          *
@@ -32367,7 +24522,7 @@ output   * start              N/Y    N/N     ---       ---        ---          -
 
                     /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                      * CRNRSTN :: Lightsaber Icy 
-                     * Digital ITCC Bitmask 
+                     * Digital ITCC® Bitmask 
                      * Integer State (Bit Flip) 
                      * Management Services Layer. 
                      *
@@ -32401,7 +24556,7 @@ output   * start              N/Y    N/N     ---       ---        ---          -
 
                         /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                          * CRNRSTN :: Lightsaber Icy 
-                         * Digital ITCC Bitmask 
+                         * Digital ITCC® Bitmask 
                          * Integer State (Bit Flip) 
                          * Management Services Layer. 
                          *
@@ -32474,7 +24629,7 @@ output   * start              N/Y    N/N     ---       ---        ---          -
 
                         /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                          * CRNRSTN :: Lightsaber Icy 
-                         * Digital ITCC Bitmask 
+                         * Digital ITCC® Bitmask 
                          * Integer State (Bit Flip) 
                          * Management Services Layer. 
                          *
@@ -32541,7 +24696,7 @@ output   * start              N/Y    N/N     ---       ---        ---          -
 
                         /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                          * CRNRSTN :: Lightsaber Icy 
-                         * Digital ITCC Bitmask 
+                         * Digital ITCC® Bitmask 
                          * Integer State (Bit Flip) 
                          * Management Services Layer. 
                          *
@@ -32609,7 +24764,7 @@ output   * start              N/Y    N/N     ---       ---        ---          -
 
                     /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                      * CRNRSTN :: Lightsaber Icy 
-                     * Digital ITCC Bitmask 
+                     * Digital ITCC® Bitmask 
                      * Integer State (Bit Flip) 
                      * Management Services Layer. 
                      *
@@ -32667,7 +24822,7 @@ output   * start              N/Y    N/N     ---       ---        ---          -
 
                     /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                      * CRNRSTN :: Lightsaber Icy 
-                     * Digital ITCC Bitmask 
+                     * Digital ITCC® Bitmask 
                      * Integer State (Bit Flip) 
                      * Management Services Layer. 
                      *
@@ -34848,7 +27003,7 @@ output   * start              N/Y    N/N     ---       ---        ---          -
 
             case 'R_interact_ui_theme_options':
                 /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                 * Edit: Replaced use of Icy Digital ITCC
+                 * Edit: Replaced use of Icy Digital ITCC®
                  *       Bitwise Svc Layer supported 
                  *       architecture behind
                  *       'system_theme_style_constants_ARRAY' 
@@ -35873,9 +28028,12 @@ output   * start              N/Y    N/N     ---       ---        ---          -
                  *                                  $this, 
                  *                                  $CRNRSTN_ROOT);
                  *
-                self::$_R['kivotos']->R['config_mgr'] = $this->return_registered_resource(
-                                                               'new', 
-                                                               'crnrstn_configuration_manager');
+                 * CLR-SSL Resource Registry 
+                 * Prototyping (2024-2026): 
+                 * -----
+                 * self::$_R['kivotos']->R['config_mgr'] = $this->return_registered_resource(
+                 *                                               'new', 
+                 *                                               'crnrstn_configuration_manager');
                  */
 
             break;
@@ -35899,11 +28057,14 @@ output   * start              N/Y    N/N     ---       ---        ---          -
                  *
                  * self::$oCRNRSTN_PERFORMANCE_REGULATOR = new crnrstn_performance_regulator($this);
                  *
-                self::$R_performance_regulator = $this->return_registered_resource(
-                                                        'new', 
-                                                        'crnrstn_performance_regulator');
-
-                */
+                 * CLR-SSL Resource Registry 
+                 * Prototyping (2024-2026): 
+                 * -----
+                 * self::$R_performance_regulator = $this->return_registered_resource(
+                 *                                         'new', 
+                 *                                         'crnrstn_performance_regulator');
+                 * 
+                 */
 
             break;
             case 'R_dtsm':
@@ -35920,11 +28081,13 @@ output   * start              N/Y    N/N     ---       ---        ---          -
                  *
                  * $this->oDATA_TUNNEL_SERVICES_MGR = new crnrstn_data_tunnel_services_manager($this);
                  *
-                 *
-                self::$_R['kivotos']->R['dtsm'] = $this->return_registered_resource(
-                                                         'new', 
-                                                         'crnrstn_data_tunnel_services_manager', 
-                                                         $this);
+                 * CLR-SSL Resource Registry 
+                 * Prototyping (2024-2026): 
+                 * -----
+                 * self::$_R['kivotos']->R['dtsm'] = $this->return_registered_resource(
+                 *                                          'new', 
+                 *                                          'crnrstn_data_tunnel_services_manager', 
+                 *                                          $this);
                  */
 
             break;
@@ -35941,11 +28104,13 @@ output   * start              N/Y    N/N     ---       ---        ---          -
                  *
                  * $this->oCRNRSTN_TRM = new crnrstn_ui_tunnel_response_manager($this);
                  *
-                 *
-                self::$_R['kivotos']->R['ui_trm'] = $this->return_registered_resource(
-                                                           'new', 
-                                                           'crnrstn_ui_tunnel_response_manager', 
-                                                           $this);
+                 * CLR-SSL Resource Registry 
+                 * Prototyping (2024-2026): 
+                 * -----
+                 * self::$_R['kivotos']->R['ui_trm'] = $this->return_registered_resource(
+                 *                                            'new', 
+                 *                                            'crnrstn_ui_tunnel_response_manager', 
+                 *                                            $this);
                  */
 
             break;
@@ -35964,12 +28129,14 @@ output   * start              N/Y    N/N     ---       ---        ---          -
                  *
                  * $this->oCRNRSTN_LANG_MGR = new crnrstn_multi_language_manager($this);
                  *
-                 *
-                self::$_R['kivotos']->R['lang_mgr'] = $this->return_registered_resource(
-                                                             'new', 
-                                                             'crnrstn_multi_language_manager');
-
-                */
+                 * CLR-SSL Resource Registry 
+                 * Prototyping (2024-2026): 
+                 * -----
+                 * self::$_R['kivotos']->R['lang_mgr'] = $this->return_registered_resource(
+                 *                                              'new', 
+                 *                                              'crnrstn_multi_language_manager');
+                 * 
+                 */
 
             break;
             case 'R_rrs_map':
@@ -35992,10 +28159,13 @@ output   * start              N/Y    N/N     ---       ---        ---          -
                  *
                  * self::$oCRNRSTN_RRS_MAP = new crnrstn_response_return_serialization_map($oCRNRSTN);
                  *
-                self::$_R['kivotos']->R['rrs_map'] = $this->return_registered_resource(
-                                                     'new', 
-                                                     'crnrstn_rrs_map', 
-                                                     $this);
+                 * CLR-SSL Resource Registry 
+                 * Prototyping (2024-2026): 
+                 * -----
+                 * self::$_R['kivotos']->R['rrs_map'] = $this->return_registered_resource(
+                 *                                             'new', 
+                 *                                             'crnrstn_rrs_map', 
+                 *                                             $this);
                  */
 
             break;
@@ -36018,13 +28188,14 @@ output   * start              N/Y    N/N     ---       ---        ---          -
                  *
                  * $this->oCRNRSTN_ASSET_MGR = new crnrstn_system_asset_manager($this);
                  *
-                 *
-                self::$R_asset_mgr = $this->return_registered_resource(
-                                            'new', 
-                                            'crnrstn_system_asset_manager', 
-                                            $this);
-
-                 *
+                 * CLR-SSL Resource Registry 
+                 * Prototyping (2024-2026): 
+                 * -----
+                 * self::$R_asset_mgr = $this->return_registered_resource(
+                 *                             'new', 
+                 *                             'crnrstn_system_asset_manager', 
+                 *                             $this);
+                 * 
                  */
 
             break;
@@ -36043,10 +28214,13 @@ output   * start              N/Y    N/N     ---       ---        ---          -
                  *
                  * $this->oMYSQLI_CONN_MGR = new crnrstn_mysqli_conn_manager($this);
                  *
-                self::$_R['kivotos']->R['mysqli_conn_mgr'] = $this->return_registered_resource(
-                                                             'new', 
-                                                             'crnrstn_mysqli_conn_manager', 
-                                                             $this);
+                 * CLR-SSL Resource Registry 
+                 * Prototyping (2024-2026): 
+                 * -----
+                 * self::$_R['kivotos']->R['mysqli_conn_mgr'] = $this->return_registered_resource(
+                 *                                                     'new', 
+                 *                                                     'crnrstn_mysqli_conn_manager', 
+                 *                                                     $this);
 
                 $clr_ssl_msg = 'Instantiating the CRNRSTN :: ' .
                                'Lightsaber RoCEv2 SOAP Services ' .
@@ -36117,11 +28291,13 @@ output   * start              N/Y    N/N     ---       ---        ---          -
                  *
                  * $this->oINTERACT_UI_HTML_MGR = new crnrstn_ui_html_manager($this);
                  *
-                 *
-                self::$_R['kivotos']->R['ui_html_mgr'] = $this->return_registered_resource(
-                                                                'new', 
-                                                                'crnrstn_ui_html_manager', 
-                                                                $this);
+                 * CLR-SSL Resource Registry 
+                 * Prototyping (2024-2026): 
+                 * -----
+                 * self::$_R['kivotos']->R['ui_html_mgr'] = $this->return_registered_resource(
+                 *                                                'new', 
+                 *                                                'crnrstn_ui_html_manager', 
+                 *                                                $this);
                  */
             break;
             case 'R_cs_controller':
@@ -36137,6 +28313,9 @@ output   * start              N/Y    N/N     ---       ---        ---          -
                  *
                  * $tmp_oCRNRSTN_UI_ASSEMBLER = new crnrstn_ui_content_assembler($this);
                  *
+                 * CLR-SSL Resource Registry 
+                 * Prototyping (2024-2026): 
+                 * -----
                  * $tmp_R_ui_assembler = $this->return_registered_resource(
                  *                              'new', 
                  *                              'crnrstn_ui_content_assembler', 
@@ -36158,6 +28337,9 @@ output   * start              N/Y    N/N     ---       ---        ---          -
                  *            $this, 
                  *            $tmp_oCRNRSTN_UI_ASSEMBLER);
                  *
+                 * CLR-SSL Resource Registry 
+                 * Prototyping (2024-2026): 
+                 * -----
                  * self::$R_content_src_ctrlr = $this->return_registered_resource(
                  *                                     'new', 
                  *                                     'crnrstn_content_source_controller', 
@@ -36583,7 +28765,7 @@ output   * start              N/Y    N/N     ---       ---        ---          -
             break;
             case 'system_theme_style_constants_ARRAY':
                 /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                 * Edit: Replaced use of Icy Digital ITCC
+                 * Edit: Replaced use of Icy Digital ITCC®
                  *       Bitwise Svc Layer supported 
                  *       architecture behind
                  *       'system_theme_style_constants_ARRAY' 
@@ -38257,9 +30439,9 @@ output   * start              N/Y    N/N     ---       ---        ---          -
     }
 
     /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-     * SOURCE :: https://www.php.net/manual/en/function.parse-url.php
+     * SOURCE  :: https://www.php.net/manual/en/function.parse-url.php
      * COMMENT :: https://www.php.net/manual/en/function.parse-url.php#114704
-     * AUTHOR :: ivijan dot stefan at gmail dot com
+     * AUTHOR  :: ivijan dot stefan at gmail dot com
      *
      */
     /**
@@ -38487,7 +30669,7 @@ output   * start              N/Y    N/N     ---       ---        ---          -
 
     /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
      * CRNRSTN :: Lightsaber Icy 
-     * Digital ITCC Bitmask 
+     * Digital ITCC® Bitmask 
      * Integer State (Bit Flip) 
      * Management Services Layer. 
      *
@@ -38517,7 +30699,7 @@ output   * start              N/Y    N/N     ---       ---        ---          -
 
     /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
      * CRNRSTN :: Lightsaber Icy 
-     * Digital ITCC Bitmask 
+     * Digital ITCC® Bitmask 
      * Integer State (Bit Flip) 
      * Management Services Layer. 
      *
@@ -38547,7 +30729,7 @@ output   * start              N/Y    N/N     ---       ---        ---          -
 
     /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
      * CRNRSTN :: Lightsaber Icy 
-     * Digital ITCC Bitmask 
+     * Digital ITCC® Bitmask 
      * Integer State (Bit Flip) 
      * Management Services Layer. 
      *
@@ -38584,7 +30766,7 @@ output   * start              N/Y    N/N     ---       ---        ---          -
 
     /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
      * CRNRSTN :: Lightsaber Icy 
-     * Digital ITCC Bitmask 
+     * Digital ITCC® Bitmask 
      * Integer State (Bit Flip) 
      * Management Services Layer. 
      *
@@ -38617,7 +30799,7 @@ output   * start              N/Y    N/N     ---       ---        ---          -
 
     /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
      * CRNRSTN :: Lightsaber Icy 
-     * Digital ITCC Bitmask 
+     * Digital ITCC® Bitmask 
      * Integer State (Bit Flip) 
      * Management Services Layer. 
      *
@@ -38655,7 +30837,7 @@ output   * start              N/Y    N/N     ---       ---        ---          -
 
     /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
      * CRNRSTN :: Lightsaber Icy 
-     * Digital ITCC Bitmask 
+     * Digital ITCC® Bitmask 
      * Integer State (Bit Flip) 
      * Management Services Layer. 
      *
@@ -38690,7 +30872,7 @@ output   * start              N/Y    N/N     ---       ---        ---          -
 
     /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
      * CRNRSTN :: Lightsaber Icy 
-     * Digital ITCC Bitmask 
+     * Digital ITCC® Bitmask 
      * Integer State (Bit Flip) 
      * Management Services Layer. 
      *
@@ -38726,7 +30908,7 @@ output   * start              N/Y    N/N     ---       ---        ---          -
 
     /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
      * CRNRSTN :: Lightsaber Icy 
-     * Digital ITCC Bitmask 
+     * Digital ITCC® Bitmask 
      * Integer State (Bit Flip) 
      * Management Services Layer. 
      *
@@ -38748,7 +30930,7 @@ output   * start              N/Y    N/N     ---       ---        ---          -
 
     /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
      * CRNRSTN :: Lightsaber Icy 
-     * Digital ITCC Bitmask 
+     * Digital ITCC® Bitmask 
      * Integer State (Bit Flip) 
      * Management Services Layer. 
      *
@@ -38770,7 +30952,7 @@ output   * start              N/Y    N/N     ---       ---        ---          -
 
     /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
      * CRNRSTN :: Lightsaber Icy 
-     * Digital ITCC Bitmask 
+     * Digital ITCC® Bitmask 
      * Integer State (Bit Flip) 
      * Management Services Layer. 
      *
@@ -38791,7 +30973,7 @@ output   * start              N/Y    N/N     ---       ---        ---          -
 
     /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
      * CRNRSTN :: Lightsaber Icy 
-     * Digital ITCC Bitmask 
+     * Digital ITCC® Bitmask 
      * Integer State (Bit Flip) 
      * Management Services Layer. 
      *
@@ -38820,7 +31002,7 @@ output   * start              N/Y    N/N     ---       ---        ---          -
             $index => $integer_constant)
             /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
              * If the condition of this 
-             * integer in Icy Digital ITCC 
+             * integer in Icy Digital ITCC® 
              * Bitmask Technology is as it 
              * is flipped in its state, 
              * we will turn it off. 
@@ -38837,7 +31019,7 @@ output   * start              N/Y    N/N     ---       ---        ---          -
 
     /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
      * CRNRSTN :: Lightsaber Icy 
-     * Digital ITCC Bitmask 
+     * Digital ITCC® Bitmask 
      * Integer State (Bit Flip) 
      * Management Services Layer. 
      *
@@ -39525,40 +31707,6 @@ output   * start              N/Y    N/N     ---       ---        ---          -
     /**
      * R :: Content pending. 
      *
-     * @return
-     * @access public
-     *
-     */
-    function return_global_constants_string_ARRAY()
-    {
-
-        return $this->global_constants_string_ARRAY;
-
-    }
-
-    /**
-     * R :: Content pending. 
-     *
-     * @return
-     * @access private
-     *
-     */
-    private function initialize_bitwise()
-    {
-
-        /* Moved this forward 
-         * to $this->config_load_system_data(). 
-         * 5 :: Tuesday, March 10, 2026 @ 1158 hrs.
-         *
-         * $this->global_constants_string_ARRAY = self::$_R['kivotos']->R['bitflip_mgr']->return_global_constants_string_ARRAY();
-         *
-         */
-
-    }
-
-    /**
-     * R :: Content pending. 
-     *
      * @param
      * @param
      * @param
@@ -39834,8 +31982,8 @@ output   * start              N/Y    N/N     ---       ---        ---          -
                 /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                  * Calling method (with no params) 
                  * will sync the CLR-SSL to system 
-                 * timezone. return current 
-                 * system timezone. 
+                 * time zone. return current 
+                 * system time zone. 
                  *
                  */
                 if(!isset($timezone)){
@@ -39904,7 +32052,7 @@ output   * start              N/Y    N/N     ---       ---        ---          -
 
                 /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                  * For a list of PHP 
-                 * supported timezones, 
+                 * supported time zones, 
                  * please see, 
                  * https://www.php.net/manual/en/timezones.php
                  *
@@ -40025,7 +32173,7 @@ output   * start              N/Y    N/N     ---       ---        ---          -
 
         /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
          * List of supported 
-         * timezones. 
+         * time zones. 
          *
          *
          * https://www.php.net/manual/en/timezones.php
@@ -41116,8 +33264,8 @@ output   * start              N/Y    N/N     ---       ---        ---          -
 
                     /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                      * We have taken the CLR-SSL 
-                     * Interact UI Theme intialization 
-                     * off of the Icy Digital ITCC 
+                     * Interact UI Theme initialization 
+                     * off of the Icy Digital ITCC® 
                      * Bitmask Integer State (Bit Flip) 
                      * Management Services Layer. 
                      *
@@ -41137,7 +33285,7 @@ output   * start              N/Y    N/N     ---       ---        ---          -
                      *           *
                      *           * If the condition of 
                      *           * this integer in 
-                     *           * Icy Digital ITCC - 
+                     *           * Icy Digital ITCC® - 
                      *           * bitmask is as it is 
                      *           * flipped in its state, 
                      *           * we will return 
@@ -43395,15 +35543,33 @@ output   * start              N/Y    N/N     ---       ---        ---          -
          *                         $smtp_port, 
          *                         $this);
          *
+         * CLR-SSL Resource Registry 
+         * Prototyping (2024-2026): 
+         * -----
+         * $R_gabriel = $this->return_registered_resource(
+         *                     'new', 
+         *                     'crnrstn_messenger_from_north', 
+         *                     $messenger_serial, 
+         *                     $mail_protocol, 
+         *                     $smtp_username, 
+         *                     $smtp_password, 
+         *                     $smtp_port);
+         * 
          */
-        $R_gabriel = $this->return_registered_resource(
-                            'new', 
-                            'crnrstn_messenger_from_north', 
-                            $messenger_serial, 
-                            $mail_protocol, 
-                            $smtp_username, 
-                            $smtp_password, 
-                            $smtp_port);
+
+        $spice_salt_mem_ptr = NULL;
+        // 5 :: Tuesday, December 1, 2026 @ 0657 hrs.
+        $this->compound_ointment(
+               $spice_salt_mem_ptr, 
+               'crnrstn_messenger_from_north', 
+               $messenger_serial, 
+               $mail_protocol, 
+               $smtp_username, 
+               $smtp_password, 
+               $smtp_port);
+        $this->anoint(
+               'crnrstn_messenger_from_north',
+               $R_gabriel);
 
         self::$oMessenger_ARRAY[$R_gabriel->messenger_serial] = $R_gabriel;
 
@@ -47124,9 +39290,9 @@ output   * start              N/Y    N/N     ---       ---        ---          -
         if(isset($err_reporting_profile)){
 
             /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-             * SOURCE :: https://stackoverflow.com/questions/1241728/can-i-try-catch-a-warning
+             * SOURCE  :: https://stackoverflow.com/questions/1241728/can-i-try-catch-a-warning
              * COMMENT :: https://stackoverflow.com/a/1241751
-             * AUTHOR :: Philippe Gerber :: https://stackoverflow.com/users/117260/philippe-gerber
+             * AUTHOR  :: Philippe Gerber :: https://stackoverflow.com/users/117260/philippe-gerber
              *
              * Set to the user 
              * defined error handler. 
@@ -47711,19 +39877,20 @@ output   * start              N/Y    N/N     ---       ---        ---          -
             case self::$R_data['int_flag']['CRNRSTN_DEBUG_ON']:
 
                 /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                 * Tonight's assignment. We begin the
-                 * implementation of the CLR-SSL Database
-                 * Services Layer in support of error
-                 * logging for the CLR-SSL Logging
-                 * Services Layer.
+                 * Tonight's assignment. We begin the 
+                 * implementation of the CLR-SSL Database 
+                 * Services Layer in support of error 
+                 * logging for the CLR-SSL Logging 
+                 * Services Layer. 
                  *
                  *
                  * 5 :: Tuesday, August 25, 2026 @ 2217 hrs.
                  * Last Modified: Tuesday, August 25, 2026 @ 2237 hrs.
-                 * Took a few in to get a
+                 * Took a few in to get a 
                  * righteous rip on the bong...
-                 * then come back, and finish
-                 * the thought, above.
+                 * then come back, and finish 
+                 * the thought, above. 
+                 *
                  */
                 if(isset(self::$_R['kivotos']->R['crnrstn_database_crnrstn']))
                     /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
@@ -47734,6 +39901,7 @@ output   * start              N/Y    N/N     ---       ---        ---          -
                      *
                      *
                      * 5 :: Tuesday, August 25, 2026 @ 2251 hrs.
+                     *
                      */
                     self::$_R['kivotos']->R['crnrstn_database_crnrstn']->error_log(
                                                                          $message_str, 
@@ -47749,9 +39917,9 @@ output   * start              N/Y    N/N     ---       ---        ---          -
                                                                          $syslog_prefix_passthrough);
                     else
                         /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                         * Spool the error log until the
-                         * CLR-SSL Database Services Layer
-                         * is ready to process the data.
+                         * Spool the error log until the 
+                         * CLR-SSL Database Services Layer 
+                         * is ready to process the data. 
                          *
                          *
                          * 5 :: Wednesday, August 26, 2026 @ 1124 hrs.
@@ -47788,13 +39956,13 @@ output   * start              N/Y    N/N     ---       ---        ---          -
                      meta aggregations. 
 
                 CLR-SSL Database Logging:
-                1) Build the system message 
-                   JSON object.
+                1) Build the system message  
+                   JSON object. 
                 2) Make moves to store the 
                    messaging transaction 
                    into a MySQL database with 
-                   JSON data type to be used
-                   for the JSON data.
+                   JSON data type to be used 
+                   for the JSON data. 
 
                 $oJSON = self::$_R['kivotos']->R['json']->build(
                                                           __METHOD__, 
@@ -47985,8 +40153,8 @@ output   * start              N/Y    N/N     ---       ---        ---          -
 
                 /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                  * SOURCE  :: https://stackoverflow.com/questions/4915753/how-can-i-remove-three-characters-at-the-end-of-a-string-in-php
-                 * AUTHOR  :: bensiu :: https://stackoverflow.com/users/367878/bensiu
                  * COMMENT :: https://stackoverflow.com/a/4915787
+                 * AUTHOR  :: bensiu :: https://stackoverflow.com/users/367878/bensiu
                  *
                  */
                 $message_str_elipse = '...';
@@ -48908,7 +41076,7 @@ output   * start              N/Y    N/N     ---       ---        ---          -
             $syslog_prefix .= '[lnum ' . 
                               $line_num . '] [rtime ' . 
                               $this->wall_time() . 
-                              '] ';
+                              ' secs] ';
 
         }else{
 
@@ -48963,22 +41131,22 @@ output   * start              N/Y    N/N     ---       ---        ---          -
             $_SESSION['R_cluster_id_starttime'] = $this->microtime_float();
 
         $tmp_mirco_time_float = $this->microtime_float();
-        $timediff             = $tmp_mirco_time_float - $_SESSION['R_cluster_id_starttime'];
+        $delta_time           = $tmp_mirco_time_float - $_SESSION['R_cluster_id_starttime'];
         $len                  = $decimal * -1;
 
         switch($reporting_mode){
             case self::$R_data['int_flag']['R_string']:
 
-                return $this->incarnate($finite_express_mode, $timediff, true);
+                return $this->incarnate($finite_express_mode, $delta_time, true);
 
             break;
             case self::$R_data['int_flag']['R_float']:
             case self::$R_data['int_flag']['R_double']:
 
                 if(self::$R_data['operating_system']['name'] == 'Windows®')
-                    return (double) $timediff;
+                    return (double) $delta_time;
 
-                return \substr($timediff, 0, $len);
+                return \substr($delta_time, 0, $len);
 
             break;
             case self::$R_data['int_flag']['R_int']:
@@ -48986,9 +41154,9 @@ output   * start              N/Y    N/N     ---       ---        ---          -
             default:
 
                 if(self::$R_data['operating_system']['name'] == 'Windows®')
-                    return (int) $timediff;
+                    return (int) $delta_time;
 
-                return \substr($timediff, 0, $len);
+                return \substr($delta_time, 0, $len);
 
             break;
 
@@ -52118,10 +44286,12 @@ output   * start              N/Y    N/N     ---       ---        ---          -
          *
          * $this->oCRNRSTN_ENV = new crnrstn_environment($this);
          *
-         *
-        self::$_R['kivotos']->R['env'] = $this->return_registered_resource(
-                                                'new', 
-                                                'crnrstn_environment');
+         * CLR-SSL Resource Registry 
+         * Prototyping (2024-2026): 
+         * -----
+         * self::$_R['kivotos']->R['env'] = $this->return_registered_resource(
+         *                                         'new', 
+         *                                         'crnrstn_environment');
          */
 
         /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
@@ -52130,7 +44300,7 @@ output   * start              N/Y    N/N     ---       ---        ---          -
          * class object.
          *
          *
-        self::$_R['kivotos']->R['usr'] = self::$_R['kivotos']->R['env']->return_ENV_oCRNRSTN_USR();
+         * self::$_R['kivotos']->R['usr'] = self::$_R['kivotos']->R['env']->return_ENV_oCRNRSTN_USR();
          */
 
         /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
@@ -52638,7 +44808,7 @@ print_r($tmp_channel_ARRAY, true) .
                     [' . $this->return_micro_time() . 
                     '][rtime ' . 
                     $this->wall_time() . 
-                    ' seconds]
+                    ' secs]
 
                 </div>
             </div>
@@ -53190,9 +45360,9 @@ print_r($tmp_channel_ARRAY, true) .
     {
 
         /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-         * SOURCE :: https://www.php.net/manual/en/function.in-array.php
+         * SOURCE  :: https://www.php.net/manual/en/function.in-array.php
          * COMMENT :: https://www.php.net/manual/en/function.in-array.php#93880
-         * AUTHOR :: thomas dot sahlin at gmail dot com
+         * AUTHOR  :: thomas dot sahlin at gmail dot com
          *
          * If you're creating an array 
          * yourself and then using in_array 
@@ -53865,8 +46035,13 @@ print_r($tmp_channel_ARRAY, true) .
             'mootools-core-1.6.0.js' => '_lib/mootools/core/1.6.0', 'mootools-core-1.6.0-min.js' => '_lib/mootools/core/1.6.0');
 
         $this->asset_routing_data_key_lookup_ARRAY['js'] = $tmp_ARRAY;
-
-        $tmp_ARRAY = array('crnrstn.main_desktop.css' => '/', 'crnrstn.main_tablet.css' => '/', 'crnrstn.main_mobi.css' => '/', 
+        
+        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
+         * Edit: Renamed the file, crnrstn.main_mobi.css, 
+         *       to crnrstn.main_mobile.css. 
+         *       5 :: Sunday, November 29, 2026 @ 2121 hrs.
+         */
+        $tmp_ARRAY = array('crnrstn.main_desktop.css' => '/', 'crnrstn.main_tablet.css' => '/', 'crnrstn.main_mobile.css' => '/', 
             'crnrstn.lightbox.min.css' => self::$crnrstn_session_salt, 'crnrstn.lightbox.css' => self::$crnrstn_session_salt, 
             'crnrstn.lightbox-2.03.3.css' => self::$crnrstn_session_salt, 'crnrstn.jquery-mobile-external-png-1.4.5.css' => self::$crnrstn_session_salt, 
             'crnrstn.jquery-mobile-external-png-1.4.5.min.css' => self::$crnrstn_session_salt, 'crnrstn.jquery-mobile-icons-1.4.5.css' => self::$crnrstn_session_salt, 
@@ -56520,7 +48695,7 @@ print_r($tmp_channel_ARRAY, true) .
 
                                 /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                                  * CRNRSTN :: Lightsaber Icy 
-                                 * Digital ITCC Bitmask 
+                                 * Digital ITCC® Bitmask 
                                  * Integer State (Bit Flip) 
                                  * Management Services Layer. 
                                  *
@@ -56592,7 +48767,7 @@ print_r($tmp_channel_ARRAY, true) .
 
                                 /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                                  * CRNRSTN :: Lightsaber Icy 
-                                 * Digital ITCC Bitmask 
+                                 * Digital ITCC® Bitmask 
                                  * Integer State (Bit Flip) 
                                  * Management Services Layer. 
                                  *
@@ -56665,7 +48840,7 @@ print_r($tmp_channel_ARRAY, true) .
 
                                 /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                                  * CRNRSTN :: Lightsaber Icy 
-                                 * Digital ITCC Bitmask 
+                                 * Digital ITCC® Bitmask 
                                  * Integer State (Bit Flip) 
                                  * Management Services Layer. 
                                  *
@@ -56738,7 +48913,7 @@ print_r($tmp_channel_ARRAY, true) .
 
                                 /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                                  * CRNRSTN :: Lightsaber Icy 
-                                 * Digital ITCC Bitmask 
+                                 * Digital ITCC® Bitmask 
                                  * Integer State (Bit Flip) 
                                  * Management Services Layer. 
                                  *
@@ -56811,7 +48986,7 @@ print_r($tmp_channel_ARRAY, true) .
 
                                 /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                                  * CRNRSTN :: Lightsaber Icy 
-                                 * Digital ITCC Bitmask 
+                                 * Digital ITCC® Bitmask 
                                  * Integer State (Bit Flip) 
                                  * Management Services Layer. 
                                  *
@@ -56886,7 +49061,7 @@ print_r($tmp_channel_ARRAY, true) .
 
                                 /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                                  * CRNRSTN :: Lightsaber Icy 
-                                 * Digital ITCC Bitmask 
+                                 * Digital ITCC® Bitmask 
                                  * Integer State (Bit Flip) 
                                  * Management Services Layer. 
                                  *
@@ -56959,7 +49134,7 @@ print_r($tmp_channel_ARRAY, true) .
 
                                 /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                                  * CRNRSTN :: Lightsaber Icy 
-                                 * Digital ITCC Bitmask 
+                                 * Digital ITCC® Bitmask 
                                  * Integer State (Bit Flip) 
                                  * Management Services Layer. 
                                  *
@@ -57032,7 +49207,7 @@ print_r($tmp_channel_ARRAY, true) .
 
                                 /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                                  * CRNRSTN :: Lightsaber Icy 
-                                 * Digital ITCC Bitmask 
+                                 * Digital ITCC® Bitmask 
                                  * Integer State (Bit Flip) 
                                  * Management Services Layer. 
                                  *
@@ -57669,10 +49844,12 @@ print_r($tmp_channel_ARRAY, true) .
                      *
                      * $this->oCRNRSTN_ENV = new crnrstn_environment($this);
                      *
-                     *
-                    self::$_R['kivotos']->R['env'] = $this->return_registered_resource(
-                                                            'new', 
-                                                            'crnrstn_environment');
+                     * CLR-SSL Resource Registry 
+                     * Prototyping (2024-2026): 
+                     * -----
+                     * self::$_R['kivotos']->R['env'] = $this->return_registered_resource(
+                     *                                         'new', 
+                     *                                         'crnrstn_environment');
                      */
 
                     /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
@@ -63258,6 +55435,15 @@ $oCRNRSTN->config_detect_environment(\'APACHE_WOLF_PUP\', \'SERVER_' .
              *
              */
             return $this->return_R_message_token_generation_XML();
+            
+        if($module == 'elea_rfc7159')
+            /* Edit: Added a new UI module, 
+             *       'elea_rfc7159', in order to 
+             *       support R&D for Shiloh. 
+             *       5 :: Friday, November 20, 2026 @ 1959 hrs.
+             *
+             */
+            return $this->return_elea_rfc7159();
 
         if(\is_string($module_permissions_profile))
             /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
@@ -63782,7 +55968,7 @@ R_resp =
             $calling_location .
             $calling_line .
             '[rtime ' . $this->wall_time() .
-            ' seconds] ' . \strval($message) . '
+            ' secs] ' . \strval($message) . '
         </div>
         <div class="R_report_stone_pillar">
             <img src="' .
@@ -64073,7 +56259,7 @@ R_resp =
                         \strftime('%Y-%m-%d %H:%M:%S', $sec) . '.' .
                         \sprintf('%06d', $usec) . '] ' .
                         '[rtime ' . $this->wall_time() .
-                        ' seconds]<div>';
+                        ' secs]<div>';
         $report_html .= '<div class="crnrstn_cb_30"></div>
         <div class="R_report_logos_shell">
             <a href="http://evifweb.jony5.com" target="_blank">
@@ -64980,14 +57166,14 @@ R_resp =
 
             <!--
             # C # R # N # R # S # T # N # :: # L # I # G # H # T
-            ASCII Artwork Generated by CRNRSTN :: Lightsaber v' . 
+            ASCII Artwork Generated by CRNRSTN :: v' . 
             $R_version . '
             Artwork Title :: Isometric3
             Timestamp :: ' . 
             $this->return_micro_time() . '
             
             Creative Source :: http://patorjk.com/software/taag/#p=display&f=Isometric3&t=CRNRSTN%20%3A%3A
-            Date :: Sunday, Jul 31, 2022 @ 0949 hrs. ::
+            Date :: Sunday, Jul 31, 2022 @ 0949 hrs.
             --></pre></div>
 
             <div class="crnrstn_cb"></div>';
@@ -65001,7 +57187,7 @@ R_resp =
                             \strftime('%Y-%m-%d %H:%M:%S', $sec) . '.' . 
                             \sprintf('%06d', $usec) . '] ' . 
                             '[rtime ' . $this->wall_time() . 
-                            ' seconds]<div>
+                            ' secs]<div>
             <div class="crnrstn_cb_30"></div>
             <div class="R_report_logos_shell">
                 <a href="http://evifweb.jony5.com" target="_blank">
@@ -65078,6 +57264,408 @@ R_resp =
 
     }
 
+    /**
+     * R :: Content Pending. 
+     *
+     * @return
+     * @access public
+     *
+     */
+    function return_R_report_logos_footer_shell()
+    {
+        // 5 :: Friday, November 20, 2026 @ 0221 hrs.
+
+        $session_salt = $this->session_salt();
+        $R_version    = $this->version_crnrstn();
+
+        return '
+            <div class="crnrstn_cb_30"></div>
+            <div class="R_report_logos_shell">
+                <a href="http://evifweb.jony5.com" target="_blank">
+                    <img src="' . 
+                    self::$R_data['R_directory_shift'] . '/' . 
+                    self::$R_data['R_framework_directory'] . 
+                    '/ui/imgs/png/system/5.png?' . 
+                    $session_salt . '=5&R_cache=' . 
+                    $this->file_url_cache_id(self::$R_data['R_framework_path'] . 
+                    '/ui/imgs/png/system/5.png') . '" ' . 
+                'width="70" height="70" alt="5" title="5" ' . 
+                'style="padding:20px;"></a>
+                <a href="https://github.com/jony5/clr_ssl" ' . 
+                'target="_blank">
+                    <img src="' . 
+                    self::$R_data['R_directory_shift'] . '/' . 
+                    self::$R_data['R_framework_directory'] . 
+                    '/ui/imgs/png/system' . 
+                    '/crnrstn_logo_lg.png?' . 
+                    $session_salt . '=crnrstn_logo_lg' . 
+                    '&R_cache=' . 
+                    $this->file_url_cache_id(self::$R_data['R_framework_path'] . 
+                    '/ui/imgs/png/system/crnrstn_logo_lg.png') .
+                    '" width="117" height="70" ' . 
+                    'alt="CRNRSTN :: Lightsaber RoCEv2 SOAP Services Layer v' . 
+                    $this->version_crnrstn() . '. The CLR-SSL." title="' . 
+                    'CRNRSTN :: Lightsaber RoCEv2 SOAP Services Layer v' . 
+                    $R_version . '. The CLR-SSL." ' . 
+                    'style="padding:20px;"></a>
+                <a href="https://jony5.com" ' . 
+                'target="_blank">
+                    <img src="' . 
+                    self::$R_data['R_directory_shift'] . '/' . 
+                    self::$R_data['R_framework_directory'] . 
+                    '/ui/imgs/png/system' . 
+                    '/stache.png?' . 
+                    $session_salt . '=stache&R_cache=' . 
+                    $this->file_url_cache_id(self::$R_data['R_framework_path'] . 
+                    '/ui/imgs/png/system/crnrstn_logo_lg.png') . 
+                    '" width="124" height="40" alt="stache" title="stache" ' . 
+                'style="padding:35px 20px 35px 20px"></a>
+            </div>
+            <div class="crnrstn_cb_20"></div>
+            <div class="crnrstn_general_copyright_shell">
+                &copy; 2012-' . \date('Y') . ' Jonathan \'5\' Harris :: ' . 
+                $this->multi_lang_content_return('COPY_ALL_RIGHTS_PART1') . '
+                <br>' . $this->multi_lang_content_return('COPY_ALL_RIGHTS_PART2') . 
+                ' <a id="crnrstn_general_mit_lnk" href="https://crnrstn.jony5.com/licensing/" target="_blank">' . 
+                $this->multi_lang_content_return('COPY_ALL_RIGHTS_PART_MIT') . 
+                '</a>.
+            </div>
+
+            <div class="crnrstn_cb_40"></div>
+            <div id="crnrstn_j5_wolf_pup_outter_wrap" class="crnrstn_j5_wolf_pup_outter_wrap">
+                <div id="crnrstn_j5_wolf_pup_inner_wrap" class="crnrstn_j5_wolf_pup_inner_wrap"> 
+                <img src="' . 
+                    self::$R_data['R_directory_shift'] . '/' . 
+                    self::$R_data['R_framework_directory'] . 
+                    '/ui/imgs/png/system' . 
+                    '/j5_wolf_pup_sit_look_right_up.png?' . 
+                    $session_salt . '=stache&R_cache=' . 
+                    $this->file_url_cache_id(self::$R_data['R_framework_path'] . 
+                    '/ui/imgs/png/system/j5_wolf_pup_sit_look_right_up.png') . 
+                    '" width="303" height="413" alt="J5 Wolf Pup" title="CRNRSTN :: v' . 
+                    $R_version . ' :: J5 Wolf Pup">
+                </div>
+            </div>';
+
+    }
+
+    /**
+     * R :: Content Pending. 
+     *
+     * @return
+     * @access public
+     *
+     */
+    function return_elea_rfc7159() 
+    { 
+        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
+         * 5 :: Friday, November 20, 2026 @ 2002 hrs.
+         * Please note: The original return_elea_rfc7159() 
+         *              HTML and PHP data was written on my 
+         *              MacBook Pro and then moved here during 
+         *              elea_rfc7159.php integrations on the 
+         *              day that it was written. At the same 
+         *              time, I also wrote the method, 
+         *              return_R_report_logos_shell(), which I 
+         *              renamed to 
+         *              return_R_report_logos_footer_shell() 
+         *              when I moved it here). 
+         *
+         */
+
+        $html_output = '<div class="crnrstn_default_landing_page_wrapper">
+            ';
+
+        /*
+        Characters and string patterns 
+        showing up in my RFC7159 compliant 
+        object that we need to check out: 
+
+        // Please see also, return_clean_json_string($val). 
+
+        {
+           "elea_char_test" : 
+           {
+              "manufacturer_name" : "Edgecore® Networks", 
+              "model"             : "AMD® Ryzen™ Embedded V3C48", 
+              "total_amount"      : "6,587.00", 
+              "date_recorded"     : "Friday, November 13, 2026 @ 2020 hrs.", 
+              "cm"                : 91.44, 
+              "notes"             : 
+              [ 
+                 "For rail_length, there can be 
+                  Up to 32 switches for full mesh when 
+                  racking 64 port networking appliances.", 
+                 "For the cisco_ai_zone_id, 1 to 32 
+                  Cisco® MSDC AI Zones can be specified when 
+                  running rails of 64 port networking appliances.", 
+                 "For the Cisco® MSDC ai_zone_position, 
+                  1 to 32 posiitons can be specified 
+                  when utilizing 64 port networking 
+                  appliances in the rails." 
+              ], 
+              "ratio"             : "1 1", 
+              "is_rj45_mgmt"      : false, 
+              "power_grid_id"     : "0x00000000", 
+              "google_plus_code"    : 
+              { 
+                 "+code"         : "6PH57VP3+PR6,7VP3+PR6 Singapore", 
+                 "+code_map_uri" : "https://www.google.com/maps/@33.9387604,-84.1962554,15z/data=!5m1!1e4?entry=ttu&g_ep=EgoyMDI2MTAyOC4wIKXMDSoASAFQAw%3D%3D", 
+                 "source_coord"  : 
+                 { 
+                    "latitude" : 
+                    { 
+                       "axis_variance"  : 1286785xE-6, 
+                       "units"          : "°N" 
+                    }, 
+                    "longitude" : 
+                    { 
+                       "axis_variance" : 103854503xE-6, 
+                       "units"         : "°E" 
+                    } 
+                 } 
+              }
+           } 
+        }
+
+        */
+
+        $elea_resource = NULL;
+        if(isset($_GET['load_file']))
+            if($_GET['load_file'] == 'true')
+                $elea_resource = 'load_file';
+        
+        switch($elea_resource){
+            case 'load_file':
+                // 5 :: Friday, November 20, 2026 @ 2056 hrs.
+
+                if(!(\strpos($_SERVER['SERVER_NAME'], 'jony5.com') !== false)){
+                    
+                    /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
+                     * If this is running anywhere but in prod, 
+                     * load the JSON object from production. 
+                     *
+                     */
+                    $elea_obj_uri   = 'https://lightsaber.crnrstn.jony5.com/' . 
+                                      '_tmp_diagrams/000_free_art_20261114171725/' . 
+                                      'Lenovo_Tab_P11_w_Bamboo/_notes/' . 
+                                      'elea_rfc7159_conn_object.txt';
+
+                    $opts = [
+                      'http' => [
+                        'method' => "GET",
+                        'header' => "Accept-language: en\r\n",
+                      ]
+                    ];
+
+                    $context        = stream_context_create($opts);
+
+                    // Open the file using the HTTP headers set above
+                    //$elea_json_data = file_get_contents($elea_obj_uri, false, $context);
+
+                    $elea_json_data = $this->get_url_content($elea_obj_uri);
+                    
+                }else{
+
+                    /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
+                     * SOURCE :: https://www.php.net/manual/en/function.include.php
+                     *
+                     *
+                     * 5 :: Tuesday, April 7, 2026 @ 1125 hrs.
+                     *
+                     */
+                    $elea_json_data = $this->get_include_contents('.' . self::$R_data['operating_system']['os_path_dir_separator_char'] . 
+                                      'elea_rfc7159_conn_object.txt');
+
+                }
+
+                $load_file_link = '<div class="crnrstn_default_landing_content_title" ' . 
+                                  'style="padding-left:20px;"><a href="?load_file=false" ' . 
+                                  'target="_self">Click here</a> to load an object for ' . 
+                                  'character testing.</div>'; 
+
+            break;
+            default:
+
+                $elea_json_data = '{
+   "elea_char_test" : 
+   {
+      "manufacturer_name" : "Edgecore® Networks", 
+      "model"             : "AMD® Ryzen™ Embedded V3C48", 
+      "total_amount"      : "6,587.00", 
+      "date_recorded"     : "Friday, November 13, 2026 @ 2020 hrs.", 
+      "cm"                : 91.44, 
+      "notes"             : 
+      [ 
+         "For rail_length, there can be 
+          Up to 32 switches for full mesh when 
+          racking 64 port networking appliances.", 
+         "For the cisco_ai_zone_id, 1 to 32 
+          Cisco® MSDC AI Zones can be specified when 
+          running rails of 64 port networking appliances.", 
+         "For the Cisco® MSDC ai_zone_position, 
+          1 to 32 posiitons can be specified 
+          when utilizing 64 port networking 
+          appliances in the rails." 
+      ], 
+      "ratio"             : "1 1", 
+      "is_rj45_mgmt"      : false, 
+      "power_grid_id"     : "0x00000000", 
+      "google_plus_code"    : 
+      { 
+         "+code"         : "6PH57VP3+PR6,7VP3+PR6 Singapore", 
+         "+code_map_uri" : "https://www.google.com/maps/@33.9387604,-84.1962554,15z/data=!5m1!1e4?entry=ttu&g_ep=EgoyMDI2MTAyOC4wIKXMDSoASAFQAw%3D%3D", 
+         "source_coord"  : 
+         { 
+            "latitude" : 
+            { 
+               "axis_variance"  : 1286785xE-6, 
+               "units"          : "°N" 
+            }, 
+            "longitude" : 
+            { 
+               "axis_variance" : 103854503xE-6, 
+               "units"         : "°E" 
+            } 
+         } 
+      }
+   } 
+}';
+                $load_file_link = '<div class="crnrstn_default_landing_content_title" ' . 
+                                  'style="padding-left:20px;"><a href="?load_file=true" ' . 
+                                  'target="_self">Click here</a> to load the ' . 
+                                  'complete connection object.</div>'; 
+
+            break;
+
+        }
+
+        $html_output .= '<div class="crnrstn_default_landing_content_title">
+                <h2>Shiloh <a href="https://www.faqs.org/rfcs/rfc7159.html" target="_blank">RFC7159</a></h2>
+                <h4 style="max-width:600px;">' . 
+            'Shiloh is the e<span class="the_V">V</span>ifweb&reg; Laboratory ' . 
+            'Equipment Administration (ELEA&reg;) software enterprise licensing endpoint (hosted at ' . 
+            '<a href="https://lightsaber.crnrstn.jony5.com/_tmp_diagrams/crnrstn_lightsaber_eVifweb_laboratory_design/desk_00/eVifweb_Son_of_Man_Neural_Network_Data_Center_Desk_for_a_00.png" target="_blank">my desk</a> 
+                in heaven; <a href="https://text.recoveryversion.bible/40_Matthew_6.htm" target="_blank">Matt. 6:19-21</a>) ' . 
+            'for the <a href="https://github.com/jony5/clr_ssl" target="_blank">CLR-SSL</a>, an MIT licensed and distributed instant messaging platform that is ' . 
+            'the prophetic and age consummating fulfillment of the heavenly ladder spoken of in verses 11-22 of ' . 
+            '<a href="https://text.recoveryversion.bible/01_Genesis_28.htm"  target="_blank">Genesis 28</a> ' . 
+            'and again by the Lord in ' . 
+            'John\'s gospel (<a href="https://text.recoveryversion.bible/43_John_1.htm#Joh1-51" target="_blank">John 1:51</a>).</h4>
+            </div>
+            <div class="crnrstn_default_landing_content_title" style="padding-bottom:0; margin-bottom:0; padding-left:20px;">
+                <h3 style="font-size:15px; padding-bottom:0;">Connection Object Data Sample:</h3>
+            </div>
+            <div class="R_report_data_shell" style="padding-bottom:0; margin-bottom:0;"> 
+<pre><code>
+' . \print_r($elea_json_data, true) . '
+</code></pre>
+            </div>
+            <div class="crnrstn_cb_10"></div>
+            ' . $load_file_link . '
+            ';
+
+        $bytes_json_data = $this->return_bytes($elea_json_data, 4);
+
+        $html_output .= '<pre><code>   [' . $this->return_query_date_time_stamp() . '] [lnum ' . 
+__LINE__ . '] [mthd ' . __METHOD__ . '] [rtime ' . 
+$this->wall_time() . ' secs] 
+   Start encoding ' . 
+$bytes_json_data . 
+' of ELEA&reg; RFC7159 data...[Elapsed Time ' . 
+$this->elapsed_delta_time('elea_json_test_00') . 
+' secs]
+</code></pre>
+';
+
+        echo $html_output;
+        \ob_flush();
+        \flush();
+
+        $html_output = '';
+
+        // Encode the JSON data.
+        $encoded_rfc7159_data = $this->encode($elea_json_data);
+        $bytes_rfc7159_data   = $this->return_bytes($encoded_rfc7159_data, 4);
+
+        $html_output = '<pre><code>   [' . $this->return_query_date_time_stamp() . '] [lnum ' . 
+__LINE__ . '] [mthd ' . __METHOD__ . '] [rtime ' . 
+$this->wall_time() . ' secs] 
+   Finished encoding ' . $bytes_json_data . 
+' of ELEA&reg; RFC7159 data to ' . 
+$bytes_rfc7159_data . 
+' of encoded output. [Elapsed Time ' . 
+$this->elapsed_delta_time('elea_json_test_00') . 
+' secs]
+</code></pre>
+
+            <div class="crnrstn_default_landing_content_title"  style="padding-bottom:0; margin-bottom:0; padding-left:20px;">
+                <h3 style="font-size:15px; padding-bottom:0;">' . $bytes_rfc7159_data . ' of encoded JSON output:</h3>
+            </div>
+            <div class="R_report_data_shell" style="padding-bottom:0; margin-bottom:0;"> 
+<pre><code>
+' . \print_r($encoded_rfc7159_data, true) . '
+</code></pre>
+            </div>
+
+';
+        /*
+        $html_output .= '<div class="crnrstn_cb_20"></div>';
+        $key         = array();
+
+        $alg         = 'md5';
+        for($i = 0; $i < 6; $i++) 
+            $key[$alg][] = $this->generate_new_key(64, -1, true, $alg);
+
+        $alg         = 'sha256';
+        for($i = 0; $i < 6; $i++) 
+            $key[$alg][] = $this->generate_new_key(64, -1, true, $alg);
+
+        $alg         = 'sha512';
+        for($i = 0; $i < 6; $i++) 
+            $key[$alg][] = $this->generate_new_key(64, -1, true, $alg);
+
+        foreach($key as $hash_name => $hash_array) 
+            foreach($hash_array as $index => $hash) 
+            $html_output .= '<div class="crnrstn_default_landing_content_title" ' . 
+                            'style="padding-left:20px;"><strong>' . 
+                            $hash . '</strong><br>[len=' . \strlen($hash) . ', alg=' . 
+                            $hash_name . ' ' . $this->return_micro_time() . ']</div>'; 
+                            // \date('Y-m-d H:i:s') 
+
+        */
+
+        $html_output .= $this->return_R_report_logos_footer_shell();
+        $html_output .= '
+        </div>
+    ';
+
+        echo $html_output;
+
+    }
+
+    function get_include_contents($filename)
+    {
+    /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
+     * SOURCE :: https://www.php.net/manual/en/function.include.php
+     *
+     *
+     * 5 :: Tuesday, April 7, 2026 @ 1125 hrs.
+     *
+     */
+        if(\is_file($filename)){
+
+            \ob_start();
+
+            include $filename;
+
+            return \ob_get_clean();
+
+        }
+
+        return false;
+
+    }
     /**
      * R :: Content Pending. 
      *
@@ -71086,7 +63674,7 @@ R_resp =
 
                         /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                          * CRNRSTN :: Lightsaber Icy 
-                         * Digital ITCC Bitmask 
+                         * Digital ITCC® Bitmask 
                          * Integer State (Bit Flip) 
                          * Management Services Layer. 
                          *
@@ -71338,7 +63926,7 @@ R_resp =
 
                         /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                          * CRNRSTN :: Lightsaber Icy 
-                         * Digital ITCC Bitmask 
+                         * Digital ITCC® Bitmask 
                          * Integer State (Bit Flip) 
                          * Management Services Layer. 
                          *
@@ -72614,7 +65202,7 @@ R_resp =
                     $index => $timezone)
                 {
 
-                    $timezone = strtolower($timezone);
+                    $timezone = \strtolower($timezone);
                     $tmp_str .= '\'' . 
                                 $timezone .'\' => \'' . 
                                 $timezone . '\', ';
@@ -72638,7 +65226,7 @@ R_resp =
                     $index => $timezone)
                 {
 
-                    $timezone = strtoupper($timezone);
+                    $timezone = \strtoupper($timezone);
                     $tmp_str .= '\'' . 
                                 $timezone . '\' => \'' . 
                                 $timezone . '\', ';
@@ -72836,8 +65424,8 @@ R_resp =
 
         if(\function_exists('gettimeofday')){
 
-            $tod = \gettimeofday();
-            $sec = $tod['sec'];
+            $tod  = \gettimeofday();
+            $sec  = $tod['sec'];
             $usec = $tod['usec'];
 
         }else{
@@ -72949,9 +65537,9 @@ R_resp =
              $decimal = 8)
     {
 
-        $clr_ssl_msg = 'DEPRECATED method call (' . 
-                       __METHOD__ . ')' . 
-                       'received. Put this ' . 
+        $clr_ssl_msg = 'TODO :: ' . 
+                       'Received. Put this method call, ' . 
+                       __METHOD__ . ', ' . 
                        'behind the R_finite_expression ' . 
                        'unit measure of time services layer.';
         // 5 :: Mon May xxxxxxxxxxxxxxxxxxxxxxxxxxx
@@ -72977,19 +65565,22 @@ R_resp =
 
             self::$m_starttime[$watch_key] = $this->microtime_float();
 
-            $timediff = self::$m_starttime[$watch_key] - self::$m_starttime[$watch_key];
+            $delta_time = self::$m_starttime[$watch_key] - self::$m_starttime[$watch_key];
+            $len        = $decimal * -1;
+            $output     = \substr($delta_time, 0, $len);
 
-            $len = $decimal * -1;
-
-            return substr($timediff, 0, $len);
+            if(($output == '') || 
+                (\strlen($output) < 1)) 
+                return '0.00';
+            else
+                return $output;
 
         }else{
 
-            $timediff = $this->microtime_float() - self::$m_starttime[$watch_key];
+            $delta_time = $this->microtime_float() - self::$m_starttime[$watch_key];
+            $len        = $decimal * -1;
 
-            $len = $decimal * -1;
-
-            return substr($timediff, 0, $len);
+            return \substr($delta_time, 0, $len);
 
         }
 
@@ -73011,9 +65602,9 @@ R_resp =
              $mode = 'ELAPSED_VERBOSE')
     {
 
-        $clr_ssl_msg = 'DEPRECATED method call (' . 
-                       __METHOD__ . ')' . 
-                       'received. Put this ' . 
+        $clr_ssl_msg = 'TODO :: ' . 
+                       'Received. Put this method call, ' . 
+                       __METHOD__ . ', ' . 
                        'behind the R_finite_expression ' . 
                        'unit measure of time services layer.';
         // 5 :: Mon May xxxxxxxxxxxxxxxxxxxxxxxxxxx
@@ -73080,9 +65671,9 @@ R_resp =
          *       5 :: Monday, May 25, 2026 @ 0411 hrs.
          */
 
-        $clr_ssl_msg = 'DEPRECATED method call (' . 
-                       __METHOD__ . ')' . 
-                       'received. Put this ' . 
+        $clr_ssl_msg = 'TODO :: ' . 
+                       'Received. Put this method call, ' . 
+                       __METHOD__ . ', ' . 
                        'behind the R_finite_expression ' . 
                        'unit measure of time services layer.';
         // 5 :: Mon May xxxxxxxxxxxxxxxxxxxxxxxxxxx
@@ -73193,9 +65784,9 @@ R_resp =
          *
          */
 
-        $clr_ssl_msg = 'DEPRECATED method call (' . 
-                       __METHOD__ . ')' . 
-                       'received. Put this ' . 
+        $clr_ssl_msg = 'TODO :: ' . 
+                       'Received. Put this method call, ' . 
+                       __METHOD__ . ', ' . 
                        'behind the R_finite_expression ' . 
                        'unit measure of time services layer.';
         // 5 :: Mon May xxxxxxxxxxxxxxxxxxxxxxxxxxx
@@ -73310,9 +65901,9 @@ R_resp =
          *
          */
 
-        $clr_ssl_msg = 'DEPRECATED method call (' . 
-                       __METHOD__ . ')' . 
-                       'received. Put this ' . 
+        $clr_ssl_msg = 'TODO :: ' . 
+                       'Received. Put this method call, ' . 
+                       __METHOD__ . ', ' . 
                        'behind the R_finite_expression ' . 
                        'unit measure of time services layer.';
         // 5 :: Mon May xxxxxxxxxxxxxxxxxxxxxxxxxxx
@@ -73438,11 +66029,11 @@ R_resp =
 
         if(isset($ret)){
 
-            array_splice($ret, count($ret) - 1, 0, self::$lang_struct_time['AND']);
+            \array_splice($ret, \count($ret) - 1, 0, self::$lang_struct_time['AND']);
 
-            $tmp_output = trim(join(' ', $ret));
+            $tmp_output = \trim(\join(' ', $ret));
 
-            $tmp_output = ltrim($tmp_output, 'and');
+            $tmp_output = \ltrim($tmp_output, 'and');
 
         }else{
 
@@ -73475,9 +66066,9 @@ R_resp =
          *
          */
 
-        $clr_ssl_msg = 'DEPRECATED method call (' . 
-                       __METHOD__ . ')' . 
-                       'received. Put this ' . 
+        $clr_ssl_msg = 'TODO :: ' . 
+                       'Received. Put this method call, ' . 
+                       __METHOD__ . ', ' . 
                        'behind the R_finite_expression ' . 
                        'unit measure of time services layer.';
         // 5 :: Mon May xxxxxxxxxxxxxxxxxxxxxxxxxxx
@@ -73639,9 +66230,9 @@ R_resp =
     function pretty_elapsed_time()
     {
 
-        $clr_ssl_msg = 'DEPRECATED method call (' . 
-                       __METHOD__ . ')' . 
-                       'received. Put this ' . 
+        $clr_ssl_msg = 'TODO :: ' . 
+                       'Received. Put this method call, ' . 
+                       __METHOD__ . ', ' . 
                        'behind the R_finite_expression ' . 
                        'unit measure of time services layer.';
         // 5 :: Mon May xxxxxxxxxxxxxxxxxxxxxxxxxxx
@@ -75262,12 +67853,28 @@ R_resp =
          *                           $max_len, 
          *                           $this);
          *
+         * CLR-SSL Resource Registry 
+         * Prototyping (2024-2026): 
+         * -----
+         * $oChunkRestrictData = $this->return_registered_resource(
+         *                              'new', 
+         *                              'crnrstn_chunk_restrictor', 
+         *                              $tmp_page_content, 
+         *                              $max_len);
+         *
          */
-        $oChunkRestrictData = $this->return_registered_resource(
-                                     'new', 
-                                     'crnrstn_chunk_restrictor', 
-                                     $tmp_page_content, 
-                                     $max_len);
+
+        $oChunkRestrictData =
+        $spice_salt_mem_ptr = NULL;
+        // 5 :: Tuesday, December 1, 2026 @ 0657 hrs.
+        $this->compound_ointment(
+               $spice_salt_mem_ptr, 
+               'crnrstn_chunk_restrictor', 
+               $tmp_page_content, 
+               $max_len);
+        $this->anoint(
+               'crnrstn_chunk_restrictor', 
+               $oChunkRestrictData);
 
         return $oChunkRestrictData;
 
@@ -75681,7 +68288,6 @@ R_resp =
      *
      * Scott
      *
-     *
      * History Class:
      * -----
      * In the jony5.com User 
@@ -75789,7 +68395,7 @@ R_resp =
          *              RETURN (CR or 0x0D (13) in ASCII) 
          *            ~ I just struck the keyboard 
          *              ENTER key, and I let the 
-         *              PhpStorm IDE choose how to 
+         *              PhpStorm® IDE choose how to 
          *              convey this in ASCII. 
          *          - Also screw both \f form feed 
          *            (FF or 0x0C (12) in ASCII) and 
@@ -76281,6 +68887,45 @@ R_resp =
                                             $output_profile, 
                                             $output_profile_override_meta, 
                                             $wcr_override_pipe);
+
+    }
+
+    /**
+     * R :: Content pending. 
+     *
+     * @param
+     * @return
+     * @access public
+     *
+     */
+    function encode( 
+             $value, 
+             $flags = 0, 
+             $depth = 512) 
+    { 
+        // 5 :: Friday, November 20, 2026 @ 2214 hrs.
+
+        if(isset(self::$_R['kivotos']->R['json']))
+            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
+             * SOURCE :: https://www.php.net/manual/en/json.constants.php
+             * AUTHOR :: majid4466 at gmail dot com :: https://www.php.net/manual/en/json.constants.php#119565
+             *
+             */
+            return self::$_R['kivotos']->R['json']->encode(
+                                                    $value, 
+                                                    $flags, 
+                                                    $depth);
+
+            /*
+            return self::$_R['kivotos']->R['json']->encode(
+                                                    $value, 
+                                                    \JSON_UNESCAPED_UNICODE |
+                                                    \JSON_UNESCAPED_SLASHES |
+                                                    \JSON_NUMERIC_CHECK);
+
+            */
+        else
+            return $this->initialization_series_encode($value, $flags, $depth);
 
     }
 
@@ -77949,9 +70594,9 @@ R_resp =
         function copy_output_' . $tmp_hash . '(){
 
             /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-             * SOURCE :: https://stackoverflow.com/questions/1173194/select-all-div-text-with-single-mouse-click
+             * SOURCE  :: https://stackoverflow.com/questions/1173194/select-all-div-text-with-single-mouse-click
              * COMMENT :: https://stackoverflow.com/a/1173319
-             * AUTHOR :: Denis Sadowski :: https://stackoverflow.com/users/136482/denis-sadowski
+             * AUTHOR  :: Denis Sadowski :: https://stackoverflow.com/users/136482/denis-sadowski
              *
              */
             if(document.selection){ // IE
@@ -78008,7 +70653,7 @@ R_resp =
              * ajax injection. 
              *
              * $tmp_copy_clipboard_func_call_str = '&nbsp;&nbsp;&nbsp;' . 
-             *                                     '<a href="#" onclick="oCRNRSTN_JS.' . 
+             *                                     '<a href="#" onclick="R_JS.' . 
              *                                     'copy_to_clipboard(\'' . $tmp_hash . '\'); ' . 
              *                                     'return false;" style="font-family: ' . 
              *                                     'Courier New, Courier, monospace; ' . 
@@ -78019,7 +70664,7 @@ R_resp =
              */
             $tmp_copy_clipboard_func_call_str = '';
             $tmp_copy_clipboard_func_def_str = '';
-            $tmp_top_link_str = '<a href="#" onclick="oCRNRSTN_JS.' . 
+            $tmp_top_link_str = '<a href="#" onclick="R_JS.' . 
                                 'crnrstn_interact_ui_ux(\'scrolltop\', ' . 
                                 'this);" rel="crnrstn_top_' . 
                                 $this->session_salt() . 
@@ -78392,9 +71037,9 @@ R_resp =
         function copy_output_' . $tmp_hash . '(){
 
             /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-             * SOURCE :: https://stackoverflow.com/questions/1173194/select-all-div-text-with-single-mouse-click
+             * SOURCE  :: https://stackoverflow.com/questions/1173194/select-all-div-text-with-single-mouse-click
              * COMMENT :: https://stackoverflow.com/a/1173319
-             * AUTHOR :: Denis Sadowski :: https://stackoverflow.com/users/136482/denis-sadowski
+             * AUTHOR  :: Denis Sadowski :: https://stackoverflow.com/users/136482/denis-sadowski
              *
              */
             if(document.selection){ // IE
@@ -78450,7 +71095,7 @@ R_resp =
              * AJAX injection. 
              *
              * $tmp_copy_clipboard_func_call_str = '&nbsp;&nbsp;&nbsp;' . 
-             *                                     '<a href="#" onclick="oCRNRSTN_JS.' . 
+             *                                     '<a href="#" onclick="R_JS.' . 
              *                                     'copy_to_clipboard(\'' . 
              *                                     $tmp_hash . 
              *                                     '\'); return false;" style=' . 
@@ -78462,7 +71107,7 @@ R_resp =
              */
             $tmp_copy_clipboard_func_call_str = '';
             $tmp_copy_clipboard_func_def_str  = '';
-            $tmp_top_link_str = '<a href="#" onclick="oCRNRSTN_JS.' . 
+            $tmp_top_link_str = '<a href="#" onclick="R_JS.' . 
                                 'crnrstn_interact_ui_ux(\'scrolltop\', ' . 
                                 'this);" rel="crnrstn_top_' . 
                                 $this->session_salt() . 
@@ -78891,9 +71536,9 @@ R_resp =
         function copy_output_' . $tmp_hash . '(){
 
             /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-             * SOURCE :: https://stackoverflow.com/questions/1173194/select-all-div-text-with-single-mouse-click
+             * SOURCE  :: https://stackoverflow.com/questions/1173194/select-all-div-text-with-single-mouse-click
              * COMMENT :: https://stackoverflow.com/a/1173319
-             * AUTHOR :: Denis Sadowski :: https://stackoverflow.com/users/136482/denis-sadowski
+             * AUTHOR  :: Denis Sadowski :: https://stackoverflow.com/users/136482/denis-sadowski
              *
              */
             if(document.selection){ // IE
@@ -78950,7 +71595,7 @@ R_resp =
              *
              * $tmp_copy_clipboard_func_call_str = '&nbsp;&nbsp;&nbsp;' . 
              *                                     '<a href="#" onclick="' . 
-             *                                     'oCRNRSTN_JS.copy_to_clipboard(\'' . 
+             *                                     'R_JS.copy_to_clipboard(\'' . 
              *                                     $tmp_hash . 
              *                                     '\'); return false;" style="' . 
              *                                     'font-family: Courier New, Courier, ' . 
@@ -78961,7 +71606,7 @@ R_resp =
              */
             $tmp_copy_clipboard_func_call_str = '';
             $tmp_copy_clipboard_func_def_str  = '';
-            $tmp_top_link_str = '<a href="#" onclick="oCRNRSTN_JS.crnrstn_' . 
+            $tmp_top_link_str = '<a href="#" onclick="R_JS.crnrstn_' . 
                                 'interact_ui_ux(\'scrolltop\', this);" ' . 
                                 'rel="crnrstn_top_' . 
                                 $this->session_salt() . 
@@ -80404,9 +73049,9 @@ R_resp =
     }
 
     /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-     * SOURCE :: https://www.php.net/manual/en/function.filesize.php
+     * SOURCE  :: https://www.php.net/manual/en/function.filesize.php
      * COMMENT :: https://www.php.net/manual/en/function.filesize.php#119435
-     * AUTHOR :: C0nw0nk
+     * AUTHOR  :: C0nw0nk
      *
      */
     /**
@@ -80431,9 +73076,9 @@ R_resp =
             $return = filesize($file);
 
             /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-             * SOURCE :: https://www.php.net/manual/en/function.filesize.php
+             * SOURCE  :: https://www.php.net/manual/en/function.filesize.php
              * COMMENT :: https://www.php.net/manual/en/function.filesize.php#121437
-             * AUTHOR :: synnus at gmail dot com
+             * AUTHOR  :: synnus at gmail dot com
              *
              * $fsobj = new COM("Scripting.FileSystemObject");
              * $f = $fsobj->GetFile($file);
@@ -80724,13 +73369,29 @@ R_resp =
              *                          $this, 
              *                          $data_authorization_profile);
              *
+             * CLR-SSL Resource Registry 
+             * Prototyping (2024-2026): 
+             * -----
+             * $oWildCardResource = $this->return_registered_resource(
+             *                             'new', 
+             *                             'crnrstn_wildcard_resource', 
+             *                             $resource_key, 
+             *                             $data_authorization_profile);
+             *
              */
-            $oWildCardResource = $this->return_registered_resource(
-                                        'new', 
-                                        'crnrstn_wildcard_resource', 
-                                        $resource_key, 
-                                        $data_authorization_profile);
-
+            
+            $oWildCardResource =
+            $spice_salt_mem_ptr = NULL;
+            // 5 :: Tuesday, December 1, 2026 @ 0704 hrs.
+            $this->compound_ointment(
+                   $spice_salt_mem_ptr, 
+                   'crnrstn_wildcard_resource', 
+                   $resource_key, 
+                   $data_authorization_profile);
+            $this->anoint(
+                   'crnrstn_wildcard_resource', 
+                   $oWildCardResource);
+        
             return $oWildCardResource;
 
         }
@@ -80754,14 +73415,31 @@ R_resp =
          *                          $this, 
          *                          $data_authorization_profile, 
          *                          false); 
+         * 
+         * CLR-SSL Resource Registry 
+         * Prototyping (2024-2026): 
+         * -----
+         * $oWildCardResource = $this->return_registered_resource(
+         *                             'new', 
+         *                             'crnrstn_wildcard_resource', 
+         *                             $resource_key, 
+         *                             $data_authorization_profile, 
+         *                             false);
          *
          */
-        $oWildCardResource = $this->return_registered_resource(
-                                    'new', 
-                                    'crnrstn_wildcard_resource', 
-                                    $resource_key, 
-                                    $data_authorization_profile, 
-                                    false);
+
+        $oWildCardResource =
+        $spice_salt_mem_ptr = NULL;
+        // 5 :: Tuesday, December 1, 2026 @ 0707 hrs.
+        $this->compound_ointment(
+               $spice_salt_mem_ptr, 
+               'crnrstn_wildcard_resource', 
+               $resource_key, 
+               $data_authorization_profile, 
+               false);
+        $this->anoint(
+               'crnrstn_wildcard_resource', 
+               $oWildCardResource);
 
         return $oWildCardResource;
 
@@ -82471,7 +75149,7 @@ R_resp =
 
                 /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                  * Support for serialized 
-                 * CRNRSTN :: Icy Digital ITCC 
+                 * CRNRSTN :: Icy Digital ITCC® 
                  * Bitmask Bits. 
                  *
                  * Developer Note: this utilizes an 
@@ -82500,7 +75178,7 @@ R_resp =
 
                         /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                          * CRNRSTN :: Lightsaber Icy 
-                         * Digital ITCC Bitmask 
+                         * Digital ITCC® Bitmask 
                          * Integer State (Bit Flip) 
                          * Management Services Layer. 
                          *
@@ -82515,7 +75193,7 @@ R_resp =
                         /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                          * Support for a single 
                          * system wide CRNRSTN :: 
-                         * Icy Digital ITCC 
+                         * Icy Digital ITCC® 
                          * Bitmask Bit. 
                          *
                          * Please see, 
@@ -82531,7 +75209,7 @@ R_resp =
 
                         /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                          * CRNRSTN :: Lightsaber Icy 
-                         * Digital ITCC Bitmask 
+                         * Digital ITCC® Bitmask 
                          * Integer State (Bit Flip) 
                          * Management Services Layer. 
                          *
@@ -82547,7 +75225,7 @@ R_resp =
 
                     /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                      * CRNRSTN :: Lightsaber Icy 
-                     * Digital ITCC Bitmask 
+                     * Digital ITCC® Bitmask 
                      * Integer State (Bit Flip) 
                      * Management Services Layer. 
                      *
@@ -82595,9 +75273,9 @@ R_resp =
                         $tmp_tidy_boolean = false;
                     else
                         /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                         * SOURCE :: https://www.php.net/manual/en/function.is-bool.php
+                         * SOURCE  :: https://www.php.net/manual/en/function.is-bool.php
                          * COMMENT :: https://www.php.net/manual/en/function.is-bool.php#124179
-                         * AUTHOR :: Julio Marchi
+                         * AUTHOR  :: Julio Marchi
                          *
                          * Note:
                          * is_enabled($variable) from Julio on 
@@ -83082,9 +75760,9 @@ R_resp =
     /**
      * R :: Check "Booleanic" Conditions :) Lol...more like "NERD"-eanic Conditions...imho. 5 ::
      *
-     * SOURCE :: https://www.php.net/manual/en/function.is-bool.php
+     * SOURCE  :: https://www.php.net/manual/en/function.is-bool.php
      * COMMENT :: https://www.php.net/manual/en/function.is-bool.php#124179
-     * AUTHOR :: Julio Marchi
+     * AUTHOR  :: Julio Marchi
      *
      *
      * Julio Marchi
@@ -85849,7 +78527,7 @@ R_resp =
 
             /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
              * CRNRSTN :: Lightsaber Icy 
-             * Digital ITCC Bitmask 
+             * Digital ITCC® Bitmask 
              * Integer State (Bit Flip) 
              * Management Services Layer. 
              *
@@ -87872,9 +80550,9 @@ R_resp =
     }
 
     /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-     * SOURCE :: https://www.php.net/manual/en/function.floatval
+     * SOURCE  :: https://www.php.net/manual/en/function.floatval
      * COMMENT :: https://www.php.net/manual/en/function.floatval.php#106367
-     * AUTHOR :: PapaPinguoin 
+     * AUTHOR  :: PapaPinguoin 
      *
      */
     /**
@@ -87985,9 +80663,9 @@ R_resp =
             case self::$R_data['int_flag']['R_string']:
 
                 /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                 * SOURCE :: https://stackoverflow.com/questions/7568949/measure-string-size-in-bytes-in-php
+                 * SOURCE  :: https://stackoverflow.com/questions/7568949/measure-string-size-in-bytes-in-php
                  * COMMENT :: https://stackoverflow.com/a/25299281
-                 * AUTHOR :: Ulver :: https://stackoverflow.com/users/1773335/ulver
+                 * AUTHOR  :: Ulver :: https://stackoverflow.com/users/1773335/ulver
                  *
                  * Further to PhoneixS answer to get 
                  * the correct length of string in 
@@ -88128,9 +80806,9 @@ R_resp =
             case self::$R_data['int_flag']['R_null']:
 
                 /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                 * SOURCE :: https://stackoverflow.com/questions/2430655/java-does-null-variable-require-space-in-memory
+                 * SOURCE  :: https://stackoverflow.com/questions/2430655/java-does-null-variable-require-space-in-memory
                  * COMMENT :: https://stackoverflow.com/a/2430672
-                 * AUTHOR :: dsimcha :: https://stackoverflow.com/users/23903/dsimcha
+                 * AUTHOR  :: dsimcha :: https://stackoverflow.com/users/23903/dsimcha
                  *
                  * In Java, null is just a 
                  * value that a reference (which is 
@@ -88226,9 +80904,9 @@ R_resp =
     }
 
     /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-     * SOURCE :: https://stackoverflow.com/questions/2510434/format-bytes-to-kilobytes-megabytes-gigabytes
+     * SOURCE  :: https://stackoverflow.com/questions/2510434/format-bytes-to-kilobytes-megabytes-gigabytes
      * COMMENT :: https://stackoverflow.com/a/2510459
-     * AUTHOR :: Leo :: https://stackoverflow.com/users/227532/leo
+     * AUTHOR  :: Leo :: https://stackoverflow.com/users/227532/leo
      *
      */
     /**
@@ -89359,19 +82037,19 @@ R_resp =
          *
          */
 
-        /*
-        SOURCE  :: https://www.php.net/manual/en/function.crc32.php
-        COMMENT :: https://www.php.net/manual/en/function.crc32.php#79567
-        AUTHOR  :: dave at jufer dot info
-
-        This function returns the same 
-        int value on a 64 bit mc. 
-        like the crc32() function on 
-        a 32 bit mc.
-
-        dave at jufer dot info
-
-        */
+        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
+         * SOURCE  :: https://www.php.net/manual/en/function.crc32.php
+         * COMMENT :: https://www.php.net/manual/en/function.crc32.php#79567
+         * AUTHOR  :: dave at jufer dot info
+         *
+         * This function returns the same 
+         * int value on a 64 bit mc. 
+         * like the crc32() function on 
+         * a 32 bit mc.
+         *
+         * dave at jufer dot info
+         * 
+         */
 
         $crc = \crc32($str);
 
@@ -89921,11 +82599,25 @@ R_resp =
          *
          * $tmp_oCRNRSTN_ASCII = new crnrstn_ascii_art($this);
          *
+         * CLR-SSL Resource Registry 
+         * Prototyping (2024-2026): 
+         * -----
+         * $tmp_oCRNRSTN_ASCII = $this->return_registered_resource(
+         *                              'new', 
+         *                              'crnrstn_ascii_art', 
+         *                              $this);
+         *
          */
-        $tmp_oCRNRSTN_ASCII = $this->return_registered_resource(
-                                     'new', 
-                                     'crnrstn_ascii_art', 
-                                     $this);
+
+        $tmp_oCRNRSTN_ASCII =
+        $spice_salt_mem_ptr = NULL;
+        // 5 :: Tuesday, December 1, 2026 @ 0723 hrs.
+        $this->compound_ointment(
+               $spice_salt_mem_ptr, 
+               'crnrstn_ascii_art');
+        $this->anoint(
+               'crnrstn_ascii_art', 
+               $tmp_oCRNRSTN_ASCII);
 
         return $tmp_oCRNRSTN_ASCII->return_art(
                                     $ascii_key, 
@@ -89967,14 +82659,15 @@ R_resp =
 
 
 <!--
-ASCII Artwork Generated by CRNRSTN :: Lightsaber v' . 
+# C # R # N # R # S # T # N # :: # L # I # G # H # T
+ASCII Artwork Generated by CRNRSTN :: v' . 
 self::$R_data['version_crnrstn'] . '
 Artwork Title :: Isometric2
 Timestamp :: ' . 
 $this->return_micro_time() . '
 
 Creative Source :: http://patorjk.com/software/taag/#p=display&f=Isometric2&t=CRNRSTN%20%3A%3A
-Date :: Sunday, Jul 31, 2022 @ 0949 hrs. ::
+Date :: Sunday, Jul 31, 2022 @ 0949 hrs.
 -->
 ';
 
@@ -89994,14 +82687,15 @@ Date :: Sunday, Jul 31, 2022 @ 0949 hrs. ::
 
 
 <!--
-ASCII Artwork Generated by CRNRSTN :: Lightsaber v' . 
+# C # R # N # R # S # T # N # :: # L # I # G # H # T
+ASCII Artwork Generated by CRNRSTN :: v' . 
 self::$R_data['version_crnrstn'] . '
 Artwork Title :: Isometric3
 Timestamp :: ' . 
 $this->return_micro_time() . '
 
 Creative Source :: http://patorjk.com/software/taag/#p=display&f=Isometric3&t=CRNRSTN%20%3A%3A
-Date :: Sunday, Jul 31, 2022 @ 0949 hrs. ::
+Date :: Sunday, Jul 31, 2022 @ 0949 hrs.
 -->
 ';
 
@@ -90021,14 +82715,15 @@ Date :: Sunday, Jul 31, 2022 @ 0949 hrs. ::
 
 
 <!--
-ASCII Artwork Generated by CRNRSTN :: Lightsaber v' . 
+# C # R # N # R # S # T # N # :: # L # I # G # H # T
+ASCII Artwork Generated by CRNRSTN :: v' . 
 self::$R_data['version_crnrstn'] . '
 Artwork Title :: Isometric2
 Timestamp :: ' . 
 $this->return_micro_time() . '
 
 Creative Source :: http://patorjk.com/software/taag/#p=display&f=Isometric2&t=CRNRSTN%20%3A%3A
-Date :: Sunday, Jul 31, 2022 @ 0949 hrs. ::
+Date :: Sunday, Jul 31, 2022 @ 0949 hrs.
 -->
 ';
 
@@ -90053,14 +82748,15 @@ C:::::C                <span style="color:#F90000;">R::::R</span>     <span styl
 
 
 <!--
-ASCII Artwork Generated by CRNRSTN :: Lightsaber v' . 
+# C # R # N # R # S # T # N # :: # L # I # G # H # T
+ASCII Artwork Generated by CRNRSTN :: v' . 
 self::$R_data['version_crnrstn'] . '
 Artwork Title :: Doh
 Timestamp :: ' . 
 $this->return_micro_time() . '
 
 Creative Source :: http://patorjk.com/software/taag/#p=display&f=Doh&t=CRNRSTN%20%3A%3A
-Date :: Sunday, Jul 31, 2022 @ 0949 hrs. ::
+Date :: Sunday, Jul 31, 2022 @ 0949 hrs.
 -->
 ';
 
@@ -90086,13 +82782,15 @@ C:::::C&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&
 
 
 <!--
-ASCII Artwork Generated by CRNRSTN :: Lightsaber v' . 
+# C # R # N # R # S # T # N # :: # L # I # G # H # T
+ASCII Artwork Generated by CRNRSTN :: v' . 
 self::$R_data['version_crnrstn'] . '
 Artwork Title :: Doh
-Timestamp :: ' . $this->return_micro_time() . '
+Timestamp :: ' . 
+$this->return_micro_time() . '
 
 Creative Source :: http://patorjk.com/software/taag/#p=display&f=Doh&t=CRNRSTN%20%3A%3A
-Date :: Sunday, Jul 31, 2022 @ 0949 hrs. ::
+Date :: Sunday, Jul 31, 2022 @ 0949 hrs.
 -->
 ';
 
@@ -90108,14 +82806,15 @@ Date :: Sunday, Jul 31, 2022 @ 0949 hrs. ::
 
 
 <!--
-ASCII Artwork Generated by CRNRSTN :: Lightsaber v' . 
+# C # R # N # R # S # T # N # :: # L # I # G # H # T
+ASCII Artwork Generated by CRNRSTN :: v' . 
 self::$R_data['version_crnrstn'] . '
 Artwork Title :: Banner3
 Timestamp :: ' . 
 $this->return_micro_time() . '
 
 Creative Source :: http://patorjk.com/software/taag/#p=display&f=Banner3&t=CRNRSTN%20%3A%3A
-Date :: Sunday, Jul 31, 2022 @ 0949 hrs. ::
+Date :: Sunday, Jul 31, 2022 @ 0949 hrs.
 -->
 ';
 
@@ -90133,14 +82832,15 @@ Date :: Sunday, Jul 31, 2022 @ 0949 hrs. ::
 
 
 <!--
-ASCII Artwork Generated by CRNRSTN :: Lightsaber v' . 
+# C # R # N # R # S # T # N # :: # L # I # G # H # T
+ASCII Artwork Generated by CRNRSTN :: v' . 
 self::$R_data['version_crnrstn'] . '
 Artwork Title :: Banner3
 Timestamp :: ' . 
 $this->return_micro_time() . '
 
 Creative Source :: http://patorjk.com/software/taag/#p=display&f=Banner3&t=CRNRSTN%20%3A%3A
-Date :: Sunday, Jul 31, 2022 @ 0949 hrs. ::
+Date :: Sunday, Jul 31, 2022 @ 0949 hrs.
 -->
 ';
 
@@ -90154,14 +82854,15 @@ Date :: Sunday, Jul 31, 2022 @ 0949 hrs. ::
 
 
 <!--
-ASCII Artwork Generated by CRNRSTN :: Lightsaber v' . 
+# C # R # N # R # S # T # N # :: # L # I # G # H # T
+ASCII Artwork Generated by CRNRSTN :: v' . 
 self::$R_data['version_crnrstn'] . '
 Artwork Title :: Block
 Timestamp :: ' . 
 $this->return_micro_time() . '
 
 Creative Source :: http://patorjk.com/software/taag/#p=display&f=Block&t=CRNRSTN%20%3A%3A
-Date :: Sunday, Jul 31, 2022 @ 0949 hrs. ::
+Date :: Sunday, Jul 31, 2022 @ 0949 hrs.
 -->
 ';
 
@@ -90180,14 +82881,15 @@ Date :: Sunday, Jul 31, 2022 @ 0949 hrs. ::
 
 
 <!--
-ASCII Artwork Generated by CRNRSTN :: Lightsaber v' . 
+# C # R # N # R # S # T # N # :: # L # I # G # H # T
+ASCII Artwork Generated by CRNRSTN :: v' . 
 self::$R_data['version_crnrstn'] . '
 Artwork Title :: Block
 Timestamp :: ' . 
 $this->return_micro_time() . '
 
 Creative Source :: http://patorjk.com/software/taag/#p=display&f=Block&t=CRNRSTN%20%3A%3A
-Date :: Sunday, Jul 31, 2022 @ 0949 hrs. ::
+Date :: Sunday, Jul 31, 2022 @ 0949 hrs.
 -->
 ';
 
@@ -90207,14 +82909,15 @@ Date :: Sunday, Jul 31, 2022 @ 0949 hrs. ::
 
 
 <!--
-ASCII Artwork Generated by CRNRSTN :: Lightsaber v' . 
+# C # R # N # R # S # T # N # :: # L # I # G # H # T
+ASCII Artwork Generated by CRNRSTN :: v' . 
 self::$R_data['version_crnrstn'] . '
 Artwork Title :: Impossible
 Timestamp :: ' . 
 $this->return_micro_time() . '
 
 Creative Source :: http://patorjk.com/software/taag/#p=display&f=Impossible&t=CRNRSTN%20%3A%3A
-Date :: Sunday, Jul 31, 2022 @ 0949 hrs. ::
+Date :: Sunday, Jul 31, 2022 @ 0949 hrs.
 -->
 ';
 
@@ -90231,14 +82934,15 @@ Date :: Sunday, Jul 31, 2022 @ 0949 hrs. ::
 
 
 <!--
-ASCII Artwork Generated by CRNRSTN :: Lightsaber v' . 
+# C # R # N # R # S # T # N # :: # L # I # G # H # T
+ASCII Artwork Generated by CRNRSTN :: v' . 
 self::$R_data['version_crnrstn'] . '
 Artwork Title :: Modular
 Timestamp :: ' . 
 $this->return_micro_time() . '
 
 Creative Source :: http://patorjk.com/software/taag/#p=display&f=Modular&t=CRNRSTN%20%3A%3A
-Date :: Sunday, Jul 31, 2022 @ 0949 hrs. ::
+Date :: Sunday, Jul 31, 2022 @ 0949 hrs.
 -->
 ';
 
@@ -90257,14 +82961,15 @@ Date :: Sunday, Jul 31, 2022 @ 0949 hrs. ::
 
 
 <!--
-ASCII Artwork Generated by CRNRSTN :: Lightsaber v' . 
+# C # R # N # R # S # T # N # :: # L # I # G # H # T
+ASCII Artwork Generated by CRNRSTN :: v' . 
 self::$R_data['version_crnrstn'] . '
 Artwork Title :: Fire Font
 Timestamp :: ' . 
 $this->return_micro_time() . '
 
 Creative Source :: http://patorjk.com/software/taag/#p=display&f=Fire%20Font-k&t=CRNRSTN%20%3A%3A
-Date :: Sunday, Jul 31, 2022 @ 0949 hrs. ::
+Date :: Sunday, Jul 31, 2022 @ 0949 hrs.
 -->
 ';
 
@@ -90283,14 +82988,15 @@ Date :: Sunday, Jul 31, 2022 @ 0949 hrs. ::
 
 
 <!--
-ASCII Artwork Generated by CRNRSTN :: Lightsaber v' . 
+# C # R # N # R # S # T # N # :: # L # I # G # H # T
+ASCII Artwork Generated by CRNRSTN :: v' . 
 self::$R_data['version_crnrstn'] . '
 Artwork Title :: Flower Power
 Timestamp :: ' . 
 $this->return_micro_time() . '
 
 Creative Source :: http://patorjk.com/software/taag/#p=display&f=Flower%20Power&t=CRNRSTN%20%3A%3A
-Date :: Sunday, Jul 31, 2022 @ 0949 hrs. ::
+Date :: Sunday, Jul 31, 2022 @ 0949 hrs.
 -->
 ';
 
@@ -90307,14 +83013,15 @@ Date :: Sunday, Jul 31, 2022 @ 0949 hrs. ::
 
 
 <!--
-ASCII Artwork Generated by CRNRSTN :: Lightsaber v' . 
+# C # R # N # R # S # T # N # :: # L # I # G # H # T
+ASCII Artwork Generated by CRNRSTN :: v' . 
 self::$R_data['version_crnrstn'] . '
 Artwork Title :: Big
 Timestamp :: ' . 
 $this->return_micro_time() . '
 
 Creative Source :: http://patorjk.com/software/taag/#p=display&f=Big&t=CRNRSTN%20%3A%3A
-Date :: Thursday, August 25, 2022 @ 0948 hrs. ::
+Date :: Thursday, August 25, 2022 @ 0948 hrs.
 -->
 ';
 
@@ -90356,9 +83063,9 @@ Date :: Thursday, August 25, 2022 @ 0948 hrs. ::
          * Multi-Channel Decoupled Data Object 
          * (MC-DDO) data storage.
          *
-         * SOURCE :: https://www.php.net/manual/en/mbstring.overload.php
+         * SOURCE  :: https://www.php.net/manual/en/mbstring.overload.php
          * COMMENT :: https://www.php.net/manual/en/mbstring.overload.php#115219
-         * AUTHOR :: Grandt
+         * AUTHOR  :: Grandt
          *
          * In short, only use mbstring.func_overload 
          * if you are 100% certain that nothing 
@@ -90413,28 +83120,6 @@ Date :: Thursday, August 25, 2022 @ 0948 hrs. ::
             self::$R_data['operating_system']['mbstring_func_overload'] = true;
 
         /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-         * The instantiation and 
-         * initialization of 
-         * the CRNRSTN :: Lightsaber 
-         * RoCEv2 SOAP Services Layer 
-         * (CLR-SSL) Icy Digital ITCC 
-         * Bitmask Integer State 
-         * (Bit Flip) Management 
-         * Technology with all the 
-         * integer constants, with 
-         * all the bits, and with 
-         * all the flipping 
-         * class objects. 
-         *
-         *
-         * 5
-         *
-         * Tuesday, July 9, 2024 @ 0528 hrs.
-         *
-         */
-        //$this->initialize_bitwise();
-
-        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
          * 5 :: Wednesday, June 10, 2026 @ "Oh" 123 hrs.
          *
          * You know what I mean, 
@@ -90459,9 +83144,9 @@ Date :: Thursday, August 25, 2022 @ 0948 hrs. ::
     }
 
     /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-     * SOURCE :: https://stackoverflow.com/questions/58058663/how-to-get-the-ubuntu-version-via-php
+     * SOURCE  :: https://stackoverflow.com/questions/58058663/how-to-get-the-ubuntu-version-via-php
      * COMMENT :: https://stackoverflow.com/a/58058896
-     * AUTHOR :: Kevin :: https://stackoverflow.com/users/3859027/kevin
+     * AUTHOR  :: Kevin :: https://stackoverflow.com/users/3859027/kevin
      *
      */
     /**
@@ -92247,9 +84932,9 @@ Date :: Thursday, August 25, 2022 @ 0948 hrs. ::
     }
 
     /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-     * SOURCE :: https://www.php.net/manual/en/openssl.constversion.php
+     * SOURCE  :: https://www.php.net/manual/en/openssl.constversion.php
      * COMMENT :: https://www.php.net/manual/en/openssl.constversion.php#119283
-     * AUTHOR :: fontajos at phpeppershop dot com
+     * AUTHOR  :: fontajos at phpeppershop dot com
      *
      * OPENSSL_VERSION_NUMBER parser, 
      * works from OpenSSL v.0.9.5b+ 
@@ -93185,6 +85870,41 @@ Date :: Thursday, August 25, 2022 @ 0948 hrs. ::
             return $tmp_str;
 
         }
+
+    }
+    
+    function get_url_content($url)
+    {
+        // 5 :: Friday, November 20, 2026 @ 2105 hrs.
+        
+        $clr_ssl_msg = 'TODO :: ' . 
+                       'Delete this TODO when ' . 
+                       'initialization_series_get_url_content() 
+                       is finished to complete this method call, ' . 
+                       __METHOD__ . '.';
+        // 5 :: Mon May xxxxxxxxxxxxxxxxxxxxxxxxxxx
+        $msg_token = 'd9c5ca131ab8615a1738c340cf44c4ff' . 
+                     'xxxxxxxxxxxxxxxxxxxxxxxxxxx';
+        $token_generation_date = '2026xxxxxxxxxxxxxxxxxxxxxxxxxxx';
+        $token = array(
+                 'token'                   => $msg_token, 
+                 'token_generation_date'   => $token_generation_date, 
+                 'request_type'            => __METHOD__, 
+                 'code'                    => 200, 
+                 'clr_ssl_msg'             => $clr_ssl_msg);
+        $this->error_log(
+               $clr_ssl_msg, 
+               \LOG_NOTICE, 
+               \E_NOTICE, 
+               __LINE__, 
+               __METHOD__, 
+               __FILE__, 
+               $token);
+
+        if(isset(self::$_R['kivotos']->R['stream']))
+            return self::$_R['kivotos']->R['stream']->get_url_content($url);
+        else
+            return $this->initialization_series_get_url_content($url);
 
     }
 
@@ -94138,9 +86858,9 @@ $http_status_codes[$response_code] . '</div>
     }
 
     /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-     * SOURCE :: https://www.php.net/manual/en/function.parse-url.php
+     * SOURCE  :: https://www.php.net/manual/en/function.parse-url.php
      * COMMENT :: https://www.php.net/manual/en/function.parse-url.php#76682
-     * AUTHOR :: adrian-php at sixfingeredman dot net 
+     * AUTHOR  :: adrian-php at sixfingeredman dot net 
      * 
      * Resolve a URL relative to a 
      * base path. This happens to 
@@ -94627,9 +87347,9 @@ $http_status_codes[$response_code] . '</div>
     }
 
     /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-     * SOURCE :: https://gist.github.com/jefferyrdavis/5992282
+     * SOURCE  :: https://gist.github.com/jefferyrdavis/5992282
      * COMMENT :: https://gist.github.com/jefferyrdavis/5992282?permalink_comment_id=2643413#gistcomment-2643413
-     * AUTHOR :: FranciscoG :: https://gist.github.com/FranciscoG
+     * AUTHOR  :: FranciscoG :: https://gist.github.com/FranciscoG
      *
      */
     /**
@@ -94684,7 +87404,7 @@ $http_status_codes[$response_code] . '</div>
          * AUTHOR  :: ivijan dot stefan at gmail dot com
          *
          * This function also can be great for browser 
-         * caching controll. For example, you have a 
+         * caching control. For example, you have a 
          * stylesheet and you want to make sure everyone 
          * has the most recent version. You could rename 
          * it every time you edit it, but that would be 
@@ -94854,9 +87574,9 @@ $http_status_codes[$response_code] . '</div>
     }
 
     /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-     * SOURCE :: http://php.net/manual/en/class.recursivedirectoryiterator.php
+     * SOURCE  :: http://php.net/manual/en/class.recursivedirectoryiterator.php
      * COMMENT :: http://php.net/manual/en/class.recursivedirectoryiterator.php#85805
-     * AUTHOR :: alvaro at demogracia dot com
+     * AUTHOR  :: alvaro at demogracia dot com
      *
      */
     /**
@@ -94911,11 +87631,11 @@ $http_status_codes[$response_code] . '</div>
          *
          */
 
-        $results = array();
-        $results_final_output = array();
-        $results_filePath_output = array();
-        $is_dir_status_array = array();
-        $path = realpath($directory);
+        $results                 =
+        $results_final_output    =
+        $results_filePath_output =
+        $is_dir_status_array     = array();
+        $path                    = realpath($directory);
 
         /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
          * Since we are going to pay 
@@ -94942,8 +87662,7 @@ $http_status_codes[$response_code] . '</div>
          * serialization. 
          *
          */
-        if(!isset($endpoint_serial)){
-
+        if(!isset($endpoint_serial))
             /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
              * Proper-relevant to the 
              * local file system...this 
@@ -94956,8 +87675,6 @@ $http_status_codes[$response_code] . '</div>
              *
              */
             $endpoint_serial = $this->hash($_SERVER['SERVER_ADDR']);
-
-        }
 
         /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
          * Check for pre-existing 
@@ -94980,11 +87697,7 @@ $http_status_codes[$response_code] . '</div>
             $tmp_active_file_attributes_ARRAY['GID_INT'] == 1 ||
             $tmp_active_file_attributes_ARRAY['UID_STRING'] == 1 ||
             $tmp_active_file_attributes_ARRAY['UID_INTEGER'] == 1)
-        {
-
             $tmp_stat = true;
-
-        }
 
 /*
  *        $objects = new RecursiveIteratorIterator(
@@ -95039,11 +87752,8 @@ $http_status_codes[$response_code] . '</div>
                          */
                         if(!($return_files_only !== false)){
 
-                            if($tmp_active_file_attributes_ARRAY['FILESIZE'] == 1){
-
+                            if($tmp_active_file_attributes_ARRAY['FILESIZE'] == 1)
                                 self::$system_integrations_directory_content_ARRAY[self::$R_data['R_request_id']][$endpoint_serial][$directory][$tmp_resource_path]['FILESIZE'] = 0;
-
-                            }
 
                             $results[] = $tmp_resource_path;
 
@@ -95185,9 +87895,9 @@ $http_status_codes[$response_code] . '</div>
                                         $perms = \fileperms($tmp_resource_path);
 
                                         /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                                         * SOURCE :: https://www.php.net/manual/en/function.fileperms.php
+                                         * SOURCE  :: https://www.php.net/manual/en/function.fileperms.php
                                          * COMMENT :: https://www.php.net/manual/en/function.fileperms.php#113060
-                                         * AUTHOR :: coolmic at example dot com
+                                         * AUTHOR  :: coolmic at example dot com
                                          *
                                          */
                                         self::$system_integrations_directory_content_ARRAY[self::$R_data['R_request_id']][$endpoint_serial][$directory][$tmp_resource_path]['PERMISSIONS_OCTAL'] = decoct($perms & 0777);
@@ -95449,9 +88159,9 @@ $http_status_codes[$response_code] . '</div>
                                 $perms = \fileperms($tmp_resource_path);
 
                                 /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                                 * SOURCE :: https://www.php.net/manual/en/function.fileperms.php
+                                 * SOURCE  :: https://www.php.net/manual/en/function.fileperms.php
                                  * COMMENT :: https://www.php.net/manual/en/function.fileperms.php#113060
-                                 * AUTHOR :: coolmic at example dot com
+                                 * AUTHOR  :: coolmic at example dot com
                                  *
                                  */
                                 self::$system_integrations_directory_content_ARRAY[self::$R_data['R_request_id']][$endpoint_serial][$directory][$tmp_resource_path]['PERMISSIONS_OCTAL'] = decoct($perms & 0777);
@@ -99509,9 +92219,9 @@ $http_status_codes[$response_code] . '</div>
             case 'string':
 
                 /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                 * SOURCE :: https://stackoverflow.com/questions/7568949/measure-string-size-in-bytes-in-php
+                 * SOURCE  :: https://stackoverflow.com/questions/7568949/measure-string-size-in-bytes-in-php
                  * COMMENT :: https://stackoverflow.com/a/25299281
-                 * AUTHOR :: Ulver :: https://stackoverflow.com/users/1773335/ulver
+                 * AUTHOR  :: Ulver :: https://stackoverflow.com/users/1773335/ulver
                  *
                  * Further to PhoneixS answer to get 
                  * the correct length of string in 
@@ -99661,9 +92371,9 @@ $http_status_codes[$response_code] . '</div>
             case 'null':
 
                 /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                 * SOURCE :: https://stackoverflow.com/questions/2430655/java-does-null-variable-require-space-in-memory
+                 * SOURCE  :: https://stackoverflow.com/questions/2430655/java-does-null-variable-require-space-in-memory
                  * COMMENT :: https://stackoverflow.com/a/2430672
-                 * AUTHOR :: dsimcha :: https://stackoverflow.com/users/23903/dsimcha
+                 * AUTHOR  :: dsimcha :: https://stackoverflow.com/users/23903/dsimcha
                  *
                  * In Java, null is just a 
                  * value that a reference (which is 
@@ -100819,6 +93529,61 @@ $http_status_codes[$response_code] . '</div>
         }
 
         return NULL;
+
+    }
+
+    /**
+     * R :: Content pending. 
+     *
+     * @param
+     * @return
+     * @access public
+     *
+     */
+     function initialization_series_get_url_content($url)
+    { 
+        // 5 :: Friday, November 20, 2026 @ 2110 hrs.
+
+        return 'Firing ' . __METHOD__ . ' against ' . $url . '.';
+
+    }
+    
+    
+    /**
+     * R :: Content pending. 
+     *
+     * @param
+     * @return
+     * @access public
+     *
+     */
+    function initialization_series_encode( 
+             $value, 
+             $flags = 0, 
+             $depth = 512)
+    {
+        // 5 :: Friday, November 20, 2026 @ 2214 hrs.
+
+        if(isset(self::$_R['kivotos']->R['json']))
+            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
+             * SOURCE :: https://www.php.net/manual/en/json.constants.php
+             * AUTHOR :: majid4466 at gmail dot com :: https://www.php.net/manual/en/json.constants.php#119565
+             *
+             */
+            return self::$_R['kivotos']->R['json']->encode(
+                                                    $value,
+                                                    $flags,
+                                                    $depth);
+        /*
+        return self::$_R['kivotos']->R['json']->encode(
+                                                $value, 
+                                                \JSON_UNESCAPED_UNICODE |
+                                                \JSON_UNESCAPED_SLASHES |
+                                                \JSON_NUMERIC_CHECK);
+
+        */
+        else
+            return \json_encode($value, $flags, $depth);
 
     }
 

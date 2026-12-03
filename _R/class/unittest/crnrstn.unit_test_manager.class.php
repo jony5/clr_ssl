@@ -125,7 +125,7 @@
  *                  class library that will 
  *                  facilitate and spread (via a 
  *                  SOAP services layer powered by 
- *                  NuSOAP v1.124) the operations of 
+ *                  NuSOAP® v1.124) the operations of 
  *                  a web application across 
  *                  multiple servers or environments 
  *                  (e.g. localhost, stage, preprod, 
@@ -298,7 +298,7 @@ namespace CRNRSTN;
  *                     is complete, the integer
  *                     constants that will be driving
  *                     the channel switching on the
- *                     Icy Digital ITCC Bitwise PHP
+ *                     Icy Digital ITCC® Bitwise PHP
  *                     Technology will need to be
  *                     tested and strengthened to
  *                     honor all the bitwise

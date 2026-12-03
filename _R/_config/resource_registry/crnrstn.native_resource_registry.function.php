@@ -125,7 +125,7 @@
  *                  class library that will 
  *                  facilitate and spread (via a 
  *                  SOAP services layer powered by 
- *                  NuSOAP v1.124) the operations of 
+ *                  NuSOAP® v1.124) the operations of 
  *                  a web application across 
  *                  multiple servers or environments 
  *                  (e.g. localhost, stage, preprod, 
@@ -286,7 +286,7 @@ namespace CRNRSTN;
  *                        used by all currently supported
  *                        or "in development" applications.
  *
- *                        The Lightbox Helper by eVifweb and
+ *                        The Lightbox Helper by eVifweb® and
  *                        CRNRSTN :: Lightsaber both use this
  *                        registry to just in time (JIT) meet
  *                        all of their resources
@@ -421,7 +421,7 @@ function _crnrstn_native_resource_registry(
      *         the CLR-SSL Resource Registry 
      *         should be able to receive 
      *         1000 parameters in support of 
-     *         3rd patry resource integrations.
+     *         3rd party resource integrations.
      *
      *         Currently, up to $data_19 
      *         (20 params) is supported. 
@@ -1043,14 +1043,14 @@ function _crnrstn_native_resource_registry(
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -1096,19 +1096,19 @@ function _crnrstn_native_resource_registry(
 
                 }else{
 
-                    $syslog_level     = LOG_NOTICE;
+                    $syslog_level     = \LOG_NOTICE;
                     $tod              = \gettimeofday();
                     $sec              = $tod['sec'];
                     $usec             = $tod['usec'];
                     $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                    $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                    $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                     $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                         '.' . \sprintf('%06d', $usec) . 
                                         '] [func ' . 
                                         __FUNCTION__ . '] [lnum ' . 
                                         __LINE__ . '] [rtime ' . 
-                                        \substr($timediff, 0, -8) . 
-                                        '] ';
+                                        \substr($delta_time, 0, -8) . 
+                                        ' secs] ';
                     \openlog(
                         $syslog_prefix, 
                         \LOG_CONS | 
@@ -1190,19 +1190,19 @@ function _crnrstn_native_resource_registry(
 
             }else{
 
-                $syslog_level     = LOG_NOTICE;
+                $syslog_level     = \LOG_NOTICE;
                 $tod              = \gettimeofday();
                 $sec              = $tod['sec'];
                 $usec             = $tod['usec'];
                 $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                 $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                     '.' . \sprintf('%06d', $usec) . 
                                     '] [func ' . 
                                     __FUNCTION__ . '] [lnum ' . 
                                     __LINE__ . '] [rtime ' . 
-                                    \substr($timediff, 0, -8) . 
-                                    '] ';
+                                    \substr($delta_time, 0, -8) . 
+                                    ' secs] ';
                 \openlog(
                     $syslog_prefix, 
                     \LOG_CONS | 
@@ -2812,7 +2812,7 @@ function _crnrstn_native_resource_registry(
                         2) Check the $tmp_output 
                            object array for any required 
                            resources. 
-                        3) If we use the tmp_outout 
+                        3) If we use the tmp_output 
                            array, try to put anything 
                            you touch back and better 
                            than how you found it. 
@@ -5258,7 +5258,7 @@ function _crnrstn_native_resource_registry(
                             2) Check the $tmp_output 
                                object array for any required 
                                resources. 
-                            3) If we use the tmp_outout 
+                            3) If we use the tmp_output 
                                array, try to put anything 
                                you touch back and better 
                                than how you found it. 
@@ -5827,118 +5827,6 @@ function _crnrstn_native_resource_registry(
                      *
                      */
 
-                    /*
-                    'TITLE_HTML'                => $R->return_registered_resource_meta($name, 
-                                                   'TITLE_HTML', 
-                                                   $tmp_background_color_hex, $tmp_iso_lang_code, 
-                                                   NULL, NULL, 
-                                                   NULL, NULL, 
-                                                   NULL, NULL, 
-                                                   NULL, NULL, NULL, 
-                                                   $tmp_TITLE_TEXT);
-                    'TITLE_TEXT'                => $R->return_registered_resource_meta($name, 
-                                                   'TITLE_TEXT', 
-                                                   $tmp_background_color_hex, $tmp_iso_lang_code, 
-                                                   NULL, NULL, 
-                                                   NULL, NULL, 
-                                                   NULL, NULL, 
-                                                   NULL, NULL, NULL, 
-                                                   $tmp_TITLE_TEXT);
-
-                    'SOCIAL_MEDIA_PREVIEW_META' => $R->return_registered_resource_meta($name, 
-                                                   'SOCIAL_MEDIA_PREVIEW_META', $tmp_background_color_hex, 
-                                                   $tmp_iso_lang_code);
-
-                    'MEDIA_ELEMENT_KEY'         => $R->return_registered_resource_meta($name, 
-                                                   'MEDIA_ELEMENT_KEY', $tmp_background_color_hex, 
-                                                   $tmp_iso_lang_code);
-
-                    'URL'                       => $R->return_registered_resource_meta($name, 
-                                                   'URL', $tmp_background_color_hex, 
-                                                   $tmp_iso_lang_code);
-
-                    'CONSTRUCTOR_FUNCTION_HTML' => $R->return_registered_resource_meta($name, 
-                                                   'CONSTRUCTOR_FUNCTION_HTML', $tmp_background_color_hex, 
-                                                   $tmp_iso_lang_code), 
-                    'CONSTRUCTOR_FUNCTION_TEXT' => $R->return_registered_resource_meta($name, 
-                                                   'CONSTRUCTOR_FUNCTION_TEXT', $tmp_background_color_hex, 
-                                                   $tmp_iso_lang_code), 
-                    'DESCRIPTION_HTML'          => $R->return_registered_resource_meta($name, 
-                                                   'DESCRIPTION_HTML', $tmp_background_color_hex, 
-                                                   $tmp_iso_lang_code), 
-                    'DESCRIPTION_TEXT'          => $R->return_registered_resource_meta($name, 
-                                                   'DESCRIPTION_TEXT', $tmp_background_color_hex, 
-                                                   $tmp_iso_lang_code), 
-                    'PREVIEW_RESOURCE_HTML'     => $R->return_registered_resource_meta($name, 
-                                                   'PREVIEW_RESOURCE_HTML', $tmp_background_color_hex, 
-                                                   $tmp_iso_lang_code), 
-                    'PREVIEW_RESOURCE_TEXT'     => $R->return_registered_resource_meta($name, 
-                                                   'PREVIEW_RESOURCE_TEXT', $tmp_background_color_hex, 
-                                                   $tmp_iso_lang_code), 
-                    'AUTHOR_CONTRIBUTORS_HTML'  => $R->return_registered_resource_meta($name, 
-                                                   'AUTHOR_CONTRIBUTORS_HTML', $tmp_background_color_hex, 
-                                                   $tmp_iso_lang_code), 
-                    'AUTHOR_CONTRIBUTORS_TEXT'  => $R->return_registered_resource_meta($name, 
-                                                   'AUTHOR_CONTRIBUTORS_TEXT', $tmp_background_color_hex, 
-                                                   $tmp_iso_lang_code), 
-
-                    'COMPANY_NAME_HTML'         => $R->return_registered_resource_meta($name, 
-                                                   'COMPANY_NAME_HTML', $tmp_background_color_hex, 
-                                                   $tmp_iso_lang_code);
-                    'COMPANY_NAME_TEXT'         => $R->return_registered_resource_meta($name, 
-                                                   'COMPANY_NAME_TEXT', $tmp_background_color_hex, 
-                                                   $tmp_iso_lang_code);
-
-                    'LICENSE_NAME_HTML'         => $R->return_registered_resource_meta($name, 
-                                                   'LICENSE_NAME_HTML', 
-                                                   $tmp_background_color_hex, $tmp_iso_lang_code, 
-                                                   NULL, NULL, 
-                                                   NULL, NULL, 
-                                                   NULL, NULL, NULL, 
-                                                   NULL, NULL, NULL, 
-                                                   $tmp_LICENSE_NAME_TEXT, $tmp_LICENSE_URL);
-
-                    'LICENSE_NAME_TEXT'         => $R->return_registered_resource_meta($name, 
-                                                   'LICENSE_NAME_TEXT', 
-                                                   $tmp_background_color_hex, $tmp_iso_lang_code, 
-                                                   NULL, NULL, 
-                                                   NULL, NULL, 
-                                                   NULL, NULL, NULL, 
-                                                   NULL, NULL, NULL, 
-                                                   $tmp_LICENSE_NAME_TEXT, $tmp_LICENSE_URL);
-
-                    'LICENSE_URL'               => $tmp_LICENSE_URL;
-
-                    'LICENSE_URL_HTML'          => $tmp_LICENSE_URL;
-
-                    'LICENSE_URL_TEXT'          => $tmp_LICENSE_URL;
-
-                    'COPYRIGHT_HTML'            => $R->return_registered_resource_meta($name, 
-                                                   'COPYRIGHT_HTML', 
-                                                   $tmp_background_color_hex, $tmp_iso_lang_code, 
-                                                   NULL, NULL, 
-                                                   NULL, NULL, 
-                                                   NULL, NULL, 
-                                                   NULL, NULL, NULL, 
-                                                   NULL, NULL, NULL, 
-                                                   $tmp_COPYRIGHT_TEXT)
-
-                    'COPYRIGHT_TEXT'            => $R->return_registered_resource_meta($name, 
-                                                   'COPYRIGHT_TEXT', 
-                                                   $tmp_background_color_hex, $tmp_iso_lang_code, 
-                                                   NULL, NULL, 
-                                                   NULL, NULL, 
-                                                   NULL, NULL, 
-                                                   NULL, NULL, NULL, 
-                                                   NULL, NULL, NULL, 
-                                                   $tmp_COPYRIGHT_TEXT);
-
-
-                    5 :: Monday, April 20, 2026 @ 0847 hrs.
-                    Last Modified: Monday, April 20, 2026 @ 0930 hrs.
-
-                     */
-
                     // If the function is not defined... 
                     if(!(\function_exists(__NAMESPACE__ . 
                         '\_crnrstn_native_resource_registry_content_library')))
@@ -6055,14 +5943,14 @@ function _crnrstn_native_resource_registry(
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -6204,7 +6092,7 @@ function _crnrstn_native_resource_registry(
                          *
                          */
                         if(!($R_resp = _crnrstn_native_resource_registry(
-                                       'ping', 
+                                       'ping',   // Options: ['ping', 'evaluate', 'return']
                                        $R, 
                                        $tmp_version, 
                                        $res_name, 
@@ -6425,7 +6313,7 @@ function _crnrstn_native_resource_registry(
                              * $R_resp[$memory_ptr]['iso_lang_code']             = $tmp_iso_lang_code;
                              * $R_resp[$memory_ptr]['background_color_hex']      = $tmp_background_color_hex;
                              * $R_resp[$memory_ptr]['title']['TEXT']             = $tmp_TITLE_TEXT;
-                             * $R_resp[$memory_ptr]['software_company']['key']   = 'NuSphere Corporation';
+                             * $R_resp[$memory_ptr]['software_company']['key']   = 'NuSphere® Corporation';
                              * $R_resp[$memory_ptr]['software_default']          = '1.124';
                              * $R_resp[$memory_ptr]['license']['key']            = array('1.123' => 'GNU_Lesser_2.1', 
                              *                                                         '1.124' => 'GNU_Lesser_2.1');
@@ -8287,7 +8175,7 @@ function _crnrstn_native_resource_registry(
                                         // 5 :: Thursday, April 2, 2026 @ 0911 hrs.
 
                                         /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                                         * Has the runtime exewcutable 
+                                         * Has the runtime executable 
                                          * output automatically been 
                                          * returned on resource ping? 
                                          *
@@ -9128,14 +9016,14 @@ function _crnrstn_native_resource_registry(
                                     $sec              = $tod['sec'];
                                     $usec             = $tod['usec'];
                                     $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                                    $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                                    $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                                     $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                         '.' . \sprintf('%06d', $usec) . 
                                                         '] [func ' . 
                                                         __FUNCTION__ . '] [lnum ' . 
                                                         __LINE__ . '] [rtime ' . 
-                                                        \substr($timediff, 0, -8) . 
-                                                        '] ';
+                                                        \substr($delta_time, 0, -8) . 
+                                                        ' secs] ';
                                     \openlog(
                                         $syslog_prefix, 
                                         \LOG_CONS | 
@@ -9247,14 +9135,14 @@ function _crnrstn_native_resource_registry(
                                     $sec              = $tod['sec'];
                                     $usec             = $tod['usec'];
                                     $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                                    $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                                    $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                                     $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                         '.' . \sprintf('%06d', $usec) . 
                                                         '] [func ' . 
                                                         __FUNCTION__ . '] [lnum ' . 
                                                         __LINE__ . '] [rtime ' . 
-                                                        \substr($timediff, 0, -8) . 
-                                                        '] ';
+                                                        \substr($delta_time, 0, -8) . 
+                                                        ' secs] ';
                                     \openlog(
                                         $syslog_prefix, 
                                         \LOG_CONS | 
@@ -9399,14 +9287,14 @@ function _crnrstn_native_resource_registry(
                                     $sec              = $tod['sec'];
                                     $usec             = $tod['usec'];
                                     $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                                    $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                                    $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                                     $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                         '.' . \sprintf('%06d', $usec) . 
                                                         '] [func ' . 
                                                         __FUNCTION__ . '] [lnum ' . 
                                                         __LINE__ . '] [rtime ' . 
-                                                        \substr($timediff, 0, -8) . 
-                                                        '] ';
+                                                        \substr($delta_time, 0, -8) . 
+                                                        ' secs] ';
                                     \openlog(
                                         $syslog_prefix, 
                                         \LOG_CONS | 
@@ -9442,14 +9330,14 @@ function _crnrstn_native_resource_registry(
                                 $sec              = $tod['sec'];
                                 $usec             = $tod['usec'];
                                 $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                                $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                                $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                                 $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                     '.' . \sprintf('%06d', $usec) . 
                                                     '] [func ' . 
                                                     __FUNCTION__ . '] [lnum ' . 
                                                     __LINE__ . '] [rtime ' . 
-                                                    \substr($timediff, 0, -8) . 
-                                                    '] ';
+                                                    \substr($delta_time, 0, -8) . 
+                                                    ' secs] ';
                                 \openlog(
                                     $syslog_prefix, 
                                     \LOG_CONS | 
@@ -9647,19 +9535,19 @@ function _crnrstn_native_resource_registry(
                 $clr_ssl_msg      = 'CLR-SSL Registry access ' . 
                                     'denied for object boot to ' . 
                                     \get_class($R) . '.';
-                $syslog_level     = LOG_NOTICE;
+                $syslog_level     = \LOG_NOTICE;
                 $tod              = \gettimeofday();
                 $sec              = $tod['sec'];
                 $usec             = $tod['usec'];
                 $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                $timediff         =  (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                $delta_time       =  (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                 $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                     '.' . \sprintf('%06d', $usec) . 
                                     '] [func ' . 
                                     __FUNCTION__ . '] [lnum ' . 
                                     __LINE__ . '] [rtime ' . 
-                                    \substr($timediff, 0, -8) . 
-                                    '] ';
+                                    \substr($delta_time, 0, -8) . 
+                                    ' secs] ';
                 \openlog(
                     $syslog_prefix, 
                     \LOG_CONS | 
@@ -9764,7 +9652,7 @@ function _crnrstn_native_resource_registry(
                      * initialization runtime 
                      * executable gets a boost 
                      * in the Lightbox Helper 
-                     * by eVifweb object's 
+                     * by eVifweb® object's 
                      * construction load 
                      * sequence; hooray, for 
                      * that guy. 
@@ -9888,7 +9776,7 @@ function _crnrstn_native_resource_registry(
                      * initialization runtime 
                      * executable gets a boost 
                      * in the Lightbox Helper 
-                     * by eVifweb object's 
+                     * by eVifweb® object's 
                      * construction load 
                      * sequence; hooray, for 
                      * that guy. 
@@ -10112,7 +10000,7 @@ function _crnrstn_native_resource_registry(
                      * initialization runtime 
                      * executable gets a boost 
                      * in the Lightbox Helper 
-                     * by eVifweb object's 
+                     * by eVifweb® object's 
                      * construction load 
                      * sequence; hooray, for 
                      * that guy. 
@@ -11618,7 +11506,7 @@ function _crnrstn_native_resource_registry(
             # RUNTIME EXECUTABLE :: /_R/_config/_config.themes/_crnrstn.themes.inc.php
             # FUNCTION           :: _crnrstn_native_resource_registry_content_library
             # FUNCTION           :: _crnrstn_native_resource_registry
-            # RUNTIME EXECUTABLE :: /_lightbox_helper/_config/database.secure/crnrstn.db_config.runtime_exe.php
+            # RUNTIME EXECUTABLE :: /_R/_config/database.secure/crnrstn.db_config.runtime_exe.php
             # CLASS              :: crnrstn_database_sql_silo
             # RUNTIME EXECUTABLE :: /_R/_config/config.encryption.secure/crnrstn.encryption.runtime_exe.php
             # FUNCTION           :: /_R/_config/config.integer_constants/crnrstn.integer_return.function.php
@@ -11683,12 +11571,12 @@ function _crnrstn_native_resource_registry(
             //     // # C # R # N # R # S # T # N # :: # L # I # G # H # T
             //     // As a packaged product, 
             //     // The Lightbox Helper by 
-            //     // eVifweb will call this 
+            //     // eVifweb® will call this 
             //     // class definition file 
             //     // from its constructor. 
             //     //
             //     // The Lightbox Helper by 
-            //     // eVifweb relies upon and 
+            //     // eVifweb® relies upon and 
             //     // is tightly integrated 
             //     // with the CRNRSTN :: 
             //     // Lightsaber SOAP 
@@ -12011,15 +11899,15 @@ function _crnrstn_native_resource_registry(
              * //
              * // CRNRSTN :: System Includes 
              * // and Overrides. 
-             * include_once(CRNRSTN_ROOT . '/_lightbox_helper/_config/defaults/_crnrstn.system_data.inc.php');
-             * include_once(CRNRSTN_ROOT . '/_lightbox_helper/_config/defaults/_crnrstn.system_overrides.inc.php');
+             * include_once(CRNRSTN_ROOT . '/_crnrstn/_config/defaults/_crnrstn.system_data.inc.php');
+             * include_once(CRNRSTN_ROOT . '/_crnrstn/_config/defaults/_crnrstn.system_overrides.inc.php');
              *
              * //
              * // CRNRSTN :: System Includes 
              * // and Overrides. 
-             * include_once(CRNRSTN_ROOT . '/_lightbox_helper/_config/defaults/_crnrstn.system_data.inc.php');
-             * include_once(CRNRSTN_ROOT . '/_lightbox_helper/_config/defaults/crnrstn.system_settings.inc.php');
-             * include_once(CRNRSTN_ROOT . '/_lightbox_helper/_config/config.themes/_crnrstn.themes.inc.php');
+             * include_once(CRNRSTN_ROOT . '/_crnrstn/_config/defaults/_crnrstn.system_data.inc.php');
+             * include_once(CRNRSTN_ROOT . '/_crnrstn/_config/defaults/crnrstn.system_settings.inc.php');
+             * include_once(CRNRSTN_ROOT . '/_crnrstn/_config/config.themes/_crnrstn.themes.inc.php');
              *
              * # C # R # N # R # S # T # N # :: # L # I # G # H # T
              * End of how CRNRSTN :: v1.0.0 (2018-2024) 
@@ -12293,7 +12181,7 @@ function _crnrstn_native_resource_registry(
              *  * 5
              *  *
              *  * Saturday, July 27, 2024 @ 2358 hrs.
-             *  *$R->receive_framework_boot_sector_data($tmp_object_boot_ARRAY);
+             *  * $R->receive_framework_boot_sector_data($tmp_object_boot_ARRAY);
              *
              * /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
              *  * Apply data 
@@ -12394,7 +12282,7 @@ function _crnrstn_native_resource_registry(
              *          *
              *          * 5
              *          *
-             *          * Friday, August 2, 2024 @ 0816 hrs, 
+             *          * Friday, August 2, 2024 @ 0816 hrs. 
              *          *
              *          * $tmp_resource_cnt = $R->
              *         error_log('[lnum ' . 
@@ -12571,7 +12459,7 @@ function _crnrstn_native_resource_registry(
                              *
                              */
                             $tmp_TITLE_TEXT = 'The DSN Configuration ' . 
-                            'Wrapper for PHPMailer, a ' . 
+                            'Wrapper for PHPMailer(R), a ' . 
                             'full-featured email creation ' . 
                             'and transfer class for PHP';
 
@@ -12658,7 +12546,7 @@ function _crnrstn_native_resource_registry(
                     $R_resp[$memory_ptr]['iso_lang_code']             = $tmp_iso_lang_code;
                     $R_resp[$memory_ptr]['background_color_hex']      = $tmp_background_color_hex;
                     $R_resp[$memory_ptr]['title']['TEXT']             = $tmp_TITLE_TEXT;
-                    $R_resp[$memory_ptr]['software_company']['key']   = 'PHPMailer';
+                    $R_resp[$memory_ptr]['software_company']['key']   = 'PHPMailer®';
                     $R_resp[$memory_ptr]['software_default']          = '7.1.1';
                     $R_resp[$memory_ptr]['license']['key']            = array('7.1.1' => 'GNU_Lesser');
                     $R_resp[$memory_ptr]['license']['name']           = array('7.1.1' => $tmp_LICENSE_NAME_TEXT);
@@ -13430,7 +13318,7 @@ function _crnrstn_native_resource_registry(
                      *
                      * # C # R # N # R # S # T # N # :: # L # I # G # H # T
                      * Edit: Removed the "crnrstn_" prefix from 
-                     *       all PHPMailer class definitions and 
+                     *       all PHPMailer® class definitions and 
                      *       file names in orfder to align to the 
                      *       other third-party PHP frameworks 
                      *       and treatment:
@@ -13505,7 +13393,7 @@ function _crnrstn_native_resource_registry(
                              *
                              */
                             $tmp_TITLE_TEXT = 'The Exceptions Class Definition ' . 
-                            'for PHPMailer - A full-featured email ' . 
+                            'for PHPMailer(R) - A full-featured email ' . 
                             'creation and transfer class for PHP';
 
                             /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
@@ -13591,7 +13479,7 @@ function _crnrstn_native_resource_registry(
                     $R_resp[$memory_ptr]['iso_lang_code']             = $tmp_iso_lang_code;
                     $R_resp[$memory_ptr]['background_color_hex']      = $tmp_background_color_hex;
                     $R_resp[$memory_ptr]['title']['TEXT']             = $tmp_TITLE_TEXT;
-                    $R_resp[$memory_ptr]['software_company']['key']   = 'PHPMailer';
+                    $R_resp[$memory_ptr]['software_company']['key']   = 'PHPMailer®';
                     $R_resp[$memory_ptr]['software_default']          = '7.1.1';
                     $R_resp[$memory_ptr]['license']['key']            = array('6.1.6' => 'GNU_Lesser', 
                                                                               '7.1.1' => 'GNU_Lesser');
@@ -14495,7 +14383,7 @@ function _crnrstn_native_resource_registry(
                              * 5
                              *
                              */
-                            $tmp_TITLE_TEXT = 'PHPMailer, a full-featured email ' . 
+                            $tmp_TITLE_TEXT = 'PHPMailer(R), a full-featured email ' . 
                             'creation and transfer class for PHP';
 
                             /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
@@ -14597,7 +14485,7 @@ function _crnrstn_native_resource_registry(
                     $R_resp[$memory_ptr]['iso_lang_code']             = $tmp_iso_lang_code;
                     $R_resp[$memory_ptr]['background_color_hex']      = $tmp_background_color_hex;
                     $R_resp[$memory_ptr]['title']['TEXT']             = $tmp_TITLE_TEXT;
-                    $R_resp[$memory_ptr]['software_company']['key']   = 'PHPMailer';
+                    $R_resp[$memory_ptr]['software_company']['key']   = 'PHPMailer®';
                     $R_resp[$memory_ptr]['software_default']          = '7.1.1';
                     $R_resp[$memory_ptr]['license']['key']            = array('6.1.6' => 'GNU_Lesser', 
                                                                               '7.1.1' => 'GNU_Lesser');
@@ -15455,7 +15343,7 @@ function _crnrstn_native_resource_registry(
                              *
                              */
                             $tmp_TITLE_TEXT = 'SMTP Email Messaging ' . 
-                            'and Authentication Services for PHPMailer, ' . 
+                            'and Authentication Services for PHPMailer(R), ' . 
                             'a full-featured email creation and transfer ' . 
                             'class for PHP';
 
@@ -15542,7 +15430,7 @@ function _crnrstn_native_resource_registry(
                     $R_resp[$memory_ptr]['iso_lang_code']             = $tmp_iso_lang_code;
                     $R_resp[$memory_ptr]['background_color_hex']      = $tmp_background_color_hex;
                     $R_resp[$memory_ptr]['title']['TEXT']             = $tmp_TITLE_TEXT;
-                    $R_resp[$memory_ptr]['software_company']['key']   = 'PHPMailer';
+                    $R_resp[$memory_ptr]['software_company']['key']   = 'PHPMailer®';
                     $R_resp[$memory_ptr]['software_default']          = '7.1.1';
                     $R_resp[$memory_ptr]['license']['key']            = array('6.1.6' => 'GNU_Lesser', 
                                                                               '7.1.1' => 'GNU_Lesser');
@@ -16401,7 +16289,7 @@ function _crnrstn_native_resource_registry(
                              */
                             $tmp_TITLE_TEXT = 'The OAuth Email ' .
                             'Messaging and Authentication ' .
-                            'Services of PHPMailer, a ' .
+                            'Services of PHPMailer(R), a ' .
                             'full-featured email creation ' .
                             'and transfer class for PHP';
 
@@ -16488,7 +16376,7 @@ function _crnrstn_native_resource_registry(
                     $R_resp[$memory_ptr]['iso_lang_code']             = $tmp_iso_lang_code;
                     $R_resp[$memory_ptr]['background_color_hex']      = $tmp_background_color_hex;
                     $R_resp[$memory_ptr]['title']['TEXT']             = $tmp_TITLE_TEXT;
-                    $R_resp[$memory_ptr]['software_company']['key']   = 'PHPMailer';
+                    $R_resp[$memory_ptr]['software_company']['key']   = 'PHPMailer®';
                     $R_resp[$memory_ptr]['software_default']          = '7.1.1';
                     $R_resp[$memory_ptr]['license']['key']            = array('6.1.6' => 'GNU_Lesser', 
                                                                               '7.1.1' => 'GNU_Lesser');
@@ -17350,7 +17238,7 @@ function _crnrstn_native_resource_registry(
                              *
                              */
                             $tmp_TITLE_TEXT = 'The OAuth2 Token Provider ' . 
-                            'Interface for PHPMailer, a ' . 
+                            'Interface for PHPMailer(R), a ' . 
                             'full-featured email creation ' . 
                             'and transfer class for PHP';
 
@@ -17437,7 +17325,7 @@ function _crnrstn_native_resource_registry(
                     $R_resp[$memory_ptr]['iso_lang_code']             = $tmp_iso_lang_code;
                     $R_resp[$memory_ptr]['background_color_hex']      = $tmp_background_color_hex;
                     $R_resp[$memory_ptr]['title']['TEXT']             = $tmp_TITLE_TEXT;
-                    $R_resp[$memory_ptr]['software_company']['key']   = 'PHPMailer';
+                    $R_resp[$memory_ptr]['software_company']['key']   = 'PHPMailer®';
                     $R_resp[$memory_ptr]['software_default']          = '7.1.1';
                     $R_resp[$memory_ptr]['license']['key']            = array('6.1.6' => 'GNU_Lesser', 
                                                                               '7.1.1' => 'GNU_Lesser');
@@ -18263,7 +18151,7 @@ function _crnrstn_native_resource_registry(
                              */
                             $tmp_TITLE_TEXT = 'The POP3 Email ' .
                             'Messaging and Authentication ' .
-                            'Services of PHPMailer, a ' .
+                            'Services of PHPMailer(R), a ' .
                             'full-featured email creation ' .
                             'and transfer class for PHP';
 
@@ -18350,7 +18238,7 @@ function _crnrstn_native_resource_registry(
                     $R_resp[$memory_ptr]['iso_lang_code']             = $tmp_iso_lang_code;
                     $R_resp[$memory_ptr]['background_color_hex']      = $tmp_background_color_hex;
                     $R_resp[$memory_ptr]['title']['TEXT']             = $tmp_TITLE_TEXT;
-                    $R_resp[$memory_ptr]['software_company']['key']   = 'PHPMailer';
+                    $R_resp[$memory_ptr]['software_company']['key']   = 'PHPMailer®';
                     $R_resp[$memory_ptr]['software_default']          = '7.1.1';
                     $R_resp[$memory_ptr]['license']['key']            = array('6.1.6' => 'GNU_Lesser', 
                                                                               '7.1.1' => 'GNU_Lesser');
@@ -20933,7 +20821,7 @@ function _crnrstn_native_resource_registry(
                              * 5
                              *
                              */
-                            $tmp_TITLE_TEXT = 'The Icy Digital ITCC ' .
+                            $tmp_TITLE_TEXT = 'The Icy Digital ITCC(R) ' .
                             'Bitmask Integer State ' .
                             '(Bit Flip) Management ' .
                             'Technology Class Object';
@@ -21019,7 +20907,7 @@ function _crnrstn_native_resource_registry(
                     $R_resp[$memory_ptr]['iso_lang_code']             = $tmp_iso_lang_code;
                     $R_resp[$memory_ptr]['background_color_hex']      = $tmp_background_color_hex;
                     $R_resp[$memory_ptr]['title']['TEXT']             = $tmp_TITLE_TEXT;
-                    $R_resp[$memory_ptr]['software_company']['key']   = 'Digital ITCC';
+                    $R_resp[$memory_ptr]['software_company']['key']   = 'Digital ITCC®';
                     $R_resp[$memory_ptr]['software_default']          = '1.00.0000';
                     $R_resp[$memory_ptr]['license']['key']            = array('1.00.0000' => 'GNU_Lesser');
                     $R_resp[$memory_ptr]['license']['name']           = array('1.00.0000' => $tmp_LICENSE_NAME_TEXT);
@@ -21886,7 +21774,7 @@ function _crnrstn_native_resource_registry(
                              * 5
                              *
                              */
-                            $tmp_TITLE_TEXT = 'Mobile Detect - PHP ' .
+                            $tmp_TITLE_TEXT = 'Mobile Detect(R) - PHP ' .
                             'Mobile Device Detection';
 
                             /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
@@ -21970,7 +21858,7 @@ function _crnrstn_native_resource_registry(
                     $R_resp[$memory_ptr]['iso_lang_code']             = $tmp_iso_lang_code;
                     $R_resp[$memory_ptr]['background_color_hex']      = $tmp_background_color_hex;
                     $R_resp[$memory_ptr]['title']['TEXT']             = $tmp_TITLE_TEXT;
-                    $R_resp[$memory_ptr]['software_company']['key']   = 'Mobile Detect';
+                    $R_resp[$memory_ptr]['software_company']['key']   = 'Mobile Detect®';
                     $R_resp[$memory_ptr]['software_default']          = '2.8.34';
                     $R_resp[$memory_ptr]['license']['key']            = array('2.8.34' => 'MIT');
                     $R_resp[$memory_ptr]['license']['name']           = array('2.8.34' => $tmp_LICENSE_NAME_TEXT);
@@ -22805,7 +22693,7 @@ function _crnrstn_native_resource_registry(
                              * 5
                              *
                              */
-                            $tmp_TITLE_TEXT = 'NuSOAP - Web Services ' .
+                            $tmp_TITLE_TEXT = 'NuSOAP(R) - Web Services ' .
                             'Toolkit Base Foundation Class';
 
                             /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
@@ -22855,7 +22743,7 @@ function _crnrstn_native_resource_registry(
                              * Saturday, August 24, 2024 @ 0700 hrs.
                              *
                              */
-                            $tmp_COPYRIGHT_TEXT = 'Copyright (c) 2002 NuSphere Corporation.';
+                            $tmp_COPYRIGHT_TEXT = 'Copyright (c) 2002 NuSphere(R) Corporation.';
 
                         break;
 
@@ -22892,11 +22780,11 @@ function _crnrstn_native_resource_registry(
                     $R_resp[$memory_ptr]['iso_lang_code']             = $tmp_iso_lang_code;
                     $R_resp[$memory_ptr]['background_color_hex']      = $tmp_background_color_hex;
                     $R_resp[$memory_ptr]['title']['TEXT']             = $tmp_TITLE_TEXT;
-                    $R_resp[$memory_ptr]['software_company']['key']   = 'NuSphere Corporation';
+                    $R_resp[$memory_ptr]['software_company']['key']   = 'NuSphere® Corporation';
 
                     /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                      * Load v1.123 of the 
-                     * NuSOAP - Web Services 
+                     * NuSOAP® - Web Services 
                      * Toolkit when PHP < 5.6.0. 
                      *
                      * Example #2 PHP_VERSION_ID 
@@ -23751,7 +23639,7 @@ function _crnrstn_native_resource_registry(
                              * 5
                              *
                              */
-                            $tmp_TITLE_TEXT = 'NuSOAP - Web Services ' .
+                            $tmp_TITLE_TEXT = 'NuSOAP(R) - Web Services ' .
                             'Toolkit SOAP Server Objectification';
 
                             /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
@@ -23801,7 +23689,7 @@ function _crnrstn_native_resource_registry(
                              * Saturday, August 24, 2024 @ 0700 hrs.
                              *
                              */
-                            $tmp_COPYRIGHT_TEXT = 'Copyright (c) 2002 NuSphere Corporation.';
+                            $tmp_COPYRIGHT_TEXT = 'Copyright (c) 2002 NuSphere(R) Corporation.';
 
                         break;
 
@@ -23838,11 +23726,11 @@ function _crnrstn_native_resource_registry(
                     $R_resp[$memory_ptr]['iso_lang_code']             = $tmp_iso_lang_code;
                     $R_resp[$memory_ptr]['background_color_hex']      = $tmp_background_color_hex;
                     $R_resp[$memory_ptr]['title']['TEXT']             = $tmp_TITLE_TEXT;
-                    $R_resp[$memory_ptr]['software_company']['key']   = 'NuSphere Corporation';
+                    $R_resp[$memory_ptr]['software_company']['key']   = 'NuSphere(R) Corporation';
 
                     /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                      * Load v1.123 of the 
-                     * NuSOAP - Web Services 
+                     * NuSOAP® - Web Services 
                      * Toolkit when PHP < 5.6.0. 
                      *
                      * Example #2 PHP_VERSION_ID 
@@ -24753,7 +24641,7 @@ function _crnrstn_native_resource_registry(
                              * 5
                              *
                              */
-                            $tmp_TITLE_TEXT = 'NuSOAP - Web Services PHP ' .
+                            $tmp_TITLE_TEXT = 'NuSOAP(R) - Web Services PHP ' .
                             'Toolkit SOAP Server ' .
                             'Backwards Compatibility Patch';
 
@@ -24804,7 +24692,7 @@ function _crnrstn_native_resource_registry(
                              * Saturday, August 24, 2024 @ 0700 hrs.
                              *
                              */
-                            $tmp_COPYRIGHT_TEXT = 'Copyright (c) 2002 NuSphere Corporation.';
+                            $tmp_COPYRIGHT_TEXT = 'Copyright (c) 2002 NuSphere(R) Corporation.';
 
                         break;
 
@@ -24841,11 +24729,11 @@ function _crnrstn_native_resource_registry(
                     $R_resp[$memory_ptr]['iso_lang_code']             = $tmp_iso_lang_code;
                     $R_resp[$memory_ptr]['background_color_hex']      = $tmp_background_color_hex;
                     $R_resp[$memory_ptr]['title']['TEXT']             = $tmp_TITLE_TEXT;
-                    $R_resp[$memory_ptr]['software_company']['key']   = 'NuSphere Corporation';
+                    $R_resp[$memory_ptr]['software_company']['key']   = 'NuSphere® Corporation';
 
                     /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                      * Load v1.123 of the 
-                     * NuSOAP - Web Services 
+                     * NuSOAP® - Web Services 
                      * Toolkit when PHP < 5.6.0. 
                      *
                      * Example #2 PHP_VERSION_ID 
@@ -25693,7 +25581,7 @@ function _crnrstn_native_resource_registry(
                              * 5
                              *
                              */
-                            $tmp_TITLE_TEXT = 'NuSOAP - Web Services ' .
+                            $tmp_TITLE_TEXT = 'NuSOAP(R) - Web Services ' .
                             'Toolkit SOAP Client Objectification';
 
                             /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
@@ -25743,7 +25631,7 @@ function _crnrstn_native_resource_registry(
                              * Saturday, August 24, 2024 @ 0700 hrs.
                              *
                              */
-                            $tmp_COPYRIGHT_TEXT = 'Copyright (c) 2002 NuSphere Corporation.';
+                            $tmp_COPYRIGHT_TEXT = 'Copyright (c) 2002 NuSphere(R) Corporation.';
 
                         break;
 
@@ -25780,11 +25668,11 @@ function _crnrstn_native_resource_registry(
                     $R_resp[$memory_ptr]['iso_lang_code']             = $tmp_iso_lang_code;
                     $R_resp[$memory_ptr]['background_color_hex']      = $tmp_background_color_hex;
                     $R_resp[$memory_ptr]['title']['TEXT']             = $tmp_TITLE_TEXT;
-                    $R_resp[$memory_ptr]['software_company']['key']   = 'NuSphere Corporation';
+                    $R_resp[$memory_ptr]['software_company']['key']   = 'NuSphere® Corporation';
 
                     /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                      * Load v1.123 of the 
-                     * NuSOAP - Web Services 
+                     * NuSOAP® - Web Services 
                      * Toolkit when PHP < 5.6.0. 
                      *
                      * Example #2 PHP_VERSION_ID 
@@ -26636,7 +26524,7 @@ function _crnrstn_native_resource_registry(
                              * 5
                              *
                              */
-                            $tmp_TITLE_TEXT = 'NuSOAP - Web Services ' .
+                            $tmp_TITLE_TEXT = 'NuSOAP(R) - Web Services ' .
                             'Toolkit SOAP Client Objectification';
 
                             /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
@@ -26686,7 +26574,7 @@ function _crnrstn_native_resource_registry(
                              * Saturday, August 24, 2024 @ 0700 hrs.
                              *
                              */
-                            $tmp_COPYRIGHT_TEXT = 'Copyright (c) 2002 NuSphere Corporation.';
+                            $tmp_COPYRIGHT_TEXT = 'Copyright (c) 2002 NuSphere(R) Corporation.';
 
                         break;
 
@@ -26723,11 +26611,11 @@ function _crnrstn_native_resource_registry(
                     $R_resp[$memory_ptr]['iso_lang_code']             = $tmp_iso_lang_code;
                     $R_resp[$memory_ptr]['background_color_hex']      = $tmp_background_color_hex;
                     $R_resp[$memory_ptr]['title']['TEXT']             = $tmp_TITLE_TEXT;
-                    $R_resp[$memory_ptr]['software_company']['key']   = 'NuSphere Corporation';
+                    $R_resp[$memory_ptr]['software_company']['key']   = 'NuSphere® Corporation';
 
                     /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                      * Load v1.123 of the 
-                     * NuSOAP - Web Services 
+                     * NuSOAP® - Web Services 
                      * Toolkit when PHP < 5.6.0. 
                      *
                      * Example #2 PHP_VERSION_ID 
@@ -27560,7 +27448,7 @@ function _crnrstn_native_resource_registry(
                              * 5
                              *
                              */
-                            $tmp_TITLE_TEXT = 'NuSOAP - Web Services ' .
+                            $tmp_TITLE_TEXT = 'NuSOAP(R) - Web Services ' .
                             'Toolkit Client MIME ' .
                             'Attachments Supported by ' .
                             'PEAR Mail MIME';
@@ -27612,7 +27500,7 @@ function _crnrstn_native_resource_registry(
                              * Saturday, August 24, 2024 @ 0700 hrs.
                              *
                              */
-                            $tmp_COPYRIGHT_TEXT = 'Copyright (c) 2002 NuSphere Corporation.';
+                            $tmp_COPYRIGHT_TEXT = 'Copyright (c) 2002 NuSphere(R) Corporation.';
 
                         break;
 
@@ -27649,11 +27537,11 @@ function _crnrstn_native_resource_registry(
                     $R_resp[$memory_ptr]['iso_lang_code']             = $tmp_iso_lang_code;
                     $R_resp[$memory_ptr]['background_color_hex']      = $tmp_background_color_hex;
                     $R_resp[$memory_ptr]['title']['TEXT']             = $tmp_TITLE_TEXT;
-                    $R_resp[$memory_ptr]['software_company']['key']   = 'NuSphere Corporation';
+                    $R_resp[$memory_ptr]['software_company']['key']   = 'NuSphere® Corporation';
 
                     /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                      * Load v1.123 of the 
-                     * NuSOAP - Web Services 
+                     * NuSOAP® - Web Services 
                      * Toolkit when PHP < 5.6.0. 
                      *
                      * Example #2 PHP_VERSION_ID 
@@ -28475,7 +28363,7 @@ function _crnrstn_native_resource_registry(
                              * 5
                              *
                              */
-                            $tmp_TITLE_TEXT = 'NuSOAP - Web Services PHP ' .
+                            $tmp_TITLE_TEXT = 'NuSOAP(R) - Web Services PHP ' .
                             'Toolkit SOAP Client Mime ' .
                             'Backwards Compatibility Patch';
 
@@ -28526,7 +28414,7 @@ function _crnrstn_native_resource_registry(
                              * Saturday, August 24, 2024 @ 0700 hrs.
                              *
                              */
-                            $tmp_COPYRIGHT_TEXT = 'Copyright (c) 2002 NuSphere Corporation.';
+                            $tmp_COPYRIGHT_TEXT = 'Copyright (c) 2002 NuSphere(R) Corporation.';
 
                         break;
 
@@ -28563,11 +28451,11 @@ function _crnrstn_native_resource_registry(
                     $R_resp[$memory_ptr]['iso_lang_code']             = $tmp_iso_lang_code;
                     $R_resp[$memory_ptr]['background_color_hex']      = $tmp_background_color_hex;
                     $R_resp[$memory_ptr]['title']['TEXT']             = $tmp_TITLE_TEXT;
-                    $R_resp[$memory_ptr]['software_company']['key']   = 'NuSphere Corporation';
+                    $R_resp[$memory_ptr]['software_company']['key']   = 'NuSphere® Corporation';
 
                     /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                      * Load v1.123 of the 
-                     * NuSOAP - Web Services 
+                     * NuSOAP® - Web Services 
                      * Toolkit when PHP < 5.6.0. 
                      *
                      * Example #2 PHP_VERSION_ID 
@@ -29371,8 +29259,8 @@ function _crnrstn_native_resource_registry(
                              * 5
                              *
                              */
-                            $tmp_TITLE_TEXT = 'NuSOAP - Web Services PHP ' . 
-                            'Toolkit NuSOAP Server MIME ' . 
+                            $tmp_TITLE_TEXT = 'NuSOAP(R) - Web Services PHP ' . 
+                            'Toolkit NuSOAP(R) Server MIME ' . 
                             'Attachments Supported by ' . 
                             'PEAR Mail MIME';
 
@@ -29423,7 +29311,7 @@ function _crnrstn_native_resource_registry(
                              * Saturday, August 24, 2024 @ 0700 hrs.
                              *
                              */
-                            $tmp_COPYRIGHT_TEXT = 'Copyright (c) 2002 NuSphere Corporation.';
+                            $tmp_COPYRIGHT_TEXT = 'Copyright (c) 2002 NuSphere(R) Corporation.';
 
                         break;
 
@@ -29460,11 +29348,11 @@ function _crnrstn_native_resource_registry(
                     $R_resp[$memory_ptr]['iso_lang_code']             = $tmp_iso_lang_code;
                     $R_resp[$memory_ptr]['background_color_hex']      = $tmp_background_color_hex;
                     $R_resp[$memory_ptr]['title']['TEXT']             = $tmp_TITLE_TEXT;
-                    $R_resp[$memory_ptr]['software_company']['key']   = 'NuSphere Corporation';
+                    $R_resp[$memory_ptr]['software_company']['key']   = 'NuSphere® Corporation';
 
                     /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                      * Load v1.123 of the 
-                     * NuSOAP - Web Services 
+                     * NuSOAP® - Web Services 
                      * Toolkit when PHP < 5.6.0. 
                      *
                      * Example #2 PHP_VERSION_ID 
@@ -30272,8 +30160,8 @@ function _crnrstn_native_resource_registry(
                              * 5
                              *
                              */
-                            $tmp_TITLE_TEXT = 'NuSOAP - Web Services PHP ' .
-                            'Toolkit NuSOAP Server Mime ' .
+                            $tmp_TITLE_TEXT = 'NuSOAP(R) - Web Services PHP ' .
+                            'Toolkit NuSOAP(R) Server Mime ' .
                             'Backwards Compatibility Patch';
 
                             /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
@@ -30323,7 +30211,7 @@ function _crnrstn_native_resource_registry(
                              * Saturday, August 24, 2024 @ 0700 hrs.
                              *
                              */
-                            $tmp_COPYRIGHT_TEXT = 'Copyright (c) 2002 NuSphere Corporation.';
+                            $tmp_COPYRIGHT_TEXT = 'Copyright (c) 2002 NuSphere(R) Corporation.';
 
                         break;
 
@@ -30360,11 +30248,11 @@ function _crnrstn_native_resource_registry(
                     $R_resp[$memory_ptr]['iso_lang_code']             = $tmp_iso_lang_code;
                     $R_resp[$memory_ptr]['background_color_hex']      = $tmp_background_color_hex;
                     $R_resp[$memory_ptr]['title']['TEXT']             = $tmp_TITLE_TEXT;
-                    $R_resp[$memory_ptr]['software_company']['key']   = 'NuSphere Corporation';
+                    $R_resp[$memory_ptr]['software_company']['key']   = 'NuSphere® Corporation';
 
                     /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                      * Load v1.123 of the 
-                     * NuSOAP - Web Services 
+                     * NuSOAP® - Web Services 
                      * Toolkit when PHP < 5.6.0. 
                      *
                      * Example #2 PHP_VERSION_ID 
@@ -31197,7 +31085,7 @@ function _crnrstn_native_resource_registry(
                              * 5
                              *
                              */
-                            $tmp_TITLE_TEXT = 'NuSOAP - Web Services PHP ' .
+                            $tmp_TITLE_TEXT = 'NuSOAP(R) - Web Services PHP ' .
                             'Toolkit Serializable Native ' .
                             'PHP Type Abstractor';
 
@@ -31248,7 +31136,7 @@ function _crnrstn_native_resource_registry(
                              * Saturday, August 24, 2024 @ 0700 hrs.
                              *
                              */
-                            $tmp_COPYRIGHT_TEXT = 'Copyright (c) 2002 NuSphere Corporation.';
+                            $tmp_COPYRIGHT_TEXT = 'Copyright (c) 2002 NuSphere(R) Corporation.';
 
                         break;
 
@@ -31285,11 +31173,11 @@ function _crnrstn_native_resource_registry(
                     $R_resp[$memory_ptr]['iso_lang_code']             = $tmp_iso_lang_code;
                     $R_resp[$memory_ptr]['background_color_hex']      = $tmp_background_color_hex;
                     $R_resp[$memory_ptr]['title']['TEXT']             = $tmp_TITLE_TEXT;
-                    $R_resp[$memory_ptr]['software_company']['key']   = 'NuSphere Corporation';
+                    $R_resp[$memory_ptr]['software_company']['key']   = 'NuSphere® Corporation';
 
                     /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                      * Load v1.123 of the 
-                     * NuSOAP - Web Services 
+                     * NuSOAP® - Web Services 
                      * Toolkit when PHP < 5.6.0. 
                      *
                      * Example #2 PHP_VERSION_ID 
@@ -32135,7 +32023,7 @@ function _crnrstn_native_resource_registry(
                              * 5
                              *
                              */
-                            $tmp_TITLE_TEXT = 'NuSOAP - Web Services PHP ' .
+                            $tmp_TITLE_TEXT = 'NuSOAP(R) - Web Services PHP ' .
                             'Toolkit SOAP XML Message Parser';
 
                             /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
@@ -32185,7 +32073,7 @@ function _crnrstn_native_resource_registry(
                              * Saturday, August 24, 2024 @ 0700 hrs.
                              *
                              */
-                            $tmp_COPYRIGHT_TEXT = 'Copyright (c) 2002 NuSphere Corporation.';
+                            $tmp_COPYRIGHT_TEXT = 'Copyright (c) 2002 NuSphere(R) Corporation.';
 
                         break;
 
@@ -32222,11 +32110,11 @@ function _crnrstn_native_resource_registry(
                     $R_resp[$memory_ptr]['iso_lang_code']             = $tmp_iso_lang_code;
                     $R_resp[$memory_ptr]['background_color_hex']      = $tmp_background_color_hex;
                     $R_resp[$memory_ptr]['title']['TEXT']             = $tmp_TITLE_TEXT;
-                    $R_resp[$memory_ptr]['software_company']['key']   = 'NuSphere Corporation';
+                    $R_resp[$memory_ptr]['software_company']['key']   = 'NuSphere® Corporation';
 
                     /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                      * Load v1.123 of the 
-                     * NuSOAP - Web Services 
+                     * NuSOAP® - Web Services 
                      * Toolkit when PHP < 5.6.0. 
                      *
                      * Example #2 PHP_VERSION_ID 
@@ -33096,7 +32984,7 @@ function _crnrstn_native_resource_registry(
                              * 5
                              *
                              */
-                            $tmp_TITLE_TEXT = 'NuSOAP - Web Services PHP ' .
+                            $tmp_TITLE_TEXT = 'NuSOAP(R) - Web Services PHP ' .
                             'Toolkit SOAP Parser ' .
                             'Backwards Compatibility Patch';
 
@@ -33147,7 +33035,7 @@ function _crnrstn_native_resource_registry(
                              * Saturday, August 24, 2024 @ 0700 hrs.
                              *
                              */
-                            $tmp_COPYRIGHT_TEXT = 'Copyright (c) 2002 NuSphere Corporation.';
+                            $tmp_COPYRIGHT_TEXT = 'Copyright (c) 2002 NuSphere(R) Corporation.';
 
                         break;
 
@@ -33184,11 +33072,11 @@ function _crnrstn_native_resource_registry(
                     $R_resp[$memory_ptr]['iso_lang_code']             = $tmp_iso_lang_code;
                     $R_resp[$memory_ptr]['background_color_hex']      = $tmp_background_color_hex;
                     $R_resp[$memory_ptr]['title']['TEXT']             = $tmp_TITLE_TEXT;
-                    $R_resp[$memory_ptr]['software_company']['key']   = 'NuSphere Corporation';
+                    $R_resp[$memory_ptr]['software_company']['key']   = 'NuSphere® Corporation';
 
                     /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                      * Load v1.123 of the 
-                     * NuSOAP - Web Services 
+                     * NuSOAP® - Web Services 
                      * Toolkit when PHP < 5.6.0. 
                      *
                      * Example #2 PHP_VERSION_ID 
@@ -34033,7 +33921,7 @@ function _crnrstn_native_resource_registry(
                              * 5
                              *
                              */
-                            $tmp_TITLE_TEXT = 'NuSOAP - Web Services PHP ' .
+                            $tmp_TITLE_TEXT = 'NuSOAP(R) - Web Services PHP ' .
                             'Toolkit Fault Management';
 
                             /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
@@ -34083,7 +33971,7 @@ function _crnrstn_native_resource_registry(
                              * Saturday, August 24, 2024 @ 0700 hrs.
                              *
                              */
-                            $tmp_COPYRIGHT_TEXT = 'Copyright (c) 2002 NuSphere Corporation.';
+                            $tmp_COPYRIGHT_TEXT = 'Copyright (c) 2002 NuSphere(R) Corporation.';
 
                         break;
 
@@ -34120,11 +34008,11 @@ function _crnrstn_native_resource_registry(
                     $R_resp[$memory_ptr]['iso_lang_code']             = $tmp_iso_lang_code;
                     $R_resp[$memory_ptr]['background_color_hex']      = $tmp_background_color_hex;
                     $R_resp[$memory_ptr]['title']['TEXT']             = $tmp_TITLE_TEXT;
-                    $R_resp[$memory_ptr]['software_company']['key']   = 'NuSphere Corporation';
+                    $R_resp[$memory_ptr]['software_company']['key']   = 'NuSphere® Corporation';
 
                     /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                      * Load v1.123 of the 
-                     * NuSOAP - Web Services 
+                     * NuSOAP® - Web Services 
                      * Toolkit when PHP < 5.6.0. 
                      *
                      * Example #2 PHP_VERSION_ID 
@@ -35000,7 +34888,7 @@ function _crnrstn_native_resource_registry(
                              * 5
                              *
                              */
-                            $tmp_TITLE_TEXT = 'NuSOAP - Web Services PHP ' . 
+                            $tmp_TITLE_TEXT = 'NuSOAP(R) - Web Services PHP ' . 
                             'Toolkit Fault Management ' . 
                             'Backwards Compatibility Patch';
 
@@ -35051,7 +34939,7 @@ function _crnrstn_native_resource_registry(
                              * Saturday, August 24, 2024 @ 0700 hrs.
                              *
                              */
-                            $tmp_COPYRIGHT_TEXT = 'Copyright (c) 2002 NuSphere Corporation.';
+                            $tmp_COPYRIGHT_TEXT = 'Copyright (c) 2002 NuSphere(R) Corporation.';
 
                         break;
 
@@ -35088,11 +34976,11 @@ function _crnrstn_native_resource_registry(
                     $R_resp[$memory_ptr]['iso_lang_code']             = $tmp_iso_lang_code;
                     $R_resp[$memory_ptr]['background_color_hex']      = $tmp_background_color_hex;
                     $R_resp[$memory_ptr]['title']['TEXT']             = $tmp_TITLE_TEXT;
-                    $R_resp[$memory_ptr]['software_company']['key']   = 'NuSphere Corporation';
+                    $R_resp[$memory_ptr]['software_company']['key']   = 'NuSphere® Corporation';
 
                     /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                      * Load v1.123 of the 
-                     * NuSOAP - Web Services 
+                     * NuSOAP® - Web Services 
                      * Toolkit when PHP < 5.6.0. 
                      *
                      * Example #2 PHP_VERSION_ID 
@@ -35937,7 +35825,7 @@ function _crnrstn_native_resource_registry(
                              * 5
                              *
                              */
-                            $tmp_TITLE_TEXT = 'NuSOAP - Web Services PHP ' .
+                            $tmp_TITLE_TEXT = 'NuSOAP(R) - Web Services PHP ' .
                             'Toolkit Hypertext Transfer ' .
                             'Protocol (HTTP) Data ' .
                             'Transport Management';
@@ -35989,7 +35877,7 @@ function _crnrstn_native_resource_registry(
                              * Saturday, August 24, 2024 @ 0700 hrs.
                              *
                              */
-                            $tmp_COPYRIGHT_TEXT = 'Copyright (c) 2002 NuSphere Corporation.';
+                            $tmp_COPYRIGHT_TEXT = 'Copyright (c) 2002 NuSphere(R) Corporation.';
 
                         break;
 
@@ -36026,11 +35914,11 @@ function _crnrstn_native_resource_registry(
                     $R_resp[$memory_ptr]['iso_lang_code']             = $tmp_iso_lang_code;
                     $R_resp[$memory_ptr]['background_color_hex']      = $tmp_background_color_hex;
                     $R_resp[$memory_ptr]['title']['TEXT']             = $tmp_TITLE_TEXT;
-                    $R_resp[$memory_ptr]['software_company']['key']   = 'NuSphere Corporation';
+                    $R_resp[$memory_ptr]['software_company']['key']   = 'NuSphere® Corporation';
 
                     /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                      * Load v1.123 of the 
-                     * NuSOAP - Web Services 
+                     * NuSOAP® - Web Services 
                      * Toolkit when PHP < 5.6.0. 
                      *
                      * Example #2 PHP_VERSION_ID 
@@ -36916,7 +36804,7 @@ function _crnrstn_native_resource_registry(
                              * 5
                              *
                              */
-                            $tmp_TITLE_TEXT = 'NuSOAP - Web Services PHP ' .
+                            $tmp_TITLE_TEXT = 'NuSOAP(R) - Web Services PHP ' .
                             'Toolkit XML Schema Parser ' .
                             'and Data Reader + Utilities';
 
@@ -36967,7 +36855,7 @@ function _crnrstn_native_resource_registry(
                              * Saturday, August 24, 2024 @ 0700 hrs.
                              *
                              */
-                            $tmp_COPYRIGHT_TEXT = 'Copyright (c) 2002 NuSphere Corporation.';
+                            $tmp_COPYRIGHT_TEXT = 'Copyright (c) 2002 NuSphere(R) Corporation.';
 
                         break;
 
@@ -37004,11 +36892,11 @@ function _crnrstn_native_resource_registry(
                     $R_resp[$memory_ptr]['iso_lang_code']             = $tmp_iso_lang_code;
                     $R_resp[$memory_ptr]['background_color_hex']      = $tmp_background_color_hex;
                     $R_resp[$memory_ptr]['title']['TEXT']             = $tmp_TITLE_TEXT;
-                    $R_resp[$memory_ptr]['software_company']['key']   = 'NuSphere Corporation';
+                    $R_resp[$memory_ptr]['software_company']['key']   = 'NuSphere® Corporation';
 
                     /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                      * Load v1.123 of the 
-                     * NuSOAP - Web Services 
+                     * NuSOAP® - Web Services 
                      * Toolkit when PHP < 5.6.0. 
                      *
                      * Example #2 PHP_VERSION_ID 
@@ -37882,7 +37770,7 @@ function _crnrstn_native_resource_registry(
                              * 5
                              *
                              */
-                            $tmp_TITLE_TEXT = 'NuSOAP - Web Services PHP ' .
+                            $tmp_TITLE_TEXT = 'NuSOAP(R) - Web Services PHP ' .
                             'Toolkit XML Schema ' .
                             'Parser and Data ' .
                             'Access Management';
@@ -37934,7 +37822,7 @@ function _crnrstn_native_resource_registry(
                              * Saturday, August 24, 2024 @ 0700 hrs.
                              *
                              */
-                            $tmp_COPYRIGHT_TEXT = 'Copyright (c) 2002 NuSphere Corporation.';
+                            $tmp_COPYRIGHT_TEXT = 'Copyright (c) 2002 NuSphere(R) Corporation.';
 
                         break;
 
@@ -37971,11 +37859,11 @@ function _crnrstn_native_resource_registry(
                     $R_resp[$memory_ptr]['iso_lang_code']             = $tmp_iso_lang_code;
                     $R_resp[$memory_ptr]['background_color_hex']      = $tmp_background_color_hex;
                     $R_resp[$memory_ptr]['title']['TEXT']             = $tmp_TITLE_TEXT;
-                    $R_resp[$memory_ptr]['software_company']['key']   = 'NuSphere Corporation';
+                    $R_resp[$memory_ptr]['software_company']['key']   = 'NuSphere® Corporation';
 
                     /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                      * Load v1.123 of the 
-                     * NuSOAP - Web Services 
+                     * NuSOAP® - Web Services 
                      * Toolkit when PHP < 5.6.0. 
                      *
                      * Example #2 PHP_VERSION_ID 
@@ -38818,7 +38706,7 @@ function _crnrstn_native_resource_registry(
                              * 5
                              *
                              */
-                            $tmp_TITLE_TEXT = 'NuSOAP - Web Services ' .
+                            $tmp_TITLE_TEXT = 'NuSOAP(R) - Web Services ' .
                             'Toolkit SOAP WSDL Objectification';
 
                             /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
@@ -38868,7 +38756,7 @@ function _crnrstn_native_resource_registry(
                              * Saturday, August 24, 2024 @ 0700 hrs.
                              *
                              */
-                            $tmp_COPYRIGHT_TEXT = 'Copyright (c) 2002 NuSphere Corporation.';
+                            $tmp_COPYRIGHT_TEXT = 'Copyright (c) 2002 NuSphere(R) Corporation.';
 
                         break;
 
@@ -38905,11 +38793,11 @@ function _crnrstn_native_resource_registry(
                     $R_resp[$memory_ptr]['iso_lang_code']             = $tmp_iso_lang_code;
                     $R_resp[$memory_ptr]['background_color_hex']      = $tmp_background_color_hex;
                     $R_resp[$memory_ptr]['title']['TEXT']             = $tmp_TITLE_TEXT;
-                    $R_resp[$memory_ptr]['software_company']['key']   = 'NuSphere Corporation';
+                    $R_resp[$memory_ptr]['software_company']['key']   = 'NuSphere® Corporation';
 
                     /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                      * Load v1.123 of the 
-                     * NuSOAP - Web Services 
+                     * NuSOAP® - Web Services 
                      * Toolkit when PHP < 5.6.0. 
                      *
                      * Example #2 PHP_VERSION_ID 
@@ -39817,7 +39705,7 @@ function _crnrstn_native_resource_registry(
                              * 5
                              *
                              */
-                            $tmp_TITLE_TEXT = 'NuSOAP - Web Services ' .
+                            $tmp_TITLE_TEXT = 'NuSOAP(R) - Web Services ' .
                             'PHP Toolkit WSDL Cache';
 
                             /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
@@ -39867,7 +39755,7 @@ function _crnrstn_native_resource_registry(
                              * Saturday, August 24, 2024 @ 0700 hrs.
                              *
                              */
-                            $tmp_COPYRIGHT_TEXT = 'Copyright (c) 2002 NuSphere Corporation.';
+                            $tmp_COPYRIGHT_TEXT = 'Copyright (c) 2002 NuSphere(R) Corporation.';
 
                         break;
 
@@ -39904,11 +39792,11 @@ function _crnrstn_native_resource_registry(
                     $R_resp[$memory_ptr]['iso_lang_code']             = $tmp_iso_lang_code;
                     $R_resp[$memory_ptr]['background_color_hex']      = $tmp_background_color_hex;
                     $R_resp[$memory_ptr]['title']['TEXT']             = $tmp_TITLE_TEXT;
-                    $R_resp[$memory_ptr]['software_company']['key']   = 'NuSphere Corporation';
+                    $R_resp[$memory_ptr]['software_company']['key']   = 'NuSphere® Corporation';
 
                     /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                      * Load v1.123 of the 
-                     * NuSOAP - Web Services 
+                     * NuSOAP® - Web Services 
                      * Toolkit when PHP < 5.6.0. 
                      *
                      * Example #2 PHP_VERSION_ID 
@@ -40753,7 +40641,7 @@ function _crnrstn_native_resource_registry(
                              * 5
                              *
                              */
-                            $tmp_TITLE_TEXT = 'NuSOAP - Web Services ' .
+                            $tmp_TITLE_TEXT = 'NuSOAP(R) - Web Services ' .
                             'PHP Toolkit WSDL Cache';
 
                             /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
@@ -40803,7 +40691,7 @@ function _crnrstn_native_resource_registry(
                              * Saturday, August 24, 2024 @ 0700 hrs.
                              *
                              */
-                            $tmp_COPYRIGHT_TEXT = 'Copyright (c) 2002 NuSphere Corporation.';
+                            $tmp_COPYRIGHT_TEXT = 'Copyright (c) 2002 NuSphere(R) Corporation.';
 
                         break;
 
@@ -40840,11 +40728,11 @@ function _crnrstn_native_resource_registry(
                     $R_resp[$memory_ptr]['iso_lang_code']             = $tmp_iso_lang_code;
                     $R_resp[$memory_ptr]['background_color_hex']      = $tmp_background_color_hex;
                     $R_resp[$memory_ptr]['title']['TEXT']             = $tmp_TITLE_TEXT;
-                    $R_resp[$memory_ptr]['software_company']['key']   = 'NuSphere Corporation';
+                    $R_resp[$memory_ptr]['software_company']['key']   = 'NuSphere® Corporation';
 
                     /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                      * Load v1.123 of the 
-                     * NuSOAP - Web Services 
+                     * NuSOAP® - Web Services 
                      * Toolkit when PHP < 5.6.0. 
                      *
                      * Example #2 PHP_VERSION_ID 
@@ -41688,7 +41576,7 @@ function _crnrstn_native_resource_registry(
                              */
                             $tmp_TITLE_TEXT = 'ISO 8601 to Unix ' .
                             'Timestamp Convertor - ' .
-                            'NuSOAP XML Schema ' .
+                            'NuSOAP(R) XML Schema ' .
                             'Datatype Helper Function';
 
                             /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
@@ -41738,7 +41626,7 @@ function _crnrstn_native_resource_registry(
                              * Saturday, August 24, 2024 @ 0700 hrs.
                              *
                              */
-                            $tmp_COPYRIGHT_TEXT = 'Copyright (c) 2002 NuSphere Corporation.';
+                            $tmp_COPYRIGHT_TEXT = 'Copyright (c) 2002 NuSphere(R) Corporation.';
 
                         break;
 
@@ -41775,11 +41663,11 @@ function _crnrstn_native_resource_registry(
                     $R_resp[$memory_ptr]['iso_lang_code']             = $tmp_iso_lang_code;
                     $R_resp[$memory_ptr]['background_color_hex']      = $tmp_background_color_hex;
                     $R_resp[$memory_ptr]['title']['TEXT']             = $tmp_TITLE_TEXT;
-                    $R_resp[$memory_ptr]['software_company']['key']   = 'NuSphere Corporation';
+                    $R_resp[$memory_ptr]['software_company']['key']   = 'NuSphere® Corporation';
 
                     /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                      * Load v1.123 of the 
-                     * NuSOAP - Web Services 
+                     * NuSOAP® - Web Services 
                      * Toolkit when PHP < 5.6.0. 
                      *
                      * Example #2 PHP_VERSION_ID 
@@ -42646,7 +42534,7 @@ function _crnrstn_native_resource_registry(
                              */
                             $tmp_TITLE_TEXT = 'Unix to ISO 8601 ' .
                             'Compatible Timestamp Convertor - ' .
-                            'NuSOAP XML Schema ' .
+                            'NuSOAP(R) XML Schema ' .
                             'Datatype Helper Function';
 
                             /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
@@ -42696,7 +42584,7 @@ function _crnrstn_native_resource_registry(
                              * Saturday, August 24, 2024 @ 0700 hrs.
                              *
                              */
-                            $tmp_COPYRIGHT_TEXT = 'Copyright (c) 2002 NuSphere Corporation.';
+                            $tmp_COPYRIGHT_TEXT = 'Copyright (c) 2002 NuSphere(R) Corporation.';
 
                         break;
 
@@ -42733,11 +42621,11 @@ function _crnrstn_native_resource_registry(
                     $R_resp[$memory_ptr]['iso_lang_code']             = $tmp_iso_lang_code;
                     $R_resp[$memory_ptr]['background_color_hex']      = $tmp_background_color_hex;
                     $R_resp[$memory_ptr]['title']['TEXT']             = $tmp_TITLE_TEXT;
-                    $R_resp[$memory_ptr]['software_company']['key']   = 'NuSphere Corporation';
+                    $R_resp[$memory_ptr]['software_company']['key']   = 'NuSphere® Corporation';
 
                     /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                      * Load v1.123 of the 
-                     * NuSOAP - Web Services 
+                     * NuSOAP® - Web Services 
                      * Toolkit when PHP < 5.6.0. 
                      *
                      * Example #2 PHP_VERSION_ID 
@@ -43605,7 +43493,7 @@ function _crnrstn_native_resource_registry(
                              *
                              */
                             $tmp_TITLE_TEXT = 'Microseconds Runtime ' .
-                            'Sleep Function - NuSOAP';
+                            'Sleep Function - NuSOAP(R)';
 
                             /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                              * Initialize the license name for 
@@ -43654,7 +43542,7 @@ function _crnrstn_native_resource_registry(
                              * Saturday, August 24, 2024 @ 0700 hrs.
                              *
                              */
-                            $tmp_COPYRIGHT_TEXT = 'Copyright (c) 2002 NuSphere Corporation.';
+                            $tmp_COPYRIGHT_TEXT = 'Copyright (c) 2002 NuSphere(R) Corporation.';
 
                         break;
 
@@ -43691,11 +43579,11 @@ function _crnrstn_native_resource_registry(
                     $R_resp[$memory_ptr]['iso_lang_code']             = $tmp_iso_lang_code;
                     $R_resp[$memory_ptr]['background_color_hex']      = $tmp_background_color_hex;
                     $R_resp[$memory_ptr]['title']['TEXT']             = $tmp_TITLE_TEXT;
-                    $R_resp[$memory_ptr]['software_company']['key']   = 'NuSphere Corporation';
+                    $R_resp[$memory_ptr]['software_company']['key']   = 'NuSphere® Corporation';
 
                     /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                      * Load v1.123 of the 
-                     * NuSOAP - Web Services 
+                     * NuSOAP® - Web Services 
                      * Toolkit when PHP < 5.6.0. 
                      *
                      * Example #2 PHP_VERSION_ID 
@@ -44513,7 +44401,7 @@ function _crnrstn_native_resource_registry(
                      *
                      * # C # R # N # R # S # T # N # :: # L # I # G # H # T
                      * #
-                     * #  NuSOAP v1.123.
+                     * #  NuSOAP® v1.123.
                      * #
                      * #  Native Registered
                      * #  System Resources.
@@ -44553,7 +44441,7 @@ function _crnrstn_native_resource_registry(
                      * #
                      * #  Sunday, July 14, 2024 @ 0218 hrs.
                      * #
-                     * #  NuSOAP v1.123.
+                     * #  NuSOAP® v1.123.
                      * #
                      * #  /Users/jony5/Projects/www/stage/lightbox_helper/public_html/_lightbox_helper/class/thirdparty/nusoap/1.123/
                      * #
@@ -44586,7 +44474,7 @@ function _crnrstn_native_resource_registry(
 
                     /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                      * #
-                     * #  NuSOAP v1.124.
+                     * #  NuSOAP® v1.124.
                      * #
                      * #  Native Registered
                      * #  System Resources.
@@ -44635,7 +44523,7 @@ function _crnrstn_native_resource_registry(
                      * # C # R # N # R # S # T # N # :: # L # I # G # H # T
                      * #  Sunday, July 14, 2024 @ 0222 hrs.
                      * #
-                     * #  NuSOAP v1.124.
+                     * #  NuSOAP® v1.124.
                      * #
                      * #  /Users/jony5/Projects/www/stage/lightbox_helper/public_html/_lightbox_helper/class/thirdparty/nusoap/1.124/
                      * #
@@ -44670,7 +44558,7 @@ function _crnrstn_native_resource_registry(
                      * The CRNRSTN :: Lightsaber SOAP
                      * Services Layer "$file_name to $registry_name"
                      * system registry design charts for
-                     * NuSOAP v1.123 and v1.124 are complete.
+                     * NuSOAP® v1.123 and v1.124 are complete.
                      *
                      * These requirements will drive the design
                      * and development of the CRNRSTN :: Lightsaber
@@ -102075,7 +101963,7 @@ function _crnrstn_native_resource_registry(
                      * called foo_A with meta data
                      * stored in, 
                      *
-                     * /_lightbox_helper/_config/resource_registry/crnrstn.native_resource_registry.function.php:
+                     * /_R/_config/resource_registry/crnrstn.native_resource_registry.function.php:
                      *
                      * $oFoo_A = $R->return_registered_resource('new', 'foo_A');
                      * $oFoo_A = $R->flush_registered_resource_queue('foo_A');
@@ -102092,7 +101980,7 @@ function _crnrstn_native_resource_registry(
                      * Runtime OOP instantiations of
                      * classes and functions by
                      * their definition file paths when
-                     * not using /_lightbox_helper/_config/resource_registry/crnrstn.native_resource_registry.function.php:
+                     * not using /_R/_config/resource_registry/crnrstn.native_resource_registry.function.php:
                      *
                      * $R->new_registered_resource($file_path_foo_A, 'foo_A');
                      * $R->new_registered_resource($file_path_funct_B, 'funct_B');
@@ -102106,6 +101994,12 @@ function _crnrstn_native_resource_registry(
                      * 5 :: 
                      *
                      * Tuesday, July 2, 2024 @ 0105 hrs.
+                     * 
+                     * Note: Above are my July 2024 notes 
+                     *       on what was the very beginning of 
+                     *       what would ultimately become this, 
+                     *       the CLR-SSL Resource Registry. 
+                     *       5 :: Tuesday, December 1, 2026 @ 0650 hrs.
                      *
                      */
 
@@ -104012,7 +103906,7 @@ function _crnrstn_native_resource_registry(
                              */
                             $tmp_TITLE_TEXT = 'The CRNRSTN :: Lightsaber RoCEv2 SOAP ' .
                             'Services Layer (CLR-SSL) Icy ' .
-                            'Digital ITCC Bitmask ' .
+                            'Digital ITCC(R) Bitmask ' .
                             'Integer State (Bit Flip) ' .
                             'Management Services Layer ' .
                             'Class Object';

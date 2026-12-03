@@ -125,7 +125,7 @@
  *                  class library that will 
  *                  facilitate and spread (via a 
  *                  SOAP services layer powered by 
- *                  NuSOAP v1.124) the operations of 
+ *                  NuSOAP® v1.124) the operations of 
  *                  a web application across 
  *                  multiple servers or environments 
  *                  (e.g. localhost, stage, preprod, 
@@ -519,7 +519,7 @@ function _crnrstn_native_resource_registry_content_library(
      *       5 :: Thursday, April 2, 2026 @ 1200 hrs.
      *
      * # C # R # N # R # S # T # N # :: # L # I # G # H # T
-     * Edit: Abandonded URI path architecture with 
+     * Edit: Abandoned URI path architecture with 
      *       $R->system_path('registry_directory_endpoints'); 
      *       and the containing $tmp_path array parameter 
      *       to the 1-2-1 per link implementation of 
@@ -788,7 +788,7 @@ function _crnrstn_native_resource_registry_content_library(
         {
 
             /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-             * Absolutley pound the 
+             * Absolutely pound the 
              * CLR-SSL Resource Registry 
              * Content Library for the 
              * required meta data, and 
@@ -862,7 +862,7 @@ function _crnrstn_native_resource_registry_content_library(
      * CLR-SSL Resource Registry 
      * Content Library resource 
      * initialization for supporting 
-     * coportate license, and social 
+     * corporate license, and social 
      * meta data global 
      * function definitions. 
      *
@@ -915,14 +915,14 @@ function _crnrstn_native_resource_registry_content_library(
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -1010,14 +1010,14 @@ function _crnrstn_native_resource_registry_content_library(
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -1093,14 +1093,14 @@ function _crnrstn_native_resource_registry_content_library(
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -1285,7 +1285,8 @@ function _crnrstn_native_resource_registry_content_library(
                          */
                         $R_html = '<span ' . $css_data['title'] . 
                         '>The DSN Configuration ' . 
-                        'Wrapper for PHPMailer, a ' . 
+                        'Wrapper for PHPMailer<sup ' . 
+                        $css_data['reg_mark'] . '>&reg;</sup>, a ' . 
                         'full-featured email creation ' . 
                         'and transfer class for PHP</span>';
 
@@ -1367,16 +1368,16 @@ function _crnrstn_native_resource_registry_content_library(
                          * Sunday, August 25, 2024 @ 1014 hrs.
                          *
                          */
-                        $R_text = 'Configure PHPMailer with a DSN string.
+                        $R_text = 'Configure PHPMailer(R) with a DSN string.
 
 Be aware that a DSN string can 
-configure *all* PHPMailer properties,
-ncluding those that have security 
+configure *all* PHPMailer(R) properties,
+including those that have security 
 consequences, so do not use
 user-provided DSN strings without 
 strict validation of all parameters.
 
-PHPMailer is a full-featured email 
+PHPMailer(R) is a full-featured email 
 creation and transfer class for 
 PHP and is GNU Lesser 
 General Public Licensed email 
@@ -1412,18 +1413,21 @@ messaging service software.';
                          *
                          */
                         $R_html = '<div ' . $css_data['description'] . 
-                        '>Configure PHPMailer with a DSN string. 
+                        '>Configure PHPMailer<sup ' . 
+                        $css_data['reg_mark'] . '>&reg;</sup> with a DSN string. 
 
 <div ' . $css_data['line_break'] . '><br><br></div>
 Be aware that a DSN string can 
-configure *all* PHPMailer properties, 
-ncluding those that have security 
+configure *all* PHPMailer<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup> properties, 
+including those that have security 
 consequences, so do not use 
 user-provided DSN strings without 
 strict validation of all parameters. 
 
 <div ' . $css_data['line_break'] . '><br><br></div>
-PHPMailer is a full-featured email 
+PHPMailer<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup> is a full-featured email 
 creation and transfer class for 
 PHP and is GNU Lesser 
 General Public Licensed email 
@@ -1724,14 +1728,14 @@ messaging service software.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -1937,7 +1941,8 @@ messaging service software.</div>';
                          */
                         $R_html = '<span ' . $css_data['title'] . 
                         '>The Exceptions Class Definition ' . 
-                        'for PHPMailer - A full-featured email ' . 
+                        'for PHPMailer<sup ' . 
+                        $css_data['reg_mark'] . '>&reg;</sup> - A full-featured email ' . 
                         'creation and transfer class for PHP</span>';
 
                 break;
@@ -2018,12 +2023,12 @@ messaging service software.</div>';
                          * Sunday, August 25, 2024 @ 1014 hrs.
                          *
                          */
-                        $R_text = 'PHPMailer Exceptions 
+                        $R_text = 'PHPMailer(R) Exceptions 
 with CRNRSTN :: Lightsaber 
 RoCEv2 SOAP Services Layer 
 (CLS-SSL) framework integrations. 
 
-PHPMailer is a full-featured email 
+PHPMailer(R) is a full-featured email 
 creation and transfer class for 
 PHP and is GNU Lesser 
 General Public Licensed email 
@@ -2059,7 +2064,8 @@ messaging service software.';
                          *
                          */
                         $R_html = '<div ' . $css_data['description'] . 
-                        '>PHPMailer Exceptions with <span ' . 
+                        '>PHPMailer<sup ' . 
+                        $css_data['reg_mark'] . '>&reg;</sup> Exceptions with <span ' . 
                         $css_data['crnrstn'] . 
                         '>C<span ' . $css_data['crnrstn_R'] . 
                         '>R</span>NRSTN ::</span> <span ' . 
@@ -2069,7 +2075,9 @@ messaging service software.';
 '>SOAP</span> Services Layer (CLR-SSL) framework integrations. 
 
 <div ' . $css_data['line_break'] . '><br><br></div>
-PHPMailer is a full-featured email 
+PHPMailer<sup ' . 
+$css_data['reg_mark'] . 
+'>&reg;</sup> is a full-featured email 
 creation and transfer class for 
 PHP and is GNU Lesser 
 General Public Licensed email 
@@ -2370,14 +2378,14 @@ messaging service software.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -2592,7 +2600,8 @@ messaging service software.</div>';
                          *
                          */
                         $R_html = '<span ' . $css_data['title'] . 
-                        '>PHPMailer, a full-featured email ' . 
+                        '>PHPMailer<sup ' . 
+                        $css_data['reg_mark'] . '>&reg;</sup>, a full-featured email ' . 
                         'creation and transfer class for PHP</span>';
 
                 break;
@@ -2673,12 +2682,12 @@ messaging service software.</div>';
                          * Sunday, August 25, 2024 @ 1035 hrs.
                          *
                          */
-                        $R_text = 'PHPMailer with ' . 
+                        $R_text = 'PHPMailer(R) with ' . 
                         'CRNRSTN :: Lightsaber 
 RoCEv2 SOAP Services Layer ' . 
 '(CLR-SSL) framework integrations. 
 
-PHPMailer is a full-featured email 
+PHPMailer(R) is a full-featured email 
 creation and transfer class for 
 PHP and is GNU Lesser 
 General Public Licensed email 
@@ -2714,7 +2723,8 @@ messaging service software.';
                          *
                          */
                         $R_html = '<div ' . $css_data['description'] . 
-                        '>PHPMailer with <span ' . 
+                        '>PHPMailer<sup ' . 
+                        $css_data['reg_mark'] . '>&reg;</sup> with <span ' . 
                         $css_data['crnrstn'] . '>C<span ' . 
                         $css_data['crnrstn_R'] . '>R</span>NRSTN ::</span> ' . 
                         '<span ' . $css_data['lightsaber'] . 
@@ -2724,7 +2734,8 @@ messaging service software.';
 '>SOAP</span> Services Layer (CLR-SSL) framework integrations. 
 
 <div ' . $css_data['line_break'] . '><br><br></div>
-PHPMailer is a full-featured email 
+PHPMailer<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup> is a full-featured email 
 creation and transfer class for 
 PHP and is GNU Lesser 
 General Public Licensed email 
@@ -3032,14 +3043,14 @@ messaging service software.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -3243,7 +3254,8 @@ messaging service software.</div>';
                          */
                         $R_html = '<span ' . $css_data['title'] . 
                         '>SMTP Email Messaging ' . 
-                        'and Authentication Services for PHPMailer, ' . 
+                        'and Authentication Services for PHPMailer<sup ' . 
+                        $css_data['reg_mark'] . '>&reg;</sup>, ' . 
                         'a full-featured email creation and transfer ' . 
                         'class for PHP</span>';
 
@@ -3325,12 +3337,12 @@ messaging service software.</div>';
                          * Thursday, October 30, 2025 @ 1420 hrs.
                          *
                          */
-                        $R_text = 'PHPMailer SMTP Email Messaging 
+                        $R_text = 'PHPMailer(R) SMTP Email Messaging 
 and Authentication Services with 
 CRNRSTN :: Lightsaber RoCEv2 SOAP Services 
 Layer (CLR-SSL) framework integrations. 
 
-PHPMailer is a full-featured email 
+PHPMailer(R) is a full-featured email 
 creation and transfer class for 
 PHP and is GNU Lesser 
 General Public Licensed email 
@@ -3366,7 +3378,8 @@ messaging service software.';
                          *
                          */
                         $R_html = '<div ' . $css_data['description'] . 
-                        '>PHPMailer SMTP Email Messaging 
+                        '>PHPMailer<sup ' . 
+                        $css_data['reg_mark'] . '>&reg;</sup> SMTP Email Messaging 
 and Authentication Services with 
 <span ' . $css_data['crnrstn'] . '>C<span ' . $css_data['crnrstn_R'] . 
 '>R</span>NRSTN ::</span> <span ' . $css_data['lightsaber'] . 
@@ -3376,7 +3389,8 @@ $css_data['soap'] . '>SOAP</span> Services
 Layer (CLR-SSL) framework integrations. 
 
 <div ' . $css_data['line_break'] . '><br><br></div>
-PHPMailer is a full-featured email 
+PHPMailer<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup> is a full-featured email 
 creation and transfer class for 
 PHP and is GNU Lesser 
 General Public Licensed email 
@@ -3679,14 +3693,14 @@ messaging service software.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -3889,7 +3903,8 @@ messaging service software.</div>';
                          */
                         $R_html = '<span ' . $css_data['title'] . 
                         '>The OAuth Email Messaging and Authentication ' . 
-                        'Services of PHPMailer, a ' . 
+                        'Services of PHPMailer<sup ' . 
+                        $css_data['reg_mark'] . '>&reg;</sup>, a ' . 
                         'full-featured email creation ' . 
                         'and transfer class for PHP</span>';
 
@@ -3971,12 +3986,12 @@ messaging service software.</div>';
                          * Thursday, October 30, 2025 @ 1420 hrs.
                          *
                          */
-                        $R_text = 'PHPMailer OAuth Email Messaging and 
+                        $R_text = 'PHPMailer(R) OAuth Email Messaging and 
 Authentication Services with 
 CRNRSTN :: Lightsaber RoCEv2 SOAP Services 
 Layer (CLR-SSL) framework integrations. 
 
-PHPMailer is a full-featured email 
+PHPMailer(R) is a full-featured email 
 creation and transfer class for 
 PHP and is GNU Lesser 
 General Public Licensed email 
@@ -4012,7 +4027,8 @@ messaging service software.';
                          *
                          */
                         $R_html = '<div ' . $css_data['description'] . 
-                        '>PHPMailer OAuth Email Messaging and<br>
+                        '>PHPMailer<sup ' . 
+                        $css_data['reg_mark'] . '>&reg;</sup> OAuth Email Messaging and<br>
 Authentication Services with<br>
 <span ' . $css_data['crnrstn'] . '>C<span ' . $css_data['crnrstn_R'] . 
 '>R</span>NRSTN ::</span> ' . 
@@ -4022,7 +4038,8 @@ Authentication Services with<br>
 Layer (CLR-SSL) framework integrations. 
 
 <div ' . $css_data['line_break'] . '><br><br></div>
-PHPMailer is a full-featured email 
+PHPMailer<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup> is a full-featured email 
 creation and transfer class for 
 PHP and is GNU Lesser 
 General Public Licensed email 
@@ -4322,14 +4339,14 @@ messaging service software.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -4508,7 +4525,8 @@ messaging service software.</div>';
                          */
                         $R_html = '<span ' . $css_data['title'] . 
                         '>The OAuth2 Token Provider ' . 
-                        'Interface for PHPMailer, a ' . 
+                        'Interface for PHPMailer<sup ' . 
+                        $css_data['reg_mark'] . '>&reg;</sup>, a ' . 
                         'full-featured email creation ' . 
                         'and transfer class for PHP</span>';
 
@@ -4590,12 +4608,12 @@ messaging service software.</div>';
                          * Thursday, October 30, 2025 @ 1420 hrs.
                          *
                          */
-                        $R_text = 'The PHPMailer OAuth2 token provider 
+                        $R_text = 'The PHPMailer(R) OAuth2 token provider 
 interface provides base64 encoded 
 OAuth2 auth strings for 
 SMTP authentication. 
 
-PHPMailer is a full-featured email 
+PHPMailer(R) is a full-featured email 
 creation and transfer class for 
 PHP and is GNU Lesser 
 General Public Licensed email 
@@ -4631,13 +4649,15 @@ messaging service software.';
                          *
                          */
                         $R_html = '<div ' . $css_data['description'] . 
-                        '>The PHPMailer OAuth2 token provider 
+                        '>The PHPMailer<sup ' . 
+                        $css_data['reg_mark'] . '>&reg;</sup> OAuth2 token provider 
 interface provides base64 encoded 
 OAuth2 auth strings for 
 SMTP authentication. 
 
 <div ' . $css_data['line_break'] . '><br><br></div>
-PHPMailer is a full-featured email 
+PHPMailer<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup> is a full-featured email 
 creation and transfer class for 
 PHP and is GNU Lesser 
 General Public Licensed email 
@@ -4937,14 +4957,14 @@ messaging service software.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -5147,7 +5167,8 @@ messaging service software.</div>';
                          */
                         $R_html = '<span ' . $css_data['title'] . 
                         '>The POP3 Email Messaging and Authentication ' . 
-                        'Services of PHPMailer, a full-featured email ' . 
+                        'Services of PHPMailer<sup ' . 
+                        $css_data['reg_mark'] . '>&reg;</sup>, a full-featured email ' . 
                         'creation and transfer class for PHP</span>';
 
                 break;
@@ -5228,12 +5249,12 @@ messaging service software.</div>';
                          * Thursday, October 30, 2025 @ 1420 hrs.
                          *
                          */
-                        $R_text = 'PHPMailer POP3 Email Messaging and 
+                        $R_text = 'PHPMailer(R) POP3 Email Messaging and 
 Authentication Services with
 CRNRSTN :: Lightsaber RoCEv2 SOAP Services 
 Layer (CLR-SSL) framework integrations. 
 
-PHPMailer is a full-featured email 
+PHPMailer(R) is a full-featured email 
 creation and transfer class for 
 PHP and is GNU Lesser 
 General Public Licensed email 
@@ -5269,7 +5290,8 @@ messaging service software.';
                          *
                          */
                         $R_html = '<div ' . $css_data['description'] . 
-                        '>PHPMailer POP3 Email Messaging and 
+                        '>PHPMailer<sup ' . 
+                        $css_data['reg_mark'] . '>&reg;</sup> POP3 Email Messaging and 
 Authentication Services with 
 <span ' . $css_data['crnrstn'] . '>C<span ' . 
 $css_data['crnrstn_R'] . '>R</span>NRSTN ::</span> ' . 
@@ -5279,7 +5301,8 @@ $css_data['crnrstn_R'] . '>R</span>NRSTN ::</span> ' .
 Layer (CLR-SSL) framework integrations. 
 
 <div ' . $css_data['line_break'] . '><br><br></div>
-PHPMailer is a full-featured email 
+PHPMailer<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup> is a full-featured email 
 creation and transfer class for 
 PHP and is GNU Lesser 
 General Public Licensed email 
@@ -5579,14 +5602,14 @@ messaging service software.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -6189,14 +6212,14 @@ messaging service software.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS |
@@ -6801,14 +6824,14 @@ messaging service software.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS |
@@ -6986,7 +7009,8 @@ messaging service software.</div>';
                         $R_html = '<span ' . $css_data['title'] . 
                         '>The <span ' . 
                         $css_data['icy_digitalitcc'] . 
-                        '>Icy</span> Digital ITCC ' . 
+                        '>Icy</span> Digital ITCC<sup ' . 
+                        $css_data['reg_mark'] . '>&reg;</sup> ' . 
                         'Bitmask Integer State ' . 
                         '(Bit Flip) Management ' . 
                         'Technology Class Object</span>';
@@ -7501,14 +7525,14 @@ $css_data['copy_a'] .
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -8109,14 +8133,14 @@ mobile environment.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -8302,7 +8326,9 @@ mobile environment.</div>';
                          *
                          */
                         $R_html = '<span ' . $css_data['title'] . 
-                        '>NuSOAP - Web Services Toolkit ' . 
+                        '>NuSOAP<sup ' . 
+                        $css_data['reg_mark'] . 
+                        '>&reg;</sup> - Web Services Toolkit ' . 
                         'Base Foundation Class</span>';
 
                 break;
@@ -8381,8 +8407,8 @@ mobile environment.</div>';
                          * 5
                          *
                          */
-                        $R_text = 'NuSOAP is a rewrite of SOAPx4, provided 
-by NuSphere and Dietrich Ayala. 
+                        $R_text = 'NuSOAP(R) is a rewrite of SOAPx4, provided 
+by NuSphere(R) and Dietrich Ayala. 
 
 It is a set of PHP classes - no PHP 
 extensions required - that allow 
@@ -8420,11 +8446,13 @@ and HTTP 1.0/1.1.';
                         $R_html = '<div ' . $css_data['description'] . 
                         '><a ' . $css_data['copy_a'] . 
                         ' href="https://github.com/f00b4r/nusoap" target="_blank">' . 
-                        'NuSOAP</a> is a rewrite of <span ' . 
+                        'NuSOAP<sup ' . 
+                        $css_data['reg_mark'] . '>&reg;</sup></a> is a rewrite of <span ' . 
                         $css_data['soap'] . 
                         '>SOAP</span>x4, provided 
 by <a ' . $css_data['copy_a'] . ' href="http://www.nusphere.com" ' . 
-'target="_blank">NuSphere</a> and <a ' . $css_data['copy_a'] . 
+'target="_blank">NuSphere<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup></a> and <a ' . $css_data['copy_a'] . 
 ' href="http://dietrich.ganx4.com/nusoap" target="_blank">Dietrich Ayala</a>. 
 
 <div ' . $css_data['line_break'] . '><br><br></div>
@@ -8440,9 +8468,11 @@ and HTTP 1.0/1.1.
 <div ' . $css_data['line_break'] . '><br><br></div>
 <a ' . $css_data['copy_a'] . 
 ' href="https://github.com/f00b4r/nusoap" ' . 
-'target="_blank">NuSOAP</a> on <a ' . 
+'target="_blank">NuSOAP<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup></a> on <a ' . 
 $css_data['copy_a'] . ' href="https://github.com/f00b4r/nusoap" ' . 
-'target="_blank">Github</a></div>';
+'target="_blank">GitHub<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup></a></div>';
 
                 break;
                 case 'CONSTRUCTOR_FUNCTION':
@@ -8734,14 +8764,14 @@ $css_data['copy_a'] . ' href="https://github.com/f00b4r/nusoap" ' .
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -8927,7 +8957,8 @@ $css_data['copy_a'] . ' href="https://github.com/f00b4r/nusoap" ' .
                          *
                          */
                         $R_html = '<span ' . $css_data['title'] . 
-                        '>NuSOAP - Web Services Toolkit <span ' . 
+                        '>NuSOAP<sup ' . 
+                        $css_data['reg_mark'] . '>&reg;</sup> - Web Services Toolkit <span ' . 
                         $css_data['soap'] . 
                         '>SOAP</span> Server Objectification</span>';
 
@@ -9007,8 +9038,8 @@ $css_data['copy_a'] . ' href="https://github.com/f00b4r/nusoap" ' .
                          * 5
                          *
                          */
-                        $R_text = 'NuSOAP is a rewrite of SOAPx4, provided 
-by NuSphere and Dietrich Ayala. 
+                        $R_text = 'NuSOAP(R) is a rewrite of SOAPx4, provided 
+by NuSphere(R) and Dietrich Ayala. 
 
 It is a set of PHP classes - no PHP 
 extensions required - that allow 
@@ -9046,10 +9077,12 @@ and HTTP 1.0/1.1.';
                         $R_html = '<div ' . $css_data['description'] . 
                         '><a ' . $css_data['copy_a'] . 
                         ' href="https://github.com/f00b4r/nusoap" ' . 
-                        'target="_blank">NuSOAP</a> is a rewrite of <span ' . 
+                        'target="_blank">NuSOAP<sup ' . 
+                        $css_data['reg_mark'] . '>&reg;</sup></a> is a rewrite of <span ' . 
                         $css_data['soap'] . '>SOAP</span>x4, provided 
 by <a ' . $css_data['copy_a'] . ' href="http://www.nusphere.com" ' . 
-'target="_blank">NuSphere</a> and <a ' . 
+'target="_blank">NuSphere<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup></a> and <a ' . 
 $css_data['copy_a'] . ' href="http://dietrich.ganx4.com/nusoap" ' . 
 'target="_blank">Dietrich Ayala</a>. 
 
@@ -9065,8 +9098,10 @@ and HTTP 1.0/1.1.
 <div ' . $css_data['line_break'] . '><br><br></div>
 <a ' . $css_data['copy_a'] . 
 ' href="https://github.com/f00b4r/nusoap" ' . 
-'target="_blank">NuSOAP</a> on <a ' . $css_data['copy_a'] . 
-' href="https://github.com/f00b4r/nusoap" target="_blank">Github</a></div>';
+'target="_blank">NuSOAP<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup></a> on <a ' . $css_data['copy_a'] . 
+' href="https://github.com/f00b4r/nusoap" target="_blank">GitHub<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup></a></div>';
 
                 break;
                 case 'CONSTRUCTOR_FUNCTION':
@@ -9358,14 +9393,14 @@ and HTTP 1.0/1.1.
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -9551,7 +9586,8 @@ and HTTP 1.0/1.1.
                          *
                          */
                         $R_html = '<span ' . $css_data['title'] . 
-                        '>NuSOAP - Web Services <span ' . 
+                        '>NuSOAP<sup ' . 
+                        $css_data['reg_mark'] . '>&reg;</sup> - Web Services <span ' . 
                         $css_data['php'] . '>PHP</span> ' . 
                         'Toolkit <span ' . $css_data['soap'] . 
                         '>SOAP</span> ' . 
@@ -9634,8 +9670,8 @@ and HTTP 1.0/1.1.
                          * 5
                          *
                          */
-                        $R_text = 'NuSOAP is a rewrite of SOAPx4, provided 
-by NuSphere and Dietrich Ayala. 
+                        $R_text = 'NuSOAP(R) is a rewrite of SOAPx4, provided 
+by NuSphere(R) and Dietrich Ayala. 
 
 It is a set of PHP classes - no PHP 
 extensions required - that allow 
@@ -9673,10 +9709,12 @@ and HTTP 1.0/1.1.';
                         $R_html = '<div ' . $css_data['description'] . 
                         '><a ' . $css_data['copy_a'] . 
                         ' href="https://github.com/f00b4r/nusoap" ' . 
-                        'target="_blank">NuSOAP</a> is a rewrite of <span ' . 
+                        'target="_blank">NuSOAP<sup ' . 
+                        $css_data['reg_mark'] . '>&reg;</sup></a> is a rewrite of <span ' . 
                         $css_data['soap'] . '>SOAP</span>x4, provided 
 by <a ' . $css_data['copy_a'] . 
-' href="http://www.nusphere.com" target="_blank">NuSphere</a> and <a ' . 
+' href="http://www.nusphere.com" target="_blank">NuSphere<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup></a> and <a ' . 
 $css_data['copy_a'] . ' href="http://dietrich.ganx4.com/nusoap" ' . 
 'target="_blank">Dietrich Ayala</a>. 
 
@@ -9691,9 +9729,11 @@ and HTTP 1.0/1.1.
 
 <div ' . $css_data['line_break'] . '><br><br></div>
 <a ' . $css_data['copy_a'] . ' href="https://github.com/f00b4r/nusoap" ' . 
-'target="_blank">NuSOAP</a> on <a ' . 
+'target="_blank">NuSOAP<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup></a> on <a ' . 
 $css_data['copy_a'] . ' href="https://github.com/f00b4r/nusoap" ' . 
-'target="_blank">Github</a></div>';
+'target="_blank">GitHub<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup></a></div>';
 
                 break;
                 case 'CONSTRUCTOR_FUNCTION':
@@ -10021,14 +10061,14 @@ $css_data['copy_a'] . ' href="https://github.com/f00b4r/nusoap" ' .
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -10214,7 +10254,8 @@ $css_data['copy_a'] . ' href="https://github.com/f00b4r/nusoap" ' .
                          *
                          */
                         $R_html = '<span ' . $css_data['title'] . 
-                        '>NuSOAP - Web Services Toolkit <span ' . 
+                        '>NuSOAP<sup ' . 
+                        $css_data['reg_mark'] . '>&reg;</sup> - Web Services Toolkit <span ' . 
                         $css_data['soap'] . 
                         '>SOAP</span> Client Objectification</span>';
 
@@ -10294,8 +10335,8 @@ $css_data['copy_a'] . ' href="https://github.com/f00b4r/nusoap" ' .
                          * 5
                          *
                          */
-                        $R_text = 'NuSOAP is a rewrite of SOAPx4, provided 
-by NuSphere and Dietrich Ayala. 
+                        $R_text = 'NuSOAP(R) is a rewrite of SOAPx4, provided 
+by NuSphere(R) and Dietrich Ayala. 
 
 It is a set of PHP classes - no PHP 
 extensions required - that allow 
@@ -10333,10 +10374,12 @@ and HTTP 1.0/1.1.';
                         $R_html = '<div ' . $css_data['description'] . 
                         '><a ' . $css_data['copy_a'] . 
                         ' href="https://github.com/f00b4r/nusoap" target="_blank">' . 
-                        'NuSOAP</a> is a rewrite of <span ' . $css_data['soap'] . 
+                        'NuSOAP<sup ' . 
+                        $css_data['reg_mark'] . '>&reg;</sup></a> is a rewrite of <span ' . $css_data['soap'] . 
                         '>SOAP</span>x4, provided 
 by <a ' . $css_data['copy_a'] . ' href="http://www.nusphere.com" ' . 
-'target="_blank">NuSphere</a> and <a ' . $css_data['copy_a'] . 
+'target="_blank">NuSphere<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup></a> and <a ' . $css_data['copy_a'] . 
 ' href="http://dietrich.ganx4.com/nusoap" target="_blank">Dietrich Ayala</a>. 
 
 <div ' . $css_data['line_break'] . '><br><br></div>
@@ -10350,8 +10393,10 @@ and HTTP 1.0/1.1.
 <div ' . $css_data['line_break'] . '><br><br></div>
 <a ' . $css_data['copy_a'] . 
 ' href="https://github.com/f00b4r/nusoap" ' . 
-'target="_blank">NuSOAP</a> on <a ' . $css_data['copy_a'] . 
-' href="https://github.com/f00b4r/nusoap" target="_blank">Github</a></div>';
+'target="_blank">NuSOAP<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup></a> on <a ' . $css_data['copy_a'] . 
+' href="https://github.com/f00b4r/nusoap" target="_blank">GitHub<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup></a></div>';
 
                 break;
                 case 'CONSTRUCTOR_FUNCTION':
@@ -10662,14 +10707,14 @@ and HTTP 1.0/1.1.
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -10855,7 +10900,8 @@ and HTTP 1.0/1.1.
                          *
                          */
                         $R_html = '<span ' . $css_data['title'] . 
-                        '>NuSOAP - Web Services Toolkit <span ' . 
+                        '>NuSOAP<sup ' . 
+                        $css_data['reg_mark'] . '>&reg;</sup> - Web Services Toolkit <span ' . 
                         $css_data['soap'] . 
                         '>SOAP</span> Client Objectification</span>';
 
@@ -10935,8 +10981,8 @@ and HTTP 1.0/1.1.
                          * 5
                          *
                          */
-                        $R_text = 'NuSOAP is a rewrite of SOAPx4, provided 
-by NuSphere and Dietrich Ayala. 
+                        $R_text = 'NuSOAP(R) is a rewrite of SOAPx4, provided 
+by NuSphere(R) and Dietrich Ayala. 
 
 It is a set of PHP classes - no PHP 
 extensions required - that allow 
@@ -10974,10 +11020,12 @@ and HTTP 1.0/1.1.';
                         $R_html = '<div ' . $css_data['description'] . 
                         '><a ' . $css_data['copy_a'] . 
                         ' href="https://github.com/f00b4r/nusoap" target="_blank">' . 
-                        'NuSOAP</a> is a rewrite of <span ' . $css_data['soap'] . 
+                        'NuSOAP<sup ' . 
+                        $css_data['reg_mark'] . '>&reg;</sup></a> is a rewrite of <span ' . $css_data['soap'] . 
                         '>SOAP</span>x4, provided 
 by <a ' . $css_data['copy_a'] . 
-' href="http://www.nusphere.com" target="_blank">NuSphere</a> and <a ' . 
+' href="http://www.nusphere.com" target="_blank">NuSphere<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup></a> and <a ' . 
 $css_data['copy_a'] . ' href="http://dietrich.ganx4.com/nusoap" ' . 
 'target="_blank">Dietrich Ayala</a>. 
 
@@ -10992,8 +11040,10 @@ and HTTP 1.0/1.1.
 
 <div ' . $css_data['line_break'] . '><br><br></div>
 <a ' . $css_data['copy_a'] . ' href="https://github.com/f00b4r/nusoap" ' . 
-'target="_blank">NuSOAP</a> on <a ' . $css_data['copy_a'] . 
-' href="https://github.com/f00b4r/nusoap" target="_blank">Github</a></div>';
+'target="_blank">NuSOAP<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup></a> on <a ' . $css_data['copy_a'] . 
+' href="https://github.com/f00b4r/nusoap" target="_blank">GitHub<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup></a></div>';
 
                 break;
                 case 'CONSTRUCTOR_FUNCTION':
@@ -11337,14 +11387,14 @@ and HTTP 1.0/1.1.
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -11522,7 +11572,8 @@ and HTTP 1.0/1.1.
                          *
                          */
                         $R_html = '<span ' . $css_data['title'] . 
-                        '>NuSOAP - Web Services Toolkit ' . 
+                        '>NuSOAP<sup ' . 
+                        $css_data['reg_mark'] . '>&reg;</sup> - Web Services Toolkit ' . 
                         'Client MIME Attachments Supported ' . 
                         'by PEAR Mail MIME</span>';
 
@@ -11602,8 +11653,8 @@ and HTTP 1.0/1.1.
                          * 5
                          *
                          */
-                        $R_text = 'NuSOAP is a rewrite of SOAPx4, provided 
-by NuSphere and Dietrich Ayala. 
+                        $R_text = 'NuSOAP(R) is a rewrite of SOAPx4, provided 
+by NuSphere(R) and Dietrich Ayala. 
 
 It is a set of PHP classes - no PHP 
 extensions required - that allow 
@@ -11641,10 +11692,12 @@ and HTTP 1.0/1.1.';
                         $R_html = '<div ' . $css_data['description'] . 
                         '><a ' . $css_data['copy_a'] . 
                         ' href="https://github.com/f00b4r/nusoap" target="_blank">' . 
-                        'NuSOAP</a> is a rewrite of <span ' . 
+                        'NuSOAP<sup ' . 
+                        $css_data['reg_mark'] . '>&reg;</sup></a> is a rewrite of <span ' . 
                         $css_data['soap'] . '>SOAP</span>x4, provided 
 by <a ' . $css_data['copy_a'] . 
-' href="http://www.nusphere.com" target="_blank">NuSphere</a> and <a ' . 
+' href="http://www.nusphere.com" target="_blank">NuSphere<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup></a> and <a ' . 
 $css_data['copy_a'] . ' href="http://dietrich.ganx4.com/nusoap" ' . 
 'target="_blank">Dietrich Ayala</a>. 
 
@@ -11658,9 +11711,11 @@ and HTTP 1.0/1.1.
 
 <div ' . $css_data['line_break'] . '><br><br></div>
 <a ' . $css_data['copy_a'] . 
-' href="https://github.com/f00b4r/nusoap" target="_blank">NuSOAP</a> on <a ' . 
+' href="https://github.com/f00b4r/nusoap" target="_blank">NuSOAP<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup></a> on <a ' . 
 $css_data['copy_a'] . ' href="https://github.com/f00b4r/nusoap" ' . 
-'target="_blank">Github</a></div>';
+'target="_blank">GitHub<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup></a></div>';
 
                 break;
                 case 'CONSTRUCTOR_FUNCTION':
@@ -12006,14 +12061,14 @@ $css_data['copy_a'] . ' href="https://github.com/f00b4r/nusoap" ' .
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -12194,7 +12249,8 @@ $css_data['copy_a'] . ' href="https://github.com/f00b4r/nusoap" ' .
                          *
                          */
                         $R_html = '<span ' . $css_data['title'] . 
-                        '>NuSOAP - Web Services <span ' . 
+                        '>NuSOAP<sup ' . 
+                        $css_data['reg_mark'] . '>&reg;</sup> - Web Services <span ' . 
                         $css_data['php'] . '>PHP</span> Toolkit <span ' . 
                         $css_data['soap'] . '>SOAP</span> Client Mime ' . 
                         'Backwards Compatibility Patch</span>';
@@ -12439,8 +12495,8 @@ $css_data['copy_a'] . ' href="https://github.com/f00b4r/nusoap" ' .
                          * 5
                          *
                          */
-                        $R_text = 'NuSOAP is a rewrite of SOAPx4, provided 
-by NuSphere and Dietrich Ayala. 
+                        $R_text = 'NuSOAP(R) is a rewrite of SOAPx4, provided 
+by NuSphere(R) and Dietrich Ayala. 
 
 It is a set of PHP classes - no PHP 
 extensions required - that allow 
@@ -12478,12 +12534,14 @@ and HTTP 1.0/1.1.';
                         $R_html = '<div ' . $css_data['description'] . 
                         '><a ' . $css_data['copy_a'] . 
                         ' href="https://github.com/f00b4r/nusoap" target="_blank">' . 
-                        'NuSOAP</a> is a rewrite of <span ' . 
+                        'NuSOAP<sup ' . 
+                        $css_data['reg_mark'] . '>&reg;</sup></a> is a rewrite of <span ' . 
                         $css_data['soap'] . 
                         '>SOAP</span>x4, provided 
 by <a ' . $css_data['copy_a'] . 
 ' href="http://www.nusphere.com" target="_blank">' . 
-'NuSphere</a> and <a ' . 
+'NuSphere<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup></a> and <a ' . 
 $css_data['copy_a'] . 
 ' href="http://dietrich.ganx4.com/nusoap" target="_blank">Dietrich Ayala</a>. 
 
@@ -12500,10 +12558,12 @@ and HTTP 1.0/1.1.
 <div ' . $css_data['line_break'] . '><br><br></div>
 <a ' . $css_data['copy_a'] . 
 ' href="https://github.com/f00b4r/nusoap" ' . 
-'target="_blank">NuSOAP</a> on <a ' . 
+'target="_blank">NuSOAP<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup></a> on <a ' . 
 $css_data['copy_a'] . 
 ' href="https://github.com/f00b4r/nusoap" ' . 
-'target="_blank">Github</a></div>';
+'target="_blank">GitHub<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup></a></div>';
 
                 break;
                 case 'PREVIEW_RESOURCE':
@@ -12689,14 +12749,14 @@ $css_data['copy_a'] .
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS |
@@ -12877,9 +12937,11 @@ $css_data['copy_a'] .
                          *
                          */
                         $R_html = '<span ' . $css_data['title'] . 
-                        '>NuSOAP - Web Services <span ' . 
+                        '>NuSOAP<sup ' . 
+                        $css_data['reg_mark'] . '>&reg;</sup> - Web Services <span ' . 
                         $css_data['php'] . '>PHP</span> ' . 
-                        'Toolkit NuSOAP Server MIME ' . 
+                        'Toolkit NuSOAP<sup ' . 
+                        $css_data['reg_mark'] . '>&reg;</sup> Server MIME ' . 
                         'Attachments Supported by ' . 
                         'PEAR Mail MIME</span>';
 
@@ -13103,8 +13165,8 @@ $css_data['copy_a'] .
                          * 5
                          *
                          */
-                        $R_text = 'NuSOAP is a rewrite of SOAPx4, provided 
-by NuSphere and Dietrich Ayala. 
+                        $R_text = 'NuSOAP(R) is a rewrite of SOAPx4, provided 
+by NuSphere(R) and Dietrich Ayala. 
 
 It is a set of PHP classes - no PHP 
 extensions required - that allow 
@@ -13142,10 +13204,12 @@ and HTTP 1.0/1.1.';
                         $R_html = '<div ' . $css_data['description'] . 
                         '><a ' . $css_data['copy_a'] . 
                         ' href="https://github.com/f00b4r/nusoap" target="_blank">' . 
-                        'NuSOAP</a> is a rewrite of <span ' . 
+                        'NuSOAP<sup ' . 
+                        $css_data['reg_mark'] . '>&reg;</sup></a> is a rewrite of <span ' . 
                         $css_data['soap'] . '>SOAP</span>x4, provided 
                         by <a ' . $css_data['copy_a'] . 
-                        ' href="http://www.nusphere.com" target="_blank">NuSphere</a> and <a ' . 
+                        ' href="http://www.nusphere.com" target="_blank">NuSphere<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup></a> and <a ' . 
                         $css_data['copy_a'] . 
                         ' href="http://dietrich.ganx4.com/nusoap" ' . 
                         'target="_blank">Dietrich Ayala</a>. 
@@ -13163,8 +13227,10 @@ and HTTP 1.0/1.1.
 <div ' . $css_data['line_break'] . '><br><br></div>
 <a ' . $css_data['copy_a'] . 
 ' href="https://github.com/f00b4r/nusoap" target="_blank">' . 
-'NuSOAP</a> on <a ' . $css_data['copy_a'] . 
-' href="https://github.com/f00b4r/nusoap" target="_blank">Github</a></div>';
+'NuSOAP<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup></a> on <a ' . $css_data['copy_a'] . 
+' href="https://github.com/f00b4r/nusoap" target="_blank">GitHub<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup></a></div>';
 
                 break;
                 case 'PREVIEW_RESOURCE':
@@ -13350,14 +13416,14 @@ and HTTP 1.0/1.1.
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS |
@@ -13538,9 +13604,11 @@ and HTTP 1.0/1.1.
                          *
                          */
                         $R_html = '<span ' . $css_data['title'] . 
-                        '>NuSOAP - Web Services <span ' . 
+                        '>NuSOAP<sup ' . 
+                        $css_data['reg_mark'] . '>&reg;</sup> - Web Services <span ' . 
                         $css_data['php'] . '>PHP</span> Toolkit ' . 
-                        'NuSOAP Server Mime Backwards ' . 
+                        'NuSOAP<sup ' . 
+                        $css_data['reg_mark'] . '>&reg;</sup> Server Mime Backwards ' . 
                         'Compatibility Patch</span>';
 
                 break;
@@ -13763,8 +13831,8 @@ and HTTP 1.0/1.1.
                          * 5
                          *
                          */
-                        $R_text = 'NuSOAP is a rewrite of SOAPx4, provided 
-by NuSphere and Dietrich Ayala. 
+                        $R_text = 'NuSOAP(R) is a rewrite of SOAPx4, provided 
+by NuSphere(R) and Dietrich Ayala. 
 
 It is a set of PHP classes - no PHP 
 extensions required - that allow 
@@ -13802,10 +13870,12 @@ and HTTP 1.0/1.1.';
                         $R_html = '<div ' . $css_data['description'] . 
                         '><a ' . $css_data['copy_a'] . 
                         ' href="https://github.com/f00b4r/nusoap" ' . 
-                        'target="_blank">NuSOAP</a> is a rewrite of <span ' . 
+                        'target="_blank">NuSOAP<sup ' . 
+                        $css_data['reg_mark'] . '>&reg;</sup></a> is a rewrite of <span ' . 
                         $css_data['soap'] . '>SOAP</span>x4, provided 
 by <a ' . $css_data['copy_a'] . ' href="http://www.nusphere.com" target="_blank">' . 
-'NuSphere</a> and <a ' . $css_data['copy_a'] . 
+'NuSphere<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup></a> and <a ' . $css_data['copy_a'] . 
 ' href="http://dietrich.ganx4.com/nusoap" target="_blank">Dietrich Ayala</a>. 
 
 <div ' . $css_data['line_break'] . '><br><br></div>
@@ -13820,9 +13890,11 @@ and HTTP 1.0/1.1.
 
 <div ' . $css_data['line_break'] . '><br><br></div>
 <a ' . $css_data['copy_a'] . 
-' href="https://github.com/f00b4r/nusoap" target="_blank">NuSOAP</a> on <a ' . 
+' href="https://github.com/f00b4r/nusoap" target="_blank">NuSOAP<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup></a> on <a ' . 
 $css_data['copy_a'] . 
-' href="https://github.com/f00b4r/nusoap" target="_blank">Github</a></div>';
+' href="https://github.com/f00b4r/nusoap" target="_blank">GitHub<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup></a></div>';
 
                 break;
                 case 'PREVIEW_RESOURCE':
@@ -14008,14 +14080,14 @@ $css_data['copy_a'] .
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS |
@@ -14201,7 +14273,8 @@ $css_data['copy_a'] .
                          *
                          */
                         $R_html = '<span ' . $css_data['title'] . 
-                        '>NuSOAP - Web Services <span ' . 
+                        '>NuSOAP<sup ' . 
+                        $css_data['reg_mark'] . '>&reg;</sup> - Web Services <span ' . 
                         $css_data['php'] . '>PHP</span> ' . 
                         'Toolkit Serializable Native ' . 
                         '<span ' . $css_data['php'] . '>PHP</span> ' . 
@@ -14283,8 +14356,8 @@ $css_data['copy_a'] .
                          * 5
                          *
                          */
-                        $R_text = 'NuSOAP is a rewrite of SOAPx4, provided 
-by NuSphere and Dietrich Ayala. 
+                        $R_text = 'NuSOAP(R) is a rewrite of SOAPx4, provided 
+by NuSphere(R) and Dietrich Ayala. 
 
 It is a set of PHP classes - no PHP 
 extensions required - that allow 
@@ -14322,10 +14395,12 @@ and HTTP 1.0/1.1.';
                         $R_html = '<div ' . $css_data['description'] . 
                         '><a ' . $css_data['copy_a'] . 
                         ' href="https://github.com/f00b4r/nusoap" target="_blank">' . 
-                        'NuSOAP</a> is a rewrite of <span ' . 
+                        'NuSOAP<sup ' . 
+                        $css_data['reg_mark'] . '>&reg;</sup></a> is a rewrite of <span ' . 
                         $css_data['soap'] . '>SOAP</span>x4, provided 
 by <a ' . $css_data['copy_a'] . 
-' href="http://www.nusphere.com" target="_blank">NuSphere</a> and <a ' . 
+' href="http://www.nusphere.com" target="_blank">NuSphere<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup></a> and <a ' . 
 $css_data['copy_a'] . 
 ' href="http://dietrich.ganx4.com/nusoap" target="_blank">Dietrich Ayala</a>. 
 
@@ -14341,9 +14416,11 @@ and HTTP 1.0/1.1.
 
 <div ' . $css_data['line_break'] . '><br><br></div>
 <a ' . $css_data['copy_a'] . 
-' href="https://github.com/f00b4r/nusoap" target="_blank">NuSOAP</a> on <a ' . 
+' href="https://github.com/f00b4r/nusoap" target="_blank">NuSOAP<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup></a> on <a ' . 
 $css_data['copy_a'] . ' href="https://github.com/f00b4r/nusoap" ' . 
-'target="_blank">Github</a></div>';
+'target="_blank">GitHub<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup></a></div>';
 
                 break;
                 case 'CONSTRUCTOR_FUNCTION':
@@ -14649,14 +14726,14 @@ $css_data['copy_a'] . ' href="https://github.com/f00b4r/nusoap" ' .
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -14842,7 +14919,8 @@ $css_data['copy_a'] . ' href="https://github.com/f00b4r/nusoap" ' .
                          *
                          */
                         $R_html = '<span ' . $css_data['title'] . 
-                        '>NuSOAP - Web Services <span ' . 
+                        '>NuSOAP<sup ' . 
+                        $css_data['reg_mark'] . '>&reg;</sup> - Web Services <span ' . 
                         $css_data['php'] . '>PHP</span> ' . 
                         'Toolkit <span ' . $css_data['soap'] . 
                         '>SOAP</span> ' . 
@@ -14924,8 +15002,8 @@ $css_data['copy_a'] . ' href="https://github.com/f00b4r/nusoap" ' .
                          * 5
                          *
                          */
-                        $R_text = 'NuSOAP is a rewrite of SOAPx4, provided 
-by NuSphere and Dietrich Ayala. 
+                        $R_text = 'NuSOAP(R) is a rewrite of SOAPx4, provided 
+by NuSphere(R) and Dietrich Ayala. 
 
 It is a set of PHP classes - no PHP 
 extensions required - that allow 
@@ -14963,10 +15041,12 @@ and HTTP 1.0/1.1.';
                         $R_html = '<div ' . $css_data['description'] . 
                         '><a ' . $css_data['copy_a'] . 
                         ' href="https://github.com/f00b4r/nusoap" target="_blank">' . 
-                        'NuSOAP</a> is a rewrite of <span ' . $css_data['soap'] . 
+                        'NuSOAP<sup ' . 
+                        $css_data['reg_mark'] . '>&reg;</sup></a> is a rewrite of <span ' . $css_data['soap'] . 
                         '>SOAP</span>x4, provided 
 by <a ' . $css_data['copy_a'] . ' href="http://www.nusphere.com" target="_blank">' . 
-'NuSphere</a> and <a ' . $css_data['copy_a'] . 
+'NuSphere<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup></a> and <a ' . $css_data['copy_a'] . 
 ' href="http://dietrich.ganx4.com/nusoap" target="_blank">Dietrich Ayala</a>. 
 
 <div ' . $css_data['line_break'] . '><br><br></div>
@@ -14982,8 +15062,10 @@ and HTTP 1.0/1.1.
 <div ' . $css_data['line_break'] . '><br><br></div>
 <a ' . $css_data['copy_a'] . 
 ' href="https://github.com/f00b4r/nusoap" target="_blank">' . 
-'NuSOAP</a> on <a ' . $css_data['copy_a'] . 
-' href="https://github.com/f00b4r/nusoap" target="_blank">Github</a></div>';
+'NuSOAP<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup></a> on <a ' . $css_data['copy_a'] . 
+' href="https://github.com/f00b4r/nusoap" target="_blank">GitHub<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup></a></div>';
 
                 break;
                 case 'CONSTRUCTOR_FUNCTION':
@@ -15285,14 +15367,14 @@ and HTTP 1.0/1.1.
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -15478,7 +15560,8 @@ and HTTP 1.0/1.1.
                          *
                          */
                         $R_html = '<span ' . $css_data['title'] . 
-                        '>NuSOAP - Web Services <span ' . 
+                        '>NuSOAP<sup ' . 
+                        $css_data['reg_mark'] . '>&reg;</sup> - Web Services <span ' . 
                         $css_data['php'] . '>PHP</span> ' . 
                         'Toolkit <span ' . $css_data['soap'] . 
                         '>SOAP</span> ' . 
@@ -15560,8 +15643,8 @@ and HTTP 1.0/1.1.
                          * 5
                          *
                          */
-                        $R_text = 'NuSOAP is a rewrite of SOAPx4, provided 
-by NuSphere and Dietrich Ayala. 
+                        $R_text = 'NuSOAP(R) is a rewrite of SOAPx4, provided 
+by NuSphere(R) and Dietrich Ayala. 
 
 It is a set of PHP classes - no PHP 
 extensions required - that allow 
@@ -15599,10 +15682,12 @@ and HTTP 1.0/1.1.';
                         $R_html = '<div ' . $css_data['description'] . 
                         '><a ' . $css_data['copy_a'] . 
                         ' href="https://github.com/f00b4r/nusoap" target="_blank">' . 
-                        'NuSOAP</a> is a rewrite of <span ' . $css_data['soap'] . 
+                        'NuSOAP<sup ' . 
+                        $css_data['reg_mark'] . '>&reg;</sup></a> is a rewrite of <span ' . $css_data['soap'] . 
                         '>SOAP</span>x4, provided 
 by <a ' . $css_data['copy_a'] . ' href="http://www.nusphere.com" target="_blank">' . 
-'NuSphere</a> and <a ' . $css_data['copy_a'] . 
+'NuSphere<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup></a> and <a ' . $css_data['copy_a'] . 
 ' href="http://dietrich.ganx4.com/nusoap" target="_blank">Dietrich Ayala</a>. 
 
 <div ' . $css_data['line_break'] . '><br><br></div>
@@ -15618,8 +15703,10 @@ and HTTP 1.0/1.1.
 <div ' . $css_data['line_break'] . '><br><br></div>
 <a ' . $css_data['copy_a'] . 
 ' href="https://github.com/f00b4r/nusoap" target="_blank">' . 
-'NuSOAP</a> on <a ' . $css_data['copy_a'] . 
-' href="https://github.com/f00b4r/nusoap" target="_blank">Github</a></div>';
+'NuSOAP<sup ' . $css_data['reg_mark'] . 
+'>&reg;</sup></a> on <a ' . $css_data['copy_a'] . 
+' href="https://github.com/f00b4r/nusoap" target="_blank">GitHub<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup></a></div>';
 
                 break;
                 case 'CONSTRUCTOR_FUNCTION':
@@ -15955,14 +16042,14 @@ and HTTP 1.0/1.1.
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -16148,7 +16235,8 @@ and HTTP 1.0/1.1.
                          *
                          */
                         $R_html = '<span ' . $css_data['title'] . 
-                        '>NuSOAP - Web Services <span ' . 
+                        '>NuSOAP<sup ' . 
+                        $css_data['reg_mark'] . '>&reg;</sup> - Web Services <span ' . 
                         $css_data['php'] . '>PHP</span> ' . 
                         'Toolkit Fault Management</span>';
 
@@ -16228,8 +16316,8 @@ and HTTP 1.0/1.1.
                          * 5
                          *
                          */
-                        $R_text = 'NuSOAP is a rewrite of SOAPx4, provided 
-by NuSphere and Dietrich Ayala. 
+                        $R_text = 'NuSOAP(R) is a rewrite of SOAPx4, provided 
+by NuSphere(R) and Dietrich Ayala. 
 
 It is a set of PHP classes - no PHP 
 extensions required - that allow 
@@ -16267,11 +16355,14 @@ and HTTP 1.0/1.1.';
                         $R_html = '<div ' . $css_data['description'] . 
                         '><a ' . $css_data['copy_a'] . 
                         ' href="https://github.com/f00b4r/nusoap" target="_blank">' . 
-                        'NuSOAP</a> is a rewrite of <span ' . $css_data['soap'] . 
+                        'NuSOAP<sup ' . 
+                        $css_data['reg_mark'] . 
+                        '>&reg;</sup></a> is a rewrite of <span ' . $css_data['soap'] . 
                         '>SOAP</span>x4, provided 
 by <a ' . $css_data['copy_a'] . 
 ' href="http://www.nusphere.com" target="_blank">' . 
-'NuSphere</a> and <a ' . $css_data['copy_a'] . 
+'NuSphere<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup></a> and <a ' . $css_data['copy_a'] . 
 ' href="http://dietrich.ganx4.com/nusoap" target="_blank">Dietrich Ayala</a>. 
 
 <div ' . $css_data['line_break'] . '><br><br></div>
@@ -16285,8 +16376,10 @@ and HTTP 1.0/1.1.
 
 <div ' . $css_data['line_break'] . '><br><br></div>
 <a ' . $css_data['copy_a'] . ' href="https://github.com/f00b4r/nusoap" ' . 
-'target="_blank">NuSOAP</a> on <a ' . $css_data['copy_a'] . 
-' href="https://github.com/f00b4r/nusoap" target="_blank">Github</a></div>';
+'target="_blank">NuSOAP<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup></a> on <a ' . $css_data['copy_a'] . 
+' href="https://github.com/f00b4r/nusoap" target="_blank">GitHub<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup></a></div>';
 
                 break;
                 case 'CONSTRUCTOR_FUNCTION':
@@ -16588,14 +16681,14 @@ and HTTP 1.0/1.1.
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -16781,7 +16874,9 @@ and HTTP 1.0/1.1.
                          *
                          */
                         $R_html = '<span ' . $css_data['title'] . 
-                        '>NuSOAP - Web Services <span ' . 
+                        '>NuSOAP<sup ' . 
+                        $css_data['reg_mark'] . 
+                        '>&reg;</sup> - Web Services <span ' . 
                         $css_data['php'] . '>PHP</span> ' . 
                         'Toolkit Fault Management ' . 
                         'Backwards Compatibility Patch</span>';
@@ -16862,8 +16957,8 @@ and HTTP 1.0/1.1.
                          * 5
                          *
                          */
-                        $R_text = 'NuSOAP is a rewrite of SOAPx4, provided 
-by NuSphere and Dietrich Ayala. 
+                        $R_text = 'NuSOAP(R) is a rewrite of SOAPx4, provided 
+by NuSphere(R) and Dietrich Ayala. 
 
 It is a set of PHP classes - no PHP 
 extensions required - that allow 
@@ -16901,11 +16996,13 @@ and HTTP 1.0/1.1.';
                         $R_html = '<div ' . $css_data['description'] . 
                         '><a ' . $css_data['copy_a'] . 
                         ' href="https://github.com/f00b4r/nusoap" target="_blank">' . 
-                        'NuSOAP</a> is a rewrite of <span ' . $css_data['soap'] . 
+                        'NuSOAP<sup ' . 
+                        $css_data['reg_mark'] . '>&reg;</sup></a> is a rewrite of <span ' . $css_data['soap'] . 
                         '>SOAP</span>x4, provided 
 by <a ' . $css_data['copy_a'] . 
 ' href="http://www.nusphere.com" target="_blank">' . 
-'NuSphere</a> and <a ' . $css_data['copy_a'] . 
+'NuSphere<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup></a> and <a ' . $css_data['copy_a'] . 
 ' href="http://dietrich.ganx4.com/nusoap" target="_blank">Dietrich Ayala</a>. 
 
 <div ' . $css_data['line_break'] . '><br><br></div>
@@ -16920,9 +17017,11 @@ and HTTP 1.0/1.1.
 <div ' . $css_data['line_break'] . '><br><br></div>
 <a ' . $css_data['copy_a'] . 
 ' href="https://github.com/f00b4r/nusoap" target="_blank">' . 
-'NuSOAP</a> on <a ' . 
+'NuSOAP<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup></a> on <a ' . 
 $css_data['copy_a'] . ' href="https://github.com/f00b4r/nusoap" ' . 
-'target="_blank">Github</a></div>';
+'target="_blank">GitHub<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup></a></div>';
 
                 break;
                 case 'CONSTRUCTOR_FUNCTION':
@@ -17257,14 +17356,14 @@ $css_data['copy_a'] . ' href="https://github.com/f00b4r/nusoap" ' .
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -17450,7 +17549,8 @@ $css_data['copy_a'] . ' href="https://github.com/f00b4r/nusoap" ' .
                          *
                          */
                         $R_html = '<span ' . $css_data['title'] . 
-                        '>NuSOAP - Web Services <span ' . 
+                        '>NuSOAP<sup ' . 
+                        $css_data['reg_mark'] . '>&reg;</sup> - Web Services <span ' . 
                         $css_data['php'] . '>PHP</span> ' . 
                         'Toolkit Hypertext Transfer ' . 
                         'Protocol (HTTP) Data ' . 
@@ -17532,8 +17632,8 @@ $css_data['copy_a'] . ' href="https://github.com/f00b4r/nusoap" ' .
                          * 5
                          *
                          */
-                        $R_text = 'NuSOAP is a rewrite of SOAPx4, provided 
-by NuSphere and Dietrich Ayala. 
+                        $R_text = 'NuSOAP(R) is a rewrite of SOAPx4, provided 
+by NuSphere(R) and Dietrich Ayala. 
 
 It is a set of PHP classes - no PHP 
 extensions required - that allow 
@@ -17571,11 +17671,13 @@ and HTTP 1.0/1.1.';
                         $R_html = '<div ' . $css_data['description'] . 
                         '><a ' . $css_data['copy_a'] . 
                         ' href="https://github.com/f00b4r/nusoap" target="_blank">' . 
-                        'NuSOAP</a> is a rewrite of <span ' . $css_data['soap'] . 
+                        'NuSOAP<sup ' . 
+                        $css_data['reg_mark'] . '>&reg;</sup></a> is a rewrite of <span ' . $css_data['soap'] . 
                         '>SOAP</span>x4, provided 
 by <a ' . $css_data['copy_a'] . 
 ' href="http://www.nusphere.com" target="_blank">' . 
-'NuSphere</a> and <a ' . $css_data['copy_a'] . 
+'NuSphere<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup></a> and <a ' . $css_data['copy_a'] . 
 ' href="http://dietrich.ganx4.com/nusoap" target="_blank">Dietrich Ayala</a>. 
 
 <div ' . $css_data['line_break'] . '><br><br></div>
@@ -17591,8 +17693,10 @@ and HTTP 1.0/1.1.
 <div ' . $css_data['line_break'] . '><br><br></div>
 <a ' . $css_data['copy_a'] . 
 ' href="https://github.com/f00b4r/nusoap" target="_blank">' . 
-'NuSOAP</a> on <a ' . $css_data['copy_a'] . 
-' href="https://github.com/f00b4r/nusoap" target="_blank">Github</a></div>';
+'NuSOAP<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup></a> on <a ' . $css_data['copy_a'] . 
+' href="https://github.com/f00b4r/nusoap" target="_blank">GitHub<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup></a></div>';
 
                 break;
                 case 'CONSTRUCTOR_FUNCTION':
@@ -17892,14 +17996,14 @@ and HTTP 1.0/1.1.
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -18085,7 +18189,8 @@ and HTTP 1.0/1.1.
                          *
                          */
                         $R_html = '<span ' . $css_data['title'] . 
-                        '>NuSOAP - Web Services <span ' . 
+                        '>NuSOAP<sup ' . 
+                        $css_data['reg_mark'] . '>&reg;</sup> - Web Services <span ' . 
                         $css_data['php'] . '>PHP</span> ' . 
                         'Toolkit XML Schema Parser ' . 
                         'and Data Reader + Utilities</span>';
@@ -18286,8 +18391,8 @@ and HTTP 1.0/1.1.
                          * 5
                          *
                          */
-                        $R_text = 'NuSOAP is a rewrite of SOAPx4, provided 
-by NuSphere and Dietrich Ayala. 
+                        $R_text = 'NuSOAP(R) is a rewrite of SOAPx4, provided 
+by NuSphere(R) and Dietrich Ayala. 
 
 It is a set of PHP classes - no PHP 
 extensions required - that allow 
@@ -18325,12 +18430,14 @@ and HTTP 1.0/1.1.';
                         $R_html = '<div ' . $css_data['description'] . 
                         '><a ' . $css_data['copy_a'] . 
                         ' href="https://github.com/f00b4r/nusoap" target="_blank">' . 
-                        'NuSOAP</a> is a rewrite of <span ' . 
+                        'NuSOAP<sup ' . 
+                        $css_data['reg_mark'] . '>&reg;</sup></a> is a rewrite of <span ' . 
                         $css_data['soap'] . 
                         '>SOAP</span>x4, provided 
 by <a ' . $css_data['copy_a'] . 
 ' href="http://www.nusphere.com" target="_blank">' . 
-'NuSphere</a> and <a ' . $css_data['copy_a'] . 
+'NuSphere<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup></a> and <a ' . $css_data['copy_a'] . 
 ' href="http://dietrich.ganx4.com/nusoap" target="_blank">Dietrich Ayala</a>. 
 
 <div ' . $css_data['line_break'] . '><br><br></div>
@@ -18346,8 +18453,10 @@ and HTTP 1.0/1.1.
 <div ' . $css_data['line_break'] . '><br><br></div>
 <a ' . $css_data['copy_a'] . 
 ' href="https://github.com/f00b4r/nusoap" target="_blank">' . 
-'NuSOAP</a> on <a ' . $css_data['copy_a'] . 
-' href="https://github.com/f00b4r/nusoap" target="_blank">Github</a></div>';
+'NuSOAP<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup></a> on <a ' . $css_data['copy_a'] . 
+' href="https://github.com/f00b4r/nusoap" target="_blank">GitHub<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup></a></div>';
 
                 break;
                 case 'PREVIEW_RESOURCE':
@@ -18527,14 +18636,14 @@ and HTTP 1.0/1.1.
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -18721,7 +18830,8 @@ and HTTP 1.0/1.1.
                          *
                          */
                         $R_html = '<span ' . $css_data['title'] . 
-                        '>NuSOAP - Web Services <span ' . 
+                        '>NuSOAP<sup ' . 
+                        $css_data['reg_mark'] . '>&reg;</sup> - Web Services <span ' . 
                         $css_data['php'] . '>PHP</span> ' . 
                         'Toolkit XML Schema ' . 
                         'Parser and Data ' . 
@@ -18955,8 +19065,8 @@ and HTTP 1.0/1.1.
                          * 5
                          *
                          */
-                        $R_text = 'NuSOAP is a rewrite of SOAPx4, provided 
-by NuSphere and Dietrich Ayala. 
+                        $R_text = 'NuSOAP(R) is a rewrite of SOAPx4, provided 
+by NuSphere(R) and Dietrich Ayala. 
 
 It is a set of PHP classes - no PHP 
 extensions required - that allow 
@@ -18994,12 +19104,14 @@ and HTTP 1.0/1.1.';
                         $R_html = '<div ' . $css_data['description'] . 
                     '><a ' . $css_data['copy_a'] . 
                     ' href="https://github.com/f00b4r/nusoap" target="_blank">' . 
-                    'NuSOAP</a> is a rewrite of <span ' . 
+                    'NuSOAP<sup ' . 
+                    $css_data['reg_mark'] . '>&reg;</sup></a> is a rewrite of <span ' . 
                     $css_data['soap'] . 
                     '>SOAP</span>x4, provided 
 by <a ' . $css_data['copy_a'] . 
 ' href="http://www.nusphere.com" target="_blank">' . 
-'NuSphere</a> and <a ' . $css_data['copy_a'] . 
+'NuSphere<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup></a> and <a ' . $css_data['copy_a'] . 
 ' href="http://dietrich.ganx4.com/nusoap" target="_blank">Dietrich Ayala</a>. 
 
 <div ' . $css_data['line_break'] . '><br><br></div>
@@ -19015,8 +19127,10 @@ and HTTP 1.0/1.1.
 <div ' . $css_data['line_break'] . '><br><br></div>
 <a ' . $css_data['copy_a'] . 
 ' href="https://github.com/f00b4r/nusoap" target="_blank">' . 
-'NuSOAP</a> on <a ' . $css_data['copy_a'] . 
-' href="https://github.com/f00b4r/nusoap" target="_blank">Github</a></div>';
+'NuSOAP<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup></a> on <a ' . $css_data['copy_a'] . 
+' href="https://github.com/f00b4r/nusoap" target="_blank">GitHub<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup></a></div>';
 
                 break;
                 case 'PREVIEW_RESOURCE':
@@ -19196,14 +19310,14 @@ and HTTP 1.0/1.1.
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -19389,7 +19503,8 @@ and HTTP 1.0/1.1.
                          *
                          */
                         $R_html = '<span ' . $css_data['title'] . 
-                        '>NuSOAP - Web Services ' . 
+                        '>NuSOAP<sup ' . 
+                        $css_data['reg_mark'] . '>&reg;</sup> - Web Services ' . 
                         'Toolkit <span ' . $css_data['soap'] . 
                         '>SOAP</span> ' . 
                         'WSDL Objectification</span>';
@@ -19602,8 +19717,8 @@ and HTTP 1.0/1.1.
                          * 5
                          *
                          */
-                        $R_text = 'NuSOAP is a rewrite of SOAPx4, provided 
-by NuSphere and Dietrich Ayala. 
+                        $R_text = 'NuSOAP(R) is a rewrite of SOAPx4, provided 
+by NuSphere(R) and Dietrich Ayala. 
 
 It is a set of PHP classes - no PHP 
 extensions required - that allow 
@@ -19641,12 +19756,15 @@ and HTTP 1.0/1.1.';
                         $R_html = '<div ' . $css_data['description'] . 
                         '><a ' . $css_data['copy_a'] . 
                         ' href="https://github.com/f00b4r/nusoap" target="_blank">' . 
-                        'NuSOAP</a> is a rewrite of <span ' . 
+                        'NuSOAP<sup ' . 
+                        $css_data['reg_mark'] . '>&reg;</sup><sup ' . 
+                        $css_data['reg_mark'] . '>&reg;</sup></a> is a rewrite of <span ' . 
                         $css_data['soap'] . 
                         '>SOAP</span>x4, provided 
 by <a ' . $css_data['copy_a'] . 
 ' href="http://www.nusphere.com" target="_blank">' . 
-'NuSphere</a> and <a ' . $css_data['copy_a'] . 
+'NuSphere<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup></a> and <a ' . $css_data['copy_a'] . 
 ' href="http://dietrich.ganx4.com/nusoap" target="_blank">Dietrich Ayala</a>. 
 
 <div ' . $css_data['line_break'] . '><br><br></div>
@@ -19661,8 +19779,10 @@ and HTTP 1.0/1.1.
 <div ' . $css_data['line_break'] . '><br><br></div>
 <a ' . $css_data['copy_a'] . 
 ' href="https://github.com/f00b4r/nusoap" target="_blank">' . 
-'NuSOAP</a> on <a ' . $css_data['copy_a'] . 
-' href="https://github.com/f00b4r/nusoap" target="_blank">Github</a></div>';
+'NuSOAP<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup></a> on <a ' . $css_data['copy_a'] . 
+' href="https://github.com/f00b4r/nusoap" target="_blank">GitHub<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup></a></div>';
 
                 break;
                 case 'PREVIEW_RESOURCE':
@@ -19842,14 +19962,14 @@ and HTTP 1.0/1.1.
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -20035,7 +20155,8 @@ and HTTP 1.0/1.1.
                          *
                          */
                         $R_html = '<span ' . $css_data['title'] . 
-                        '>NuSOAP - Web ' . 
+                        '>NuSOAP<sup ' . 
+                        $css_data['reg_mark'] . '>&reg;</sup> - Web ' . 
                         'Services <span ' . $css_data['php'] . 
                         '>PHP</span> ' . 
                         'Toolkit WSDL Cache</span>';
@@ -20234,8 +20355,8 @@ and HTTP 1.0/1.1.
                          * 5
                          *
                          */
-                        $R_text = 'NuSOAP is a rewrite of SOAPx4, provided 
-by NuSphere and Dietrich Ayala. 
+                        $R_text = 'NuSOAP(R) is a rewrite of SOAPx4, provided 
+by NuSphere(R) and Dietrich Ayala. 
 
 It is a set of PHP classes - no PHP 
 extensions required - that allow 
@@ -20273,12 +20394,14 @@ and HTTP 1.0/1.1.';
                         $R_html = '<div ' . $css_data['description'] . 
                         '><a ' . $css_data['copy_a'] . 
                         ' href="https://github.com/f00b4r/nusoap" target="_blank">' . 
-                        'NuSOAP</a> is a rewrite of <span ' . 
+                        'NuSOAP<sup ' . 
+                        $css_data['reg_mark'] . '>&reg;</sup></a> is a rewrite of <span ' . 
                         $css_data['soap'] . 
                         '>SOAP</span>x4, provided 
 by <a ' . $css_data['copy_a'] . 
 ' href="http://www.nusphere.com" target="_blank">' . 
-'NuSphere</a> and <a ' . $css_data['copy_a'] . 
+'NuSphere<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup></a> and <a ' . $css_data['copy_a'] . 
 ' href="http://dietrich.ganx4.com/nusoap" target="_blank">Dietrich Ayala</a>. 
 
 <div ' . $css_data['line_break'] . '><br><br></div>
@@ -20294,8 +20417,10 @@ and HTTP 1.0/1.1.
 <div ' . $css_data['line_break'] . '><br><br></div>
 <a ' . $css_data['copy_a'] . 
 ' href="https://github.com/f00b4r/nusoap" target="_blank">' . 
-'NuSOAP</a> on <a ' . $css_data['copy_a'] . 
-' href="https://github.com/f00b4r/nusoap" target="_blank">Github</a></div>';
+'NuSOAP<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup></a> on <a ' . $css_data['copy_a'] . 
+' href="https://github.com/f00b4r/nusoap" target="_blank">GitHub<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup></a></div>';
 
                 break;
                 case 'PREVIEW_RESOURCE':
@@ -20475,14 +20600,14 @@ and HTTP 1.0/1.1.
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -20668,7 +20793,8 @@ and HTTP 1.0/1.1.
                          *
                          */
                         $R_html = '<span ' . $css_data['title'] . 
-                        '>NuSOAP - Web Services ' . 
+                        '>NuSOAP<sup ' . 
+                        $css_data['reg_mark'] . '>&reg;</sup> - Web Services ' . 
                         '<span ' . $css_data['php'] . 
                         '>PHP</span> Toolkit ' . 
                         'WSDL Cache</span>';
@@ -20867,8 +20993,8 @@ and HTTP 1.0/1.1.
                          * 5
                          *
                          */
-                        $R_text = 'NuSOAP is a rewrite of SOAPx4, provided 
-by NuSphere and Dietrich Ayala. 
+                        $R_text = 'NuSOAP(R) is a rewrite of SOAPx4, provided 
+by NuSphere(R) and Dietrich Ayala. 
 
 It is a set of PHP classes - no PHP 
 extensions required - that allow 
@@ -20906,12 +21032,14 @@ and HTTP 1.0/1.1.';
                         $R_html = '<div ' . $css_data['description'] . 
                         '><a ' . $css_data['copy_a'] . 
                         ' href="https://github.com/f00b4r/nusoap" target="_blank">' . 
-                        'NuSOAP</a> is a rewrite of <span ' . 
+                        'NuSOAP<sup ' . 
+                        $css_data['reg_mark'] . '>&reg;</sup></a> is a rewrite of <span ' . 
                         $css_data['soap'] . 
                         '>SOAP</span>x4, provided 
 by <a ' . $css_data['copy_a'] . 
 ' href="http://www.nusphere.com" target="_blank">' . 
-'NuSphere</a> and <a ' . $css_data['copy_a'] . 
+'NuSphere<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup></a> and <a ' . $css_data['copy_a'] . 
 ' href="http://dietrich.ganx4.com/nusoap" target="_blank">Dietrich Ayala</a>. 
 
 <div ' . $css_data['line_break'] . '><br><br></div>
@@ -20927,10 +21055,12 @@ and HTTP 1.0/1.1.
 <div ' . $css_data['line_break'] . '><br><br></div>
 <a ' . $css_data['copy_a'] . 
 ' href="https://github.com/f00b4r/nusoap" target="_blank">' . 
-'NuSOAP</a> on <a ' . 
+'NuSOAP<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup></a> on <a ' . 
 $css_data['copy_a'] . 
 ' href="https://github.com/f00b4r/nusoap" ' . 
-'target="_blank">Github</a></div>';
+'target="_blank">GitHub<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup></a></div>';
 
                 break;
                 case 'PREVIEW_RESOURCE':
@@ -21110,14 +21240,14 @@ $css_data['copy_a'] .
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -21308,7 +21438,8 @@ $css_data['copy_a'] .
                         $R_html = '<span ' . $css_data['title'] . 
                         '>ISO 8601 to Unix ' . 
                         'Timestamp Convertor - ' . 
-                        'NuSOAP XML Schema ' . 
+                        'NuSOAP<sup ' . 
+                        $css_data['reg_mark'] . '>&reg;</sup> XML Schema ' . 
                         'Datatype Helper Function</span>';
 
                 break;
@@ -21499,8 +21630,8 @@ $css_data['copy_a'] .
                          * 5
                          *
                          */
-                        $R_text = 'NuSOAP is a rewrite of SOAPx4, provided 
-by NuSphere and Dietrich Ayala. 
+                        $R_text = 'NuSOAP(R) is a rewrite of SOAPx4, provided 
+by NuSphere(R) and Dietrich Ayala. 
 
 It is a set of PHP classes - no PHP 
 extensions required - that allow 
@@ -21538,11 +21669,14 @@ and HTTP 1.0/1.1.';
                         $R_html = '<div ' . $css_data['description'] . 
                         '><a ' . $css_data['copy_a'] . 
                         ' href="https://github.com/f00b4r/nusoap" target="_blank">' . 
-                        'NuSOAP</a> is a rewrite of <span ' . $css_data['soap'] . 
+                        'NuSOAP<sup ' . 
+                        $css_data['reg_mark'] . 
+                        '>&reg;</sup></a> is a rewrite of <span ' . $css_data['soap'] . 
                         '>SOAP</span>x4, provided 
 by <a ' . $css_data['copy_a'] . 
 ' href="http://www.nusphere.com" target="_blank">' . 
-'NuSphere</a> and <a ' . $css_data['copy_a'] . 
+'NuSphere<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup></a> and <a ' . $css_data['copy_a'] . 
 ' href="http://dietrich.ganx4.com/nusoap" target="_blank">Dietrich Ayala</a>. 
 
 <div ' . $css_data['line_break'] . '><br><br></div>
@@ -21558,8 +21692,10 @@ and HTTP 1.0/1.1.
 <div ' . $css_data['line_break'] . '><br><br></div>
 <a ' . $css_data['copy_a'] . 
 ' href="https://github.com/f00b4r/nusoap" target="_blank">' . 
-'NuSOAP</a> on <a ' . $css_data['copy_a'] . 
-' href="https://github.com/f00b4r/nusoap" target="_blank">Github</a></div>';
+'NuSOAP<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup></a> on <a ' . $css_data['copy_a'] . 
+' href="https://github.com/f00b4r/nusoap" target="_blank">GitHub<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup></a></div>';
 
                 break;
                 case 'PREVIEW_RESOURCE':
@@ -21739,14 +21875,14 @@ and HTTP 1.0/1.1.
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -21937,7 +22073,8 @@ and HTTP 1.0/1.1.
                         $R_html = '<span ' . $css_data['title'] . 
                         '>Unix to ISO 8601 ' . 
                         'Compatible Timestamp Convertor - ' . 
-                        'NuSOAP XML Schema ' . 
+                        'NuSOAP<sup ' . 
+                        $css_data['reg_mark'] . '>&reg;</sup> XML Schema ' . 
                         'Datatype Helper Function</span>';
 
                 break;
@@ -22134,8 +22271,8 @@ and HTTP 1.0/1.1.
                          * 5
                          *
                          */
-                        $R_text = 'NuSOAP is a rewrite of SOAPx4, provided 
-by NuSphere and Dietrich Ayala. 
+                        $R_text = 'NuSOAP(R) is a rewrite of SOAPx4, provided 
+by NuSphere(R) and Dietrich Ayala. 
 
 It is a set of PHP classes - no PHP 
 extensions required - that allow 
@@ -22173,11 +22310,13 @@ and HTTP 1.0/1.1.';
                         $R_html = '<div ' . $css_data['description'] . 
                         '><a ' . $css_data['copy_a'] . 
                         ' href="https://github.com/f00b4r/nusoap" target="_blank">' . 
-                        'NuSOAP</a> is a rewrite of <span ' . 
+                        'NuSOAP<sup ' . 
+                        $css_data['reg_mark'] . '>&reg;</sup></a> is a rewrite of <span ' . 
                         $css_data['soap'] . 
                         '>SOAP</span>x4, provided 
 by <a ' . $css_data['copy_a'] . 
-' href="http://www.nusphere.com" target="_blank">NuSphere</a> and <a ' . 
+' href="http://www.nusphere.com" target="_blank">NuSphere<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup></a> and <a ' . 
 $css_data['copy_a'] . 
 ' href="http://dietrich.ganx4.com/nusoap" target="_blank">Dietrich Ayala</a>. 
 
@@ -22191,10 +22330,12 @@ and HTTP 1.0/1.1.
 
 <div ' . $css_data['line_break'] . '><br><br></div>
 <a ' . $css_data['copy_a'] . 
-' href="https://github.com/f00b4r/nusoap" target="_blank">NuSOAP</a> on <a ' . 
+' href="https://github.com/f00b4r/nusoap" target="_blank">NuSOAP<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup></a> on <a ' . 
 $css_data['copy_a'] . 
 ' href="https://github.com/f00b4r/nusoap" ' . 
-'target="_blank">Github</a></div>';
+'target="_blank">GitHub<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup></a></div>';
 
                 break;
                 case 'PREVIEW_RESOURCE':
@@ -22376,14 +22517,14 @@ $css_data['copy_a'] .
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -22572,7 +22713,8 @@ $css_data['copy_a'] .
                          *
                          */
                         $R_html = '<span ' . $css_data['title'] . 
-                        '>Microseconds Runtime Sleep Function - NuSOAP</span>';
+                        '>Microseconds Runtime Sleep Function - NuSOAP<sup ' . 
+                        $css_data['reg_mark'] . '>&reg;</sup></span>';
 
                 break;
                 case 'CONSTRUCTOR_FUNCTION':
@@ -22762,8 +22904,8 @@ $css_data['copy_a'] .
                          * 5
                          *
                          */
-                        $R_text = 'NuSOAP is a rewrite of SOAPx4, provided 
-by NuSphere and Dietrich Ayala. 
+                        $R_text = 'NuSOAP(R) is a rewrite of SOAPx4, provided 
+by NuSphere(R) and Dietrich Ayala. 
 
 It is a set of PHP classes - no PHP 
 extensions required - that allow 
@@ -22801,10 +22943,12 @@ and HTTP 1.0/1.1.';
                         $R_html = '<div ' . $css_data['description'] . 
                         '><a ' . $css_data['copy_a'] . 
                         ' href="https://github.com/f00b4r/nusoap" target="_blank">' . 
-                        'NuSOAP</a> is a rewrite of <span ' . 
+                        'NuSOAP<sup ' . 
+                        $css_data['reg_mark'] . '>&reg;</sup></a> is a rewrite of <span ' . 
                         $css_data['soap'] . '>SOAP</span>x4, provided 
                         by <a ' . $css_data['copy_a'] . ' href="http://www.nusphere.com" ' . 
-                        'target="_blank">NuSphere</a> and <a ' . 
+                        'target="_blank">NuSphere<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup></a> and <a ' . 
                         $css_data['copy_a'] . ' href="http://dietrich.ganx4.com/nusoap" ' . 
                         'target="_blank">Dietrich Ayala</a>. 
 
@@ -22821,10 +22965,12 @@ and HTTP 1.0/1.1.
 <div ' . $css_data['line_break'] . '><br><br></div>
 <a ' . $css_data['copy_a'] . 
 ' href="https://github.com/f00b4r/nusoap" ' . 
-'target="_blank">NuSOAP</a> on <a ' . 
+'target="_blank">NuSOAP<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup></a> on <a ' . 
 $css_data['copy_a'] . 
 ' href="https://github.com/f00b4r/nusoap" ' . 
-'target="_blank">Github</a></div>';
+'target="_blank">GitHub<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup></a></div>';
 
                 break;
                 case 'PREVIEW_RESOURCE':
@@ -23004,14 +23150,14 @@ $css_data['copy_a'] .
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -23641,14 +23787,14 @@ SQL Server 2012 LocalDB can be
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -24275,14 +24421,14 @@ found at <a ' . $css_data['copy_a'] .
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -24962,14 +25108,14 @@ which are freely available.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -25570,14 +25716,14 @@ things out from the midst of the worthless.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -26514,14 +26660,14 @@ ole buddy. - From J5
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -27462,14 +27608,14 @@ best, J5! - From J5</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -28417,14 +28563,14 @@ drinking buddy, J5,...who would have turned
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -29393,14 +29539,14 @@ the bucket back in August.
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -30405,14 +30551,14 @@ Wednesday, July 24, 2024 @ 0420 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -31086,14 +31232,14 @@ Last Modified: Thursday, February 12, 2026 @ 2158 hrs.';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -31713,14 +31859,14 @@ Thursday, August 1, 2024 @ 2323 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -32343,14 +32489,14 @@ Wednesday, July 24, 2024 @ 0625 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -33004,14 +33150,14 @@ Thursday, August 29, 2024 @ 0149 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -33660,14 +33806,14 @@ Thursday, August 29, 2024 @ 0406 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -34146,15 +34292,15 @@ Source: <a ' . $css_data['copy_a'] .
 Scott
 
 <div ' . $css_data['line_break'] . '><br><br></div>
-SOURCE  :: <a ' . $css_data['copy_a'] . 
+SOURCE&nbsp;&nbsp;:: <a ' . $css_data['copy_a'] . 
 ' href="https://stackoverflow.com/questions/1846202/' . 
 'php-how-to-generate-a-random-unique-alphanumeric-string" target="_blank">' . 
 'https://stackoverflow.com/questions/1846202/' . 
 'php-how-to-generate-a-random-unique-alphanumeric-string</a><br>
-COMMENT :: <a ' . $css_data['copy_a'] . 
+COMMENT&nbsp;:: <a ' . $css_data['copy_a'] . 
 ' href="https://stackoverflow.com/a/13733588" target="_blank">' . 
 'https://stackoverflow.com/a/13733588</a><br>
-AUTHOR  :: <a ' . $css_data['copy_a'] . 
+AUTHOR&nbsp;&nbsp;:: <a ' . $css_data['copy_a'] . 
 ' href="https://stackoverflow.com/users/1698153/scott" target="_blank">' . 
 'https://stackoverflow.com/users/1698153/scott</a></div>';
 
@@ -34460,14 +34606,14 @@ AUTHOR  :: <a ' . $css_data['copy_a'] .
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -34951,15 +35097,15 @@ Source: <a ' . $css_data['copy_a'] .
 Scott 
 
 <div ' . $css_data['line_break'] . '><br><br></div>
-SOURCE  :: <a ' . $css_data['copy_a'] . 
+SOURCE&nbsp;&nbsp;:: <a ' . $css_data['copy_a'] . 
 ' href="https://stackoverflow.com/questions/1846202/' . 
 'php-how-to-generate-a-random-unique-alphanumeric-string" target="_blank">' . 
 'https://stackoverflow.com/questions/1846202/' . 
 'php-how-to-generate-a-random-unique-alphanumeric-string</a><br>
-COMMENT :: <a ' . $css_data['copy_a'] . 
+COMMENT&nbsp;:: <a ' . $css_data['copy_a'] . 
 ' href="https://stackoverflow.com/a/13733588" target="_blank">' . 
 'https://stackoverflow.com/a/13733588</a><br>
-AUTHOR  :: <a ' . $css_data['copy_a'] . 
+AUTHOR&nbsp;&nbsp;:: <a ' . $css_data['copy_a'] . 
 ' href="https://stackoverflow.com/users/1698153/scott" target="_blank">' . 
 'https://stackoverflow.com/users/1698153/scott</a></div>';
 
@@ -35261,14 +35407,14 @@ AUTHOR  :: <a ' . $css_data['copy_a'] .
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -35928,14 +36074,14 @@ Sunday, September 1, 2024 @ 0626 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -36608,14 +36754,14 @@ Tuesday, September 10, 2024 @ 0225 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -37261,14 +37407,14 @@ Friday, September 13, 2024 @ 0748 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -37909,14 +38055,14 @@ Friday, September 13, 2024 @ 0812 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -38566,14 +38712,14 @@ Saturday, September 14, 2024 @ 0230 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -39220,14 +39366,14 @@ Saturday, September 14, 2024 @ 0212 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -39814,14 +39960,14 @@ Saturday, September 14, 2024 @ 0249 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -40930,14 +41076,14 @@ Saturday, September 14, 2024 @ 0249 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -41577,14 +41723,14 @@ content management.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -42271,14 +42417,14 @@ Endpoint (WSDL).</span>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -42907,14 +43053,14 @@ Monday, July 29, 2024 @ 1523 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -43548,14 +43694,14 @@ Thursday, August 8, 2024 @ 0320 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -44218,14 +44364,14 @@ Monday, July 29, 2024 @ 0809 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -44843,14 +44989,14 @@ Tuesday, July 30, 2024 @ 0748 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -45551,14 +45697,14 @@ Monday, July 22, 2024 @ 0838 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -46242,14 +46388,14 @@ licensing details.</li></ol></div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -46892,14 +47038,14 @@ Thursday, August 27, 2026 @ 2302 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS |
@@ -47532,14 +47678,14 @@ Friday, August 28, 2026 @ 0801 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS |
@@ -48179,14 +48325,14 @@ Friday, August 28, 2026 @ 1010 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS |
@@ -48807,14 +48953,14 @@ will support at runtime.
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -49436,14 +49582,14 @@ Monday, July 29, 2024 @ 1527 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -50058,14 +50204,14 @@ at runtime.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -50688,14 +50834,14 @@ and email.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -51339,14 +51485,14 @@ Monday, July 22, 2024 @ 0843 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -51725,11 +51871,11 @@ R :: Runtime
         system default. 
 
 O :: Simple Object Access 
-     Protocol (NuSOAP 0.9.5, 
+     Protocol (NuSOAP(R) 0.9.5, 
      SOAP 1.1)
         Some of the standards 
         implemented in whole or 
-        part by NuSOAP:
+        part by NuSOAP(R):
          - SOAP 1.1 (http://www.w3.org/TR/2000/NOTE-SOAP-20000508/)
          - WSDL 1.1 (http://www.w3.org/TR/2001/NOTE-wsdl-20010315)
          - SOAP Messages 
@@ -51938,15 +52084,14 @@ as follows:
         system default.</blockquote></li>
 
 <li ' . $css_data['li'] . '>O :: Simple Object Access 
-     Protocol (NuSOAP 0.9.5, 
+     Protocol (NuSOAP<sup ' . 
+     $css_data['reg_mark'] . '>&reg;</sup> 0.9.5, 
      <span ' . $css_data['soap'] . '>SOAP</span> 1.1)
         <blockquote ' . $css_data['blockquote'] . '>
-        O :: Simple Object Access 
-             Protocol (NuSOAP 0.9.5, 
-             <span ' . $css_data['soap'] . '>SOAP</span> 1.1)
                 Some of the standards 
                 implemented in whole or 
-                part by NuSOAP:
+                part by NuSOAP<sup ' . 
+                $css_data['reg_mark'] . '>&reg;</sup>:
                  <ul ' . $css_data['ul'] . '>
                   <li ' . $css_data['li'] . '><a ' . 
                     $css_data['copy_a'] . 
@@ -52304,14 +52449,14 @@ GPHSJCDROMF
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -52954,14 +53099,14 @@ Monday, July 22, 2024 @ 1005 hrs.';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -53609,14 +53754,14 @@ Monday, July 22, 2024 @ 1024 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -54019,11 +54164,11 @@ R :: Runtime
         system default. 
 
 O :: Simple Object Access 
-     Protocol (NuSOAP 0.9.5, 
+     Protocol (NuSOAP(R) 0.9.5, 
      SOAP 1.1)
         Some of the standards 
         implemented in whole or 
-        part by NuSOAP:
+        part by NuSOAP(R):
          - SOAP 1.1 (http://www.w3.org/TR/2000/NOTE-SOAP-20000508/)
          - WSDL 1.1 (http://www.w3.org/TR/2001/NOTE-wsdl-20010315)
          - SOAP Messages 
@@ -54256,15 +54401,14 @@ $css_data['crnrstn'] . '>C<span ' . $css_data['crnrstn_R'] .
         system default.</blockquote></li>
 
 <li ' . $css_data['li'] . '>O :: Simple Object Access 
-     Protocol (NuSOAP 0.9.5, 
+     Protocol (NuSOAP<sup ' . 
+     $css_data['reg_mark'] . '>&reg;</sup> 0.9.5, 
      <span ' . $css_data['soap'] . '>SOAP</span> 1.1)
         <blockquote ' . $css_data['blockquote'] . '>
-    O :: Simple Object Access 
-         Protocol (NuSOAP 0.9.5, 
-         <span ' . $css_data['soap'] . '>SOAP</span> 1.1)
             Some of the standards 
             implemented in whole or 
-            part by NuSOAP:
+            part by NuSOAP<sup ' . 
+            $css_data['reg_mark'] . '>&reg;</sup>:
              <ul ' . $css_data['ul'] . '>
               <li ' . $css_data['li'] . '><a ' . $css_data['copy_a'] . 
             ' href="http://www.w3.org/TR/2000/NOTE-SOAP-20000508/" ' . 
@@ -54624,14 +54768,14 @@ GPHSJCDROMF
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -55279,14 +55423,14 @@ Monday, July 22, 2024 @ 1104 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -55922,14 +56066,14 @@ Monday, July 22, 2024 @ 1111 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -56574,14 +56718,14 @@ Monday, July 22, 2024 @ 1132 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -57220,14 +57364,14 @@ Monday, July 22, 2024 @ 1142 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -57621,11 +57765,11 @@ R :: Runtime
         system default. 
 
 O :: Simple Object Access 
-     Protocol (NuSOAP 0.9.5, 
+     Protocol (NuSOAP(R) 0.9.5, 
      SOAP 1.1)
         Some of the standards 
         implemented in whole or 
-        part by NuSOAP:
+        part by NuSOAP(R):
          - SOAP 1.1 (http://www.w3.org/TR/2000/NOTE-SOAP-20000508/)
          - WSDL 1.1 (http://www.w3.org/TR/2001/NOTE-wsdl-20010315)
          - SOAP Messages 
@@ -57878,15 +58022,14 @@ as follows:
         system default.</blockquote></li>
 
 <li ' . $css_data['li'] . '>O :: Simple Object Access 
-     Protocol (NuSOAP 0.9.5, 
+     Protocol (NuSOAP<sup ' . 
+     $css_data['reg_mark'] . '>&reg;</sup> 0.9.5, 
      <span ' . $css_data['soap'] . '>SOAP</span> 1.1) 
         <blockquote ' . $css_data['blockquote'] . '>
-        O :: Simple Object Access 
-             Protocol (NuSOAP 0.9.5, 
-             <span ' . $css_data['soap'] . '>SOAP</span> 1.1) 
                 Some of the standards 
                 implemented in whole or 
-                part by NuSOAP: 
+                part by NuSOAP<sup ' . 
+                $css_data['reg_mark'] . '>&reg;</sup>: 
                  <ul ' . $css_data['ul'] . '>
                   <li ' . $css_data['li'] . '><a ' . 
                     $css_data['copy_a'] . ' href="http://www.w3.org/TR/2000/' . 
@@ -58270,14 +58413,14 @@ $css_data['crnrstn_R'] . '>R</span></span>_channel_ALL<br>
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -58902,14 +59045,14 @@ Monday, July 22, 2024 @ 1234 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -59538,14 +59681,14 @@ Monday, July 22, 2024 @ 0937 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -60181,14 +60324,14 @@ Monday, July 22, 2024 @ 0953 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -60811,7 +60954,7 @@ $css_data['reg_mark'] . '>&reg;</sup></span>.</span>';
  *                  class library that will 
  *                  facilitate and spread (via a 
  *                  SOAP services layer powered by 
- *                  NuSOAP v1.124) the operations of 
+ *                  NuSOAP® v1.124) the operations of 
  *                  a web application across 
  *                  multiple servers or environments 
  *                  (e.g. localhost, stage, preprod, 
@@ -61157,7 +61300,8 @@ $css_data['crnrstn'] . '>C<span ' . $css_data['crnrstn_R'] .
  *                  facilitate and spread (via a <br>
  *                  <span ' . $css_data['soap'] . 
 '>SOAP</span> services layer powered by <br>
- *                  NuSOAP v1.124) the operations of <br>
+ *                  NuSOAP<sup ' . 
+                    $css_data['reg_mark'] . '>&reg;</sup> v1.124) the operations of <br>
  *                  a web application across <br>
  *                  multiple servers or environments <br>
  *                  (e.g. localhost, stage, preprod, <br>
@@ -61388,14 +61532,14 @@ $css_data['lightbox_helper'] . '>oLightbox_Helper</span> = NULL){}</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -62031,14 +62175,14 @@ Monday, July 22, 2024 @ 1303 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -62676,14 +62820,14 @@ Monday, July 22, 2024 @ 1302 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -63325,14 +63469,14 @@ Monday, July 22, 2024 @ 1304 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -63968,14 +64112,14 @@ Monday, July 22, 2024 @ 1257 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -64609,14 +64753,14 @@ Monday, July 22, 2024 @ 1252 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -65259,14 +65403,14 @@ Monday, July 22, 2024 @ 1301 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -65941,14 +66085,14 @@ Tuesday, July 30, 2024 @ 0734 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -66581,14 +66725,14 @@ Tuesday, July 30, 2024 @ 0741 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -67224,14 +67368,14 @@ Thursday, August 6, 2026 @ 0213 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -67527,7 +67671,7 @@ class will own for CRNRSTN ::
   using a new data type derived
   from the bitmask integer state
   (bit flip) management technology
-  of Icy Digital ITCC. We are
+  of Icy Digital ITCC(R). We are
   not "setting values"
   here, boys,
 
@@ -67623,7 +67767,8 @@ class will own for <span ' . $css_data['crnrstn'] .
   using a new data type derived
   from the bitmask integer state
   (bit flip) management technology
-  of <span ' . $css_data['icy_digitalitcc'] . '>Icy Digital ITCC</span>. We are
+  of <span ' . $css_data['icy_digitalitcc'] . '>Icy Digital ITCC<sup ' . 
+  $css_data['reg_mark'] . '>&reg;</sup></span>. We are
   not &quot;setting values&quot;
   here, boys,</li>
 
@@ -67938,14 +68083,14 @@ Saturday, July 13, 2024 @ 2156 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -68909,14 +69054,14 @@ $css_data['eVifweb_V'] . '>V</span>ifweb {}</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -69699,14 +69844,14 @@ Monday, July 22, 2024 @ 2359 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -69890,7 +70035,8 @@ Monday, July 22, 2024 @ 2359 hrs.</div>';
                         '<span ' . $css_data['soap'] . '>SOAP</span> ' . 
                         'Services Layer (CLR-SSL) <span ' . 
                         $css_data['icy_digitalitcc'] . '>Icy</span> ' . 
-                        'Digital ITCC Bitmask ' . 
+                        'Digital ITCC<sup ' . 
+                        $css_data['reg_mark'] . '>&reg;</sup> Bitmask ' . 
                         'Integer State (Bit Flip) ' . 
                         'Management Services Layer ' . 
                         'Class Object</span>';
@@ -70422,14 +70568,14 @@ $css_data['copy_a'] .
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -71044,14 +71190,14 @@ Tuesday July 23, 2024 @ 0042 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -72083,14 +72229,14 @@ Monday, August 5, 2024 @ 0352 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -72731,14 +72877,14 @@ Tuesday, July 22, 2024 @ 0105 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -73451,14 +73597,14 @@ Tuesday, July, 22, 2024 @ 0125 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -74084,14 +74230,14 @@ Tuesday, July 30, 2024 @ 0621 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -74737,14 +74883,14 @@ Tuesday, July 30, 2024 @ 0720 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -75394,14 +75540,14 @@ Tuesday, July 30, 2024 @ 0705 hrs.
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -75680,7 +75826,7 @@ output profiles are
 represented in the 
 system by the following 
 integer constants or 
-Icy Digital ITCC 
+Icy Digital ITCC(R) 
 bitwise computations: 
 
 CRNRSTN_LOG_SCREEN
@@ -75760,7 +75906,8 @@ output profiles are
 represented in the 
 system by the following 
 integer constants or 
-Icy Digital ITCC 
+Icy Digital ITCC<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup> 
 bitwise computations: 
 
 <div ' . $css_data['line_break'] . '><br><br></div>
@@ -76101,14 +76248,14 @@ Last Modified: Saturday, March 14, 2026 @ 0311 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -76397,7 +76544,7 @@ output profiles are
 represented in the 
 system by the following 
 integer constants or 
-Icy Digital ITCC 
+Icy Digital ITCC(R) 
 bitwise computations: 
 
 CRNRSTN_LOG_SCREEN
@@ -76472,7 +76619,8 @@ output profiles are
 represented in the 
 system by the following 
 integer constants or 
-Icy Digital ITCC 
+Icy Digital ITCC<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup> 
 bitwise computations: 
 
 <div ' . $css_data['line_break'] . '><br><br></div>
@@ -76822,14 +76970,14 @@ Last Modified: Saturday, March 14, 2026 @ 0311 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -77118,7 +77266,7 @@ output profiles are
 represented in the 
 system by the following 
 integer constants or 
-Icy Digital ITCC 
+Icy Digital ITCC(R) 
 bitwise computations: 
 
 CRNRSTN_LOG_SCREEN
@@ -77201,7 +77349,8 @@ output profiles are
 represented in the 
 system by the following 
 integer constants or 
-Icy Digital ITCC 
+Icy Digital ITCC<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup> 
 bitwise computations: 
 
 <div ' . $css_data['line_break'] . '><br><br></div>
@@ -77552,14 +77701,14 @@ Last Modified: Saturday, March 14, 2026 @ 0311 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -77839,7 +77988,7 @@ output profiles are
 represented in the 
 system by the following 
 integer constants or 
-Icy Digital ITCC 
+Icy Digital ITCC(R) 
 bitwise computations: 
 
 CRNRSTN_LOG_SCREEN
@@ -77921,7 +78070,8 @@ output profiles are
 represented in the 
 system by the following 
 integer constants or 
-Icy Digital ITCC 
+Icy Digital ITCC<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup> 
 bitwise computations: 
 
 <div ' . $css_data['line_break'] . '><br><br></div>
@@ -78265,14 +78415,14 @@ Last Modified: Saturday, March 14, 2026 @ 0311 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -78550,7 +78700,7 @@ output profiles are
 represented in the 
 system by the following 
 integer constants or 
-Icy Digital ITCC 
+Icy Digital ITCC(R) 
 bitwise computations: 
 
 CRNRSTN_LOG_SCREEN
@@ -78632,7 +78782,8 @@ output profiles are
 represented in the 
 system by the following 
 integer constants or 
-Icy Digital ITCC 
+Icy Digital ITCC<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup> 
 bitwise computations: 
 
 
@@ -78983,14 +79134,14 @@ Last Modified: Saturday, March 14, 2026 @ 0311 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -79783,14 +79934,14 @@ Last Modified:
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -80530,14 +80681,14 @@ Monday, July 29, 2024 @ 1358 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -81161,14 +81312,14 @@ Tuesday, July 30, 2024 @ 0527 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -81775,14 +81926,14 @@ Monday, July 29, 2024 @ 1317 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -82758,14 +82909,14 @@ Tuesday, July 2, 2024 @ 0755 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -83444,14 +83595,14 @@ Tuesday, July 2, 2024 @ 0600 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -84083,14 +84234,14 @@ Monday, July 29, 2024 @ 1324 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -84795,14 +84946,14 @@ Monday, August 26, 2024 @ 0244 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -85440,14 +85591,14 @@ Tuesday, July 30, 2024 @ 0804 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -86092,14 +86243,14 @@ Tuesday, July 2, 2024 @ 0721 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -86721,14 +86872,14 @@ Tuesday, July 30, 2024 @ 1410 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -87354,14 +87505,14 @@ Tuesday, July 30, 2024 @ 1422 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -88056,14 +88207,14 @@ Wednesday, July 24, 2024 @ 0311 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -88706,14 +88857,14 @@ Tuesday, July 30, 2024 @ 1356 hrs.
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -89345,14 +89496,14 @@ Tuesday, July 2, 2024 @ 0740 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -90050,14 +90201,14 @@ Friday, July 26, 2024 @ 0244 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -90678,14 +90829,14 @@ Tuesday, July 2, 2024 @ 0820 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -91303,14 +91454,14 @@ Tuesday, July 2, 2024 @ 0828 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -91972,14 +92123,14 @@ Tuesday, July 16, 2024 @ 0420 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -92583,14 +92734,14 @@ Thursday, August 1, 2024 @ 0648 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -93245,14 +93396,14 @@ Monday, July 29, 2024 @ 0819 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -93886,14 +94037,14 @@ Monday, July 29, 2024 @ 0801 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -94642,14 +94793,14 @@ Tuesday, July 23, 2024 @ 2314 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -95302,14 +95453,14 @@ among other things:
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -95917,14 +96068,14 @@ HTML web content.</span>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -96540,14 +96691,14 @@ page assembly architecture.</span>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -97208,14 +97359,14 @@ Thursday August 15, 2024 @ 0129 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -97917,14 +98068,14 @@ Wednesday, August 14, 2024 @ 2207 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -98644,14 +98795,14 @@ Friday, July 26, 2024 @ 1216 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -99258,14 +99409,14 @@ $css_data['crnrstn_R'] . '>R</span>NRSTN ::</span> ' .
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -99896,14 +100047,14 @@ Monday, July 29, 2024 @ 0815 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -100513,14 +100664,14 @@ state controller.</span>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -101136,14 +101287,14 @@ Tuesday, July 30, 2024 @ 1439 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -101778,14 +101929,14 @@ Tuesday, July 30, 2024 @ 1453 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -102091,7 +102242,7 @@ Decoupled Data Object (MC-DDO)
 is complete, the integer
 constants that will be driving
 the channel switching on the
-Icy Digital ITCC Bitwise PHP
+Icy Digital ITCC(R) Bitwise PHP
 Technology will need to be
 tested and strengthened to
 honor all the bitwise
@@ -102176,7 +102327,8 @@ Decoupled Data Object (MC-DDO)
 is complete, the integer
 constants that will be driving
 the channel switching on the
-Icy Digital ITCC Bitwise PHP
+Icy Digital ITCC<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup> Bitwise PHP
 Technology will need to be
 tested and strengthened to
 honor all the bitwise
@@ -102480,14 +102632,14 @@ Monday, July 29, 2024 @ 1142 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -103121,14 +103273,14 @@ Monday, July 29, 2024 @ 0950 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -103755,14 +103907,14 @@ Monday, May 11, 2026 @ 0342 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -104387,14 +104539,14 @@ Monday, May 11, 2026 @ 0340 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -105011,14 +105163,14 @@ Thursday, July 9, 2026 @ 1409 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS |
@@ -105637,14 +105789,14 @@ Thursday, July 9, 2026 @ 1444 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS |
@@ -106265,14 +106417,14 @@ Thursday, July 9, 2026 @ 1454 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS |
@@ -107025,14 +107177,14 @@ Monday, July 29, 2024 @ 1115 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -107676,14 +107828,14 @@ Tuesday, July, 30, 2024 @ 0008 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -108315,14 +108467,14 @@ Friday, July, 26, 2024 @ 0521 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -108962,14 +109114,14 @@ Friday, July 26, 2024 @ 0653 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -109621,14 +109773,14 @@ Friday, July 26, 2024 @ 0445 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -110257,14 +110409,14 @@ Friday, July 26, 2024 @ 0546 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -110900,14 +111052,14 @@ Friday, July 26, 2024 @ 0637 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -111545,14 +111697,14 @@ Friday, July 26, 2024 @ 0538 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -112251,14 +112403,14 @@ Friday, July 26, 2024 @ 1045 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -112920,14 +113072,14 @@ Friday, July 26, 2024 @ 0846 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -113677,14 +113829,14 @@ Friday, July 26, 2024 @ 0711 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -114397,14 +114549,14 @@ Friday, July 26, 2024 @ 0937 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -115038,14 +115190,14 @@ Wednesday, July 24, 2024 @ 0250 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -115745,14 +115897,14 @@ Wednesday, July 24, 2024 @ 0235 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -116447,14 +116599,14 @@ Wednesday, July 24, 2024 @ 0240 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -117114,14 +117266,14 @@ Monday, July 29, 2024 @ 1441 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -117404,12 +117556,12 @@ The CRNRSTN :: Lightsaber
 RoCEv2 SOAP Services Layer 
 (CLR-SSL) Highway of 
 the King is the straightest
-path to a perfectly PHPMailer
+path to a perfectly PHPMailer(R)
 configurable SOAP email proxy. 
 
 This is a SOAP managed email
 send architecture that is
-ALL PHPMailer settings
+ALL PHPMailer(R) settings
 overridable through the
 NuSOAP PHP SOAP WebKit
 powered SOAP service. 
@@ -117462,14 +117614,16 @@ The <span ' . $css_data['crnrstn'] .
 '>SOAP</span> Services Layer 
 (CLR-SSL) Highway of
 the King is the straightest
-path to a perfectly PHPMailer
+path to a perfectly PHPMailer<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup>
 configurable <span ' . $css_data['soap'] . 
 '>SOAP</span> email proxy. 
 
 This is a <span ' . $css_data['soap'] . 
 '>SOAP</span> managed email
 send architecture that is
-ALL PHPMailer settings
+ALL PHPMailer<sup ' . 
+$css_data['reg_mark'] . '>&reg;</sup> settings
 overridable through the
 NuSOAP <span ' . $css_data['php'] . 
 '>PHP</span> <span ' . $css_data['soap'] . 
@@ -117779,14 +117933,14 @@ Monday, July 29, 2024 @ 1417 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -118468,14 +118622,14 @@ Monday, July 19, 2024 @ 1448 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -119093,14 +119247,14 @@ Saturday, October 28, 2023 @ 0253 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -119717,14 +119871,14 @@ Tuesday, July 30, 2024 @ 0555 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -120439,14 +120593,14 @@ Tuesday, July 30, 2024 @ 0655 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -121076,14 +121230,14 @@ Monday, July 29, 2024 @ 0754 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -121955,14 +122109,14 @@ Monday, July 29, 2024 @ 0605 hrs.
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -122632,14 +122786,14 @@ Monday, July 29, 2024 @ 0526 hrs.
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -123366,14 +123520,14 @@ Monday, July 29, 2024 @ 0500 hrs.
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -124017,14 +124171,14 @@ Monday, July 29, 2024 @ 0836 hrs.
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -124662,14 +124816,14 @@ Monday, July, 29, 2024 @ 0506 hrs.
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -125302,14 +125456,14 @@ Monday, July 29, 2025 @ 0453 hrs.
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -126338,14 +126492,14 @@ Wednesday, July 24, 2024 @ 0420 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -126956,14 +127110,14 @@ Tuesday, November 11, 2025 @ 0643 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -127574,14 +127728,14 @@ Tuesday, November 11, 2025 @ 0652 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -128189,14 +128343,14 @@ Tuesday, November 11, 2025 @ 0701 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -128805,14 +128959,14 @@ Tuesday, November 11, 2025 @ 0711 hrs.</div>';
                             $sec              = $tod['sec'];
                             $usec             = $tod['usec'];
                             $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                            $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                            $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                             $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                                 '.' . \sprintf('%06d', $usec) . 
                                                 '] [func ' . 
                                                 __FUNCTION__ . '] [lnum ' . 
                                                 __LINE__ . '] [rtime ' . 
-                                                \substr($timediff, 0, -8) . 
-                                                '] ';
+                                                \substr($delta_time, 0, -8) . 
+                                                ' secs] ';
                             \openlog(
                                 $syslog_prefix, 
                                 \LOG_CONS | 
@@ -128872,14 +129026,14 @@ Tuesday, November 11, 2025 @ 0711 hrs.</div>';
                     $sec              = $tod['sec'];
                     $usec             = $tod['usec'];
                     $micro_time_float = $sec . '.' . \sprintf('%06d', $usec);
-                    $timediff         = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
+                    $delta_time       = (float) $micro_time_float - $_SERVER['REQUEST_TIME_FLOAT'];
                     $syslog_prefix    = 'R :: [' . \strftime('%Y-%m-%d %H:%M:%S', $sec) . 
                                         '.' . \sprintf('%06d', $usec) . 
                                         '] [func ' . 
                                         __FUNCTION__ . '] [lnum ' . 
                                         __LINE__ . '] [rtime ' . 
-                                        \substr($timediff, 0, -8) . 
-                                        '] ';
+                                        \substr($delta_time, 0, -8) . 
+                                        ' secs] ';
                     \openlog(
                         $syslog_prefix, 
                         \LOG_CONS | 

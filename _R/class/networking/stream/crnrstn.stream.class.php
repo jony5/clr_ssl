@@ -125,7 +125,7 @@
  *                  class library that will 
  *                  facilitate and spread (via a 
  *                  SOAP services layer powered by 
- *                  NuSOAP v1.124) the operations of 
+ *                  NuSOAP® v1.124) the operations of 
  *                  a web application across 
  *                  multiple servers or environments 
  *                  (e.g. localhost, stage, preprod, 
@@ -309,8 +309,15 @@ namespace CRNRSTN;
  * @package CRNRSTN
  *
  */
-class crnrstn_stream
+class crnrstn_stream extends crnrstn 
 {
+    /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
+     * Edit: We modified the crnrstn_stream 
+     *       class object by applying an 
+     *       extension of the crnrstn object. 
+     *       5 :: Saturday, November 21, 2026 @ 0525 hrs.
+     *
+     */
 
     /**
      * R :: Content pending.
@@ -345,32 +352,36 @@ class crnrstn_stream
         // https://www.php.net/manual/en/function.curl-init.php
         $opts = array(
             'http' => array (
-                'method'=>"POST",
-                'header'=>
-                    "Accept-language: en\r\n".
-                    "Content-type: application/x-www-form-urlencoded\r\n",
-                'content'=>http_build_query(array('foo'=>'bar'))
+                'method' => "POST",
+                'header' => 
+                    "Accept-language: en\r\n" . 
+                    "Content-type: application/x-www-form-urlencoded\r\n", 
+                'content' => \http_build_query(array('nonce' => $this->generate_new_key(26)))
             )
         );
 
-        $context = stream_context_create($opts);
+        $context = \stream_context_create($opts);
 
-        $fp = fopen($url, 'r', false, $context);
+        // Do not proceed without a valid resource.
+        if(\gettype($context) != 'resource')
+            return '';
+
+        $fp = \fopen($url, 'r', false, $context);
 
         $contents = '';
 
-        //
-        // SOURCE :: https://stackoverflow.com/questions/3308388/fopen-returns-resource-id-4
-        // COMMENT :: https://stackoverflow.com/a/3308463
-        // AUTHOR :: PHPology :: https://stackoverflow.com/users/383633/phpology
-        // https://www.php.net/manual/en/function.fread.php
-        while(!feof($fp)){
-
+        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
+         * SOURCE  :: https://stackoverflow.com/questions/3308388/fopen-returns-resource-id-4
+         * COMMENT :: https://stackoverflow.com/a/3308463
+         * AUTHOR  :: PHPology :: https://stackoverflow.com/users/383633/phpology
+         *
+         * https://www.php.net/manual/en/function.fread.php
+         *
+         */
+        while(!feof($fp))
             $contents .= fread($fp, 8192);
 
-        }
-
-        fclose($fp);
+        \fclose($fp);
 
         return $contents;
 

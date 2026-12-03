@@ -125,7 +125,7 @@
  *                  class library that will 
  *                  facilitate and spread (via a 
  *                  SOAP services layer powered by 
- *                  NuSOAP v1.124) the operations of 
+ *                  NuSOAP® v1.124) the operations of 
  *                  a web application across 
  *                  multiple servers or environments 
  *                  (e.g. localhost, stage, preprod, 
@@ -836,20 +836,20 @@ if(!\function_exists('_R_resource_return')){
                              $resource_filename;
 
         /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-         * The default timezone is 
+         * The default time zone is 
          * returned from here: 
          *
          * /_R/_config/defaults
          * /R_timezone_default
          * /crnrstn.R_timezone_default.runtime_exe.php
          *
-         * The return data is a timezone identifier, 
+         * The return data is a time zone identifier, 
          * like UTC, Africa/Lagos, Asia/Hong_Kong, 
          * or Europe/Lisbon. The list of valid 
          * identifiers is available. 
          *
          * Please see the list of supported 
-         * timezone identifiers:
+         * time zone identifiers:
          *
          * https://www.php.net/manual/en/timezones.php
          *
@@ -858,13 +858,13 @@ if(!\function_exists('_R_resource_return')){
          *
          */
         if(\is_file($tmp_obj_exe_path)) 
-            // Initialize $R_data with default timezone for the CLR-SSL. 
+            // Initialize $R_data with default time zone for the CLR-SSL. 
             require($tmp_obj_exe_path);
         else
             /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
              * If the file read fails, manually 
              * initialize $R_data with default 
-             * timezone for the CLR-SSL. 
+             * time zone for the CLR-SSL. 
              *
              *
              * 5 :: Monday, August 10, 2026 @ 1050 hrs.
@@ -876,7 +876,7 @@ if(!\function_exists('_R_resource_return')){
 
             $clr_ssl_msg = 'An error was experienced while ' . 
                            'attempting to set the default ' . 
-                           'timezone for ' . 
+                           'time zone for ' . 
                            __FUNCTION__ . 
                            '.';
 
@@ -905,7 +905,7 @@ if(!\function_exists('_R_resource_return')){
                                      __FUNCTION__ . '] [lnum ' . 
                                      __LINE__ . '] [rtime ' . 
                                      _R_wall_time() . 
-                                     '] ';
+                                     ' secs] ';
                     \openlog(
                         $syslog_prefix, 
                         \LOG_CONS | 
@@ -922,7 +922,7 @@ if(!\function_exists('_R_resource_return')){
                 case CRNRSTN_SYSTEM_TEST:
                 case CRNRSTN_DEBUG_ON:
                     /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                     * Database Integrations Pending. 
+                     * Database integrations pending. 
                      *
                      *
                      * 5 :: Sunday, May 17, 2026 @ 0754 hrs.
@@ -934,7 +934,7 @@ if(!\function_exists('_R_resource_return')){
                                      '] [lnum ' . 
                                      __LINE__ . '] [rtime ' . 
                                      _R_wall_time() . 
-                                     '] ';
+                                     ' secs] ';
                     $message_str_elipse = '...';
                     if(\strlen($clr_ssl_msg) < 31)
                         $message_str_elipse = '';
@@ -981,7 +981,7 @@ if(!\function_exists('_R_resource_return')){
          *
          * # C # R # N # R # S # T # N # :: # L # I # G # H # T
          * Edit: Copied _crnrstn_registry_resource_return() 
-         *       from the eVifweb Neural Network Data 
+         *       from the eVifweb® Neural Network Data 
          *       Center SysOps Script Generator index.php 
          *       and added a switch case for 
          *       'crnrstn_dom_proxy_iframe'. 
@@ -1216,7 +1216,7 @@ if(!\function_exists('_R_resource_return')){
                                          __FUNCTION__ . '] [lnum ' . 
                                          __LINE__ . '] [rtime ' . 
                                          _R_wall_time() . 
-                                         '] ';
+                                         ' secs] ';
                         \openlog(
                             $syslog_prefix, 
                             \LOG_CONS | 
@@ -1245,7 +1245,7 @@ if(!\function_exists('_R_resource_return')){
                                          '] [lnum ' . 
                                          __LINE__ . '] [rtime ' . 
                                          _R_wall_time() . 
-                                         '] ';
+                                         ' secs] ';
                         $message_str_elipse = '...';
                         if(\strlen($clr_ssl_msg) < 31)
                             $message_str_elipse = '';
@@ -1345,7 +1345,7 @@ if(!\function_exists('_R_resource_return')){
                                                  __FUNCTION__ . '] [lnum ' . 
                                                  __LINE__ . '] [rtime ' . 
                                                  _R_wall_time() . 
-                                                 '] ';
+                                                 ' secs] ';
                                 \openlog(
                                     $syslog_prefix, 
                                     \LOG_CONS | 
@@ -1374,7 +1374,7 @@ if(!\function_exists('_R_resource_return')){
                                                  '] [lnum ' . 
                                                  __LINE__ . '] [rtime ' . 
                                                  _R_wall_time() . 
-                                                 '] ';
+                                                 ' secs] ';
 
                                 $message_str_elipse = '...';
                                 if(\strlen($clr_ssl_msg) < 31)
@@ -1691,7 +1691,7 @@ if(!\function_exists('_R_resource_return')){
                                          __FUNCTION__ . '] [lnum ' . 
                                          __LINE__ . '] [rtime ' . 
                                          _R_wall_time() . 
-                                         '] ';
+                                         ' secs] ';
                         \openlog(
                             $syslog_prefix, 
                             \LOG_CONS | 
@@ -1720,7 +1720,7 @@ if(!\function_exists('_R_resource_return')){
                                          '] [lnum ' . 
                                          __LINE__ . '] [rtime ' . 
                                          _R_wall_time() . 
-                                         '] ';
+                                         ' secs] ';
 
                         $message_str_elipse = '...';
                         if(\strlen($clr_ssl_msg) < 31)
@@ -1820,7 +1820,7 @@ if(!\function_exists('_R_resource_return')){
                                                  __FUNCTION__ . '] [lnum ' . 
                                                  __LINE__ . '] [rtime ' . 
                                                  _R_wall_time() . 
-                                                 '] ';
+                                                 ' secs] ';
                                 \openlog(
                                     $syslog_prefix, 
                                     \LOG_CONS | 
@@ -1849,7 +1849,7 @@ if(!\function_exists('_R_resource_return')){
                                                  '] [lnum ' . 
                                                  __LINE__ . '] [rtime ' . 
                                                  _R_wall_time() . 
-                                                 '] ';
+                                                 ' secs] ';
 
                                 $message_str_elipse = '...';
                                 if(\strlen($clr_ssl_msg) < 31)
@@ -2163,7 +2163,7 @@ if(!\function_exists('_R_resource_return')){
                                          __FUNCTION__ . '] [lnum ' . 
                                          __LINE__ . '] [rtime ' . 
                                          _R_wall_time() . 
-                                         '] ';
+                                         ' secs] ';
                         \openlog(
                             $syslog_prefix, 
                             \LOG_CONS | 
@@ -2192,7 +2192,7 @@ if(!\function_exists('_R_resource_return')){
                                          '] [lnum ' . 
                                          __LINE__ . '] [rtime ' . 
                                          _R_wall_time() . 
-                                         '] ';
+                                         ' secs] ';
 
                         $message_str_elipse = '...';
                         if(\strlen($clr_ssl_msg) < 31)
@@ -2292,7 +2292,7 @@ if(!\function_exists('_R_resource_return')){
                                                  __FUNCTION__ . '] [lnum ' . 
                                                  __LINE__ . '] [rtime ' . 
                                                  _R_wall_time() . 
-                                                 '] ';
+                                                 ' secs] ';
                                 \openlog(
                                     $syslog_prefix, 
                                     \LOG_CONS | 
@@ -2321,7 +2321,7 @@ if(!\function_exists('_R_resource_return')){
                                                  '] [lnum ' . 
                                                  __LINE__ . '] [rtime ' . 
                                                  _R_wall_time() . 
-                                                 '] ';
+                                                 ' secs] ';
 
                                 $message_str_elipse = '...';
                                 if(\strlen($clr_ssl_msg) < 31)
@@ -2455,7 +2455,7 @@ if(!\function_exists('_R_resource_return')){
                  *       class object of the CRNRSTN :: 
                  *       Lightsaber RoCEv2 SOAP 
                  *       Services Layer (CLR-SSL)". 
-                 *       5 :: Sunay, May 17, 2026 @ 0914 hrs.
+                 *       5 :: Sunday, May 17, 2026 @ 0914 hrs.
                  *
                  */
                 return require($R_resp[$memory_pointer]['file_path']['new_obj_exe'][$R_resp[$memory_pointer]['software_default']]);
@@ -2623,7 +2623,7 @@ if(!\function_exists('_R_server_response')){
         <div style=\'width:96%; margin:0 0 0 0; ' . 
                 'padding:6px 2% 0 2%; color:#FFF; ' . 
                 'font-family:"trebuchet MS", Verdana, ' . 
-                'sans-serif;background-color:#BEBEBE; ' . 
+                'sans-serif; background-color:#BEBEBE; ' . 
                 'height:30px; line-height: 28px;\'><h1 ' . 
                 'style="font-size: 30px; overflow: ' . 
                 'hidden; height:23px; padding-top:7px; ' . 
@@ -2657,14 +2657,15 @@ if(!\function_exists('_R_server_response')){
 
 
         <!--
-        ASCII Artwork Generated by CRNRSTN :: Lightsaber v' .
+        # C # R # N # R # S # T # N # :: # L # I # G # H # T
+        ASCII Artwork Generated by CRNRSTN :: v' .
         $R_version . '
         Artwork Title :: Isometric3
         Timestamp :: ' . 
         $micro_ts . '
 
         Creative Source :: http://patorjk.com/software/taag/#p=display&f=Isometric3&t=CRNRSTN%20%3A%3A
-        Date :: Sunday, Jul 31, 2022 @ 0949 hrs. ::
+        Date :: Sunday, Jul 31, 2022 @ 0949 hrs.
         -->
         </pre></div>
 

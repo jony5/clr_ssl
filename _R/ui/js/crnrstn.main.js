@@ -17,7 +17,7 @@
  * Lightbox v2.12.0 was downloaded 
  * from Lokesh Dhakar at 
  * https://github.com/lokesh/lightbox2/tree/dev 
- * on Friday, March 6, 2026 @ 0033 hrs, 
+ * on Friday, March 6, 2026 @ 0033 hrs., 
  * and return new Lightbox() was changed 
  * to return new oCRNRSTN_JS(), and now R_JS(). 
  *
@@ -154,7 +154,7 @@
  *                  class library that will 
  *                  facilitate and spread (via a 
  *                  SOAP services layer powered by 
- *                  NuSOAP v1.124) the operations of 
+ *                  NuSOAP® v1.124) the operations of 
  *                  a web application across 
  *                  multiple servers or environments 
  *                  (e.g. localhost, stage, preprod, 
@@ -632,7 +632,7 @@ CRNRSTN :: Lightsaber oCRNRSTN_JS (now R_JS()) v1.00.0000
      * components on the 
      * page below. 
      *
-     * Github issue: https://github.com/lokesh/lightbox2/issues/663
+     * GitHub® issue: https://github.com/lokesh/lightbox2/issues/663
      *
      */
     $('<div id="lightboxOverlay" tabindex="-1" class="lightboxOverlay"></div><div id="lightbox" tabindex="-1" class="lightbox" role="dialog" aria-modal="true" aria-label="Image lightbox"><div class="lb-outerContainer"><div class="lb-container"><img class="lb-image" src="data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==" alt="" aria-describedby="lb-caption"/><div class="lb-nav"><a class="lb-prev" role="button" tabindex="0" aria-label="Previous image"></a><a class="lb-next" role="button" tabindex="0" aria-label="Next image"></a></div><div class="lb-loader"><a class="lb-cancel" role="button" tabindex="0"></a></div></div></div><div class="lb-dataContainer"><div class="lb-data"><div class="lb-details"><span id="lb-caption" class="lb-caption"></span><span class="lb-number" aria-live="polite"></span></div><div class="lb-closeContainer"><a class="lb-close" role="button" tabindex="0"></a></div></div></div></div>').appendTo($('body'));
@@ -2175,9 +2175,9 @@ CRNRSTN :: Lightsaber oCRNRSTN_JS (now R_JS()) v1.00.0000
     };
 
     /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-     * SOURCE :: https://stackoverflow.com/questions/14129953/how-to-encode-a-string-in-javascript-for-displaying-in-html
+     * SOURCE  :: https://stackoverflow.com/questions/14129953/how-to-encode-a-string-in-javascript-for-displaying-in-html
      * COMMENT :: https://stackoverflow.com/a/14130005
-     * AUTHOR :: j08691:: https://stackoverflow.com/users/616443/j08691
+     * AUTHOR  :: j08691:: https://stackoverflow.com/users/616443/j08691
      *
      */
     R_JS.prototype.html_entities = function(str){
@@ -2343,9 +2343,9 @@ window.setInterval = function (vCallback, nDelay /*, argumentToPass1, argumentTo
 };
 
 /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
- * SOURCE :: https://stackoverflow.com/questions/7790725/javascript-track-mouse-position
+ * SOURCE  :: https://stackoverflow.com/questions/7790725/javascript-track-mouse-position
  * COMMENT :: https://stackoverflow.com/a/7790764
- * AUTHOR :: T.J. Crowder :: https://stackoverflow.com/users/157247/t-j-crowder
+ * AUTHOR  :: T.J. Crowder :: https://stackoverflow.com/users/157247/t-j-crowder
  *
  */
 (function() {

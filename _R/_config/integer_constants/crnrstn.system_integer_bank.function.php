@@ -125,7 +125,7 @@
  *                  class library that will 
  *                  facilitate and spread (via a 
  *                  SOAP services layer powered by 
- *                  NuSOAP v1.124) the operations of 
+ *                  NuSOAP® v1.124) the operations of 
  *                  a web application across 
  *                  multiple servers or environments 
  *                  (e.g. localhost, stage, preprod, 
@@ -407,7 +407,7 @@ function _crnrstn_system_integer_bank(
                     multitude of browsers. With a combination of versatility and extensibility, jQuery has changed 
                     the way that millions of people write JavaScript.
                     <br><br>
-                    <a href="' . $R->return_sticky_link('https://github.com/jquery/jquery', 'crnrstn_docs_jquery_view_source_github') . '" target="_blank">View Source on GitHub.</a>
+                    <a href="' . $R->return_sticky_link('https://github.com/jquery/jquery', 'crnrstn_docs_jquery_view_source_github') . '" target="_blank">View Source on GitHub&reg;.</a>
                     <br><br>
                     <a href="' . $R->return_sticky_link('https://learn.jquery.com/about-jquery/how-jquery-works/', 'crnrstn_docs_jquery_how_jquery_works') . '" target="_blank">How jQuery Works.</a>
                     <br><br>
@@ -479,7 +479,7 @@ function _crnrstn_system_integer_bank(
                     simpler with an easy-to-use API that works across a multitude of browsers. With a combination of 
                     versatility and extensibility, jQuery has changed the way that millions of people write JavaScript.
                     <br><br>
-                    <a href="' . $R->return_sticky_link('https://github.com/jquery/jquery', 'crnrstn_docs_jquery_view_source_github') . '" target="_blank">View Source on GitHub.</a>
+                    <a href="' . $R->return_sticky_link('https://github.com/jquery/jquery', 'crnrstn_docs_jquery_view_source_github') . '" target="_blank">View Source on GitHub&reg;.</a>
                     <br><br>
                     <a href="' . $R->return_sticky_link('https://learn.jquery.com/about-jquery/how-jquery-works/', 'crnrstn_docs_jquery_how_jquery_works') . '" target="_blank">How jQuery Works.</a>
                     <br><br>
@@ -530,7 +530,7 @@ function _crnrstn_system_integer_bank(
                     simpler with an easy-to-use API that works across a multitude of browsers. With a combination of 
                     versatility and extensibility, jQuery has changed the way that millions of people write JavaScript.
                     <br><br>
-                    <a href="' . $R->return_sticky_link('https://github.com/jquery/jquery', 'crnrstn_docs_jquery_view_source_github') . '" target="_blank">View Source on GitHub.</a>
+                    <a href="' . $R->return_sticky_link('https://github.com/jquery/jquery', 'crnrstn_docs_jquery_view_source_github') . '" target="_blank">View Source on GitHub&reg;.</a>
                     <br><br>
                     <a href="' . $R->return_sticky_link('https://learn.jquery.com/about-jquery/how-jquery-works/', 'crnrstn_docs_jquery_how_jquery_works') . '" target="_blank">How jQuery Works.</a>
                     <br><br>
@@ -581,7 +581,7 @@ function _crnrstn_system_integer_bank(
                     simpler with an easy-to-use API that works across a multitude of browsers. With a combination of 
                     versatility and extensibility, jQuery has changed the way that millions of people write JavaScript.
                     <br><br>
-                    <a href="' . $R->return_sticky_link('https://github.com/jquery/jquery', 'crnrstn_docs_jquery_view_source_github') . '" target="_blank">View Source on GitHub.</a>
+                    <a href="' . $R->return_sticky_link('https://github.com/jquery/jquery', 'crnrstn_docs_jquery_view_source_github') . '" target="_blank">View Source on GitHub&reg;.</a>
                     <br><br>
                     <a href="' . $R->return_sticky_link('https://learn.jquery.com/about-jquery/how-jquery-works/', 'crnrstn_docs_jquery_how_jquery_works') . '" target="_blank">How jQuery Works.</a>
                     <br><br>
@@ -632,7 +632,7 @@ function _crnrstn_system_integer_bank(
                     simpler with an easy-to-use API that works across a multitude of browsers. With a combination of 
                     versatility and extensibility, jQuery has changed the way that millions of people write JavaScript.
                     <br><br>
-                    <a href="' . $R->return_sticky_link('https://github.com/jquery/jquery', 'crnrstn_docs_jquery_224_view_source_github') . '" target="_blank">View Source on GitHub.</a>
+                    <a href="' . $R->return_sticky_link('https://github.com/jquery/jquery', 'crnrstn_docs_jquery_224_view_source_github') . '" target="_blank">View Source on GitHub&reg;.</a>
                     <br><br>
                     <a href="' . $R->return_sticky_link('https://learn.jquery.com/about-jquery/how-jquery-works/', 'crnrstn_docs_jquery_how_jquery_224_works') . '" target="_blank">How jQuery Works.</a>
                     <br><br>
@@ -683,7 +683,7 @@ function _crnrstn_system_integer_bank(
                     simpler with an easy-to-use API that works across a multitude of browsers. With a combination of 
                     versatility and extensibility, jQuery has changed the way that millions of people write JavaScript.
                     <br><br>
-                    <a href="' . $R->return_sticky_link('https://github.com/jquery/jquery', 'crnrstn_docs_jquery_1124_view_source_github') . '" target="_blank">View Source on GitHub.</a>
+                    <a href="' . $R->return_sticky_link('https://github.com/jquery/jquery', 'crnrstn_docs_jquery_1124_view_source_github') . '" target="_blank">View Source on GitHub&reg;.</a>
                     <br><br>
                     <a href="' . $R->return_sticky_link('https://learn.jquery.com/about-jquery/how-jquery-works/', 'crnrstn_docs_jquery_1124_how_jquery_works') . '" target="_blank">How jQuery Works.</a>
                     <br><br>
@@ -734,7 +734,7 @@ function _crnrstn_system_integer_bank(
                     simpler with an easy-to-use API that works across a multitude of browsers. With a combination of 
                     versatility and extensibility, jQuery has changed the way that millions of people write JavaScript.
                     <br><br>
-                    <a href="' . $R->return_sticky_link('https://github.com/jquery/jquery', 'crnrstn_docs_jquery_1111_view_source_github') . '" target="_blank">View Source on GitHub.</a>
+                    <a href="' . $R->return_sticky_link('https://github.com/jquery/jquery', 'crnrstn_docs_jquery_1111_view_source_github') . '" target="_blank">View Source on GitHub&reg;.</a>
                     <br><br>
                     <a href="' . $R->return_sticky_link('https://learn.jquery.com/about-jquery/how-jquery-works/', 'crnrstn_docs_jquery_1111_how_jquery_works') . '" target="_blank">How jQuery Works.</a>
                     <br><br>
@@ -1013,7 +1013,7 @@ function _crnrstn_system_integer_bank(
                                                 'ui' . $R_os_path_dir_separator_char . 
                                                 'js' . $R_os_path_dir_separator_char . 
                                                 '_lib' . $R_os_path_dir_separator_char . 
-                                                'jquery_mobi' . $R_os_path_dir_separator_char . 
+                                                'jquery_mobile' . $R_os_path_dir_separator_char . 
                                                 '1.4.5';
             $R_meta[$R_int_flag['R_integer']] = $R_int_flag['CRNRSTN_JS_FRAMEWORK_JQUERY_MOBILE'];
             $R_meta[$R_int_flag['R_string']]  = 'CRNRSTN_JS_FRAMEWORK_JQUERY_MOBILE';
@@ -1120,7 +1120,7 @@ function _crnrstn_system_integer_bank(
                     <strong>Demos and usage instructions.</strong> Visit the <a href="' . $R->return_sticky_link('https://lokeshdhakar.com/projects/lightbox2/', 'crnrstn_docs_lightbox_homepage_2_11_3') . '" target="_blank">Lightbox homepage</a> 
                     to see examples, info on getting started, script options, how to get help, and more.
                     <br><br>
-                    <strong>Releases and Changelog.</strong> Viewable on the <a href="' . $R->return_sticky_link('https://github.com/lokesh/lightbox2/releases', 'crnrstn_docs_lightbox_github_releases_2_11_3') . '" target="_blank">Github Releases</a> 
+                    <strong>Releases and Changelog.</strong> Viewable on the <a href="' . $R->return_sticky_link('https://github.com/lokesh/lightbox2/releases', 'crnrstn_docs_lightbox_github_releases_2_11_3') . '" target="_blank">GitHub&reg; Releases</a> 
                     page Roadmap. View the <a href="' . $R->return_sticky_link('https://github.com/lokesh/lightbox2/blob/master/ROADMAP.md', 'crnrstn_docs_lightbox_roadmap_2_11_3') . '" target="_blank">Roadmap</a> 
                     for a peek at what is being planned for future releases.
                     <br><br>
@@ -1216,7 +1216,7 @@ function _crnrstn_system_integer_bank(
                     <strong>Demos and usage instructions.</strong> Visit the <a href="' . $R->return_sticky_link('https://lokeshdhakar.com/projects/lightbox2/', 'crnrstn_docs_lightbox_homepage_2_11_3') . '" target="_blank">Lightbox homepage</a> 
                     to see examples, info on getting started, script options, how to get help, and more.
                     <br><br>
-                    <strong>Releases and Changelog.</strong> Viewable on the <a href="' . $R->return_sticky_link('https://github.com/lokesh/lightbox2/releases', 'crnrstn_docs_lightbox_github_releases_2_11_3') . '" target="_blank">Github Releases</a> 
+                    <strong>Releases and Changelog.</strong> Viewable on the <a href="' . $R->return_sticky_link('https://github.com/lokesh/lightbox2/releases', 'crnrstn_docs_lightbox_github_releases_2_11_3') . '" target="_blank">GitHub&reg; Releases</a> 
                     page Roadmap. View the <a href="' . $R->return_sticky_link('https://github.com/lokesh/lightbox2/blob/master/ROADMAP.md', 'crnrstn_docs_lightbox_roadmap_2_11_3') . '" target="_blank">Roadmap</a> 
                     for a peek at what is being planned for future releases.
                     <br><br>
@@ -1307,7 +1307,7 @@ function _crnrstn_system_integer_bank(
                     <strong>Demos and usage instructions.</strong> Visit the <a href="' . $R->return_sticky_link('https://lokeshdhakar.com/projects/lightbox2/', 'crnrstn_docs_lightbox_homepage_2_11_3') . '" target="_blank">Lightbox homepage</a> 
                     to see examples, info on getting started, script options, how to get help, and more.
                     <br><br>
-                    <strong>Releases and Changelog.</strong> Viewable on the <a href="' . $R->return_sticky_link('https://github.com/lokesh/lightbox2/releases', 'crnrstn_docs_lightbox_github_releases_2_11_3') . '" target="_blank">Github Releases</a> 
+                    <strong>Releases and Changelog.</strong> Viewable on the <a href="' . $R->return_sticky_link('https://github.com/lokesh/lightbox2/releases', 'crnrstn_docs_lightbox_github_releases_2_11_3') . '" target="_blank">GitHub&reg; Releases</a> 
                     page Roadmap. View the <a href="' . $R->return_sticky_link('https://github.com/lokesh/lightbox2/blob/master/ROADMAP.md', 'crnrstn_docs_lightbox_roadmap_2_11_3') . '" target="_blank">Roadmap</a> 
                     for a peek at what is being planned for future releases.
                     <br><br>
@@ -1384,7 +1384,7 @@ function _crnrstn_system_integer_bank(
                     <strong>Demos and usage instructions.</strong> Visit the <a href="' . $R->return_sticky_link('https://lokeshdhakar.com/projects/lightbox2/', 'crnrstn_docs_lightbox_homepage_2_11_3') . '" target="_blank">Lightbox homepage</a> 
                     to see examples, info on getting started, script options, how to get help, and more.
                     <br><br>
-                    <strong>Releases and Changelog.</strong> Viewable on the <a href="' . $R->return_sticky_link('https://github.com/lokesh/lightbox2/releases', 'crnrstn_docs_lightbox_github_releases_2_11_3') . '" target="_blank">Github Releases</a> 
+                    <strong>Releases and Changelog.</strong> Viewable on the <a href="' . $R->return_sticky_link('https://github.com/lokesh/lightbox2/releases', 'crnrstn_docs_lightbox_github_releases_2_11_3') . '" target="_blank">GitHub&reg; Releases</a> 
                     page Roadmap. View the <a href="' . $R->return_sticky_link('https://github.com/lokesh/lightbox2/blob/master/ROADMAP.md', 'crnrstn_docs_lightbox_roadmap_2_11_3') . '" target="_blank">Roadmap</a> 
                     for a peek at what is being planned for future releases.
                     <br><br>
@@ -1469,7 +1469,7 @@ function _crnrstn_system_integer_bank(
                     <strong>Demos and usage instructions.</strong> Visit the <a href="' . $R->return_sticky_link('https://lokeshdhakar.com/projects/lightbox2/', 'crnrstn_docs_lightbox_homepage_2_11_3_3_4_1') . '" target="_blank">Lightbox homepage</a> 
                     to see examples, info on getting started, script options, how to get help, and more.
                     <br><br>
-                    <strong>Releases and Changelog.</strong> Viewable on the <a href="' . $R->return_sticky_link('https://github.com/lokesh/lightbox2/releases', 'crnrstn_docs_lightbox_github_releases_2_11_3_3_4_1') . '" target="_blank">Github Releases</a> 
+                    <strong>Releases and Changelog.</strong> Viewable on the <a href="' . $R->return_sticky_link('https://github.com/lokesh/lightbox2/releases', 'crnrstn_docs_lightbox_github_releases_2_11_3_3_4_1') . '" target="_blank">GitHub&reg; Releases</a> 
                     page Roadmap. View the <a href="' . $R->return_sticky_link('https://github.com/lokesh/lightbox2/blob/master/ROADMAP.md', 'crnrstn_docs_lightbox_roadmap_2_11_3_3_4_1') . '" target="_blank">Roadmap</a> 
                     for a peek at what is being planned for future releases.
                     <br><br>
@@ -3541,14 +3541,14 @@ function _crnrstn_system_integer_bank(
                     with key-value binding and custom events, collections with a rich API of enumerable functions, views 
                     with declarative event handling, and connects it all to your existing API over a RESTful JSON interface.
                     <br><br>
-                    The project is <a href="' . $R->return_sticky_link('https://github.com/jashkenas/backbone/', 'crnrstn_docs_backbonejs_hosted_github') . '" target="_blank">hosted on GitHub</a>, 
+                    The project is <a href="' . $R->return_sticky_link('https://github.com/jashkenas/backbone/', 'crnrstn_docs_backbonejs_hosted_github') . '" target="_blank">hosted on GitHub&reg;</a>, 
                     and the <a href="' . $R->return_sticky_link('https://backbonejs.org/docs/backbone.html', 'crnrstn_docs_backbonejs_annotated_source_code') . '" target="_blank">annotated source code</a> 
                     is available, as well as an online <a href="' . $R->return_sticky_link('https://backbonejs.org/test/', 'crnrstn_docs_backbonejs_test_suite') . '" target="_blank">test suite</a>, 
                     an <a href="' . $R->return_sticky_link('https://backbonejs.org/examples/todos/index.html', 'crnrstn_docs_backbonejs_example_application') . '" target="_blank">example application</a>, 
                     a <a href="' . $R->return_sticky_link('https://github.com/jashkenas/backbone/wiki/Tutorials%2C-blog-posts-and-example-sites', 'crnrstn_docs_backbonejs_list_of_tutorials') . '" target="_blank">list of tutorials</a> and a <a href="' . $R->return_sticky_link('https://backbonejs.org/#examples', 'crnrstn_docs_backbonejs_real_world_projects') . '" target="_blank">long list of real-world projects</a> 
                     that use Backbone. Backbone is available for use under the <a href="#" onclick="oCRNRSTN_JS.crnrstn_interact_ui_ux(\'mit_license_modal\', this);" target="_self">MIT software license</a>.
                     <br><br>
-                    You can report bugs and discuss features on the <a href="' . $R->return_sticky_link('https://github.com/jashkenas/backbone/issues', 'crnrstn_docs_backbonejs_github_issues_page') . '" target="_blank">GitHub issues page</a>, 
+                    You can report bugs and discuss features on the <a href="' . $R->return_sticky_link('https://github.com/jashkenas/backbone/issues', 'crnrstn_docs_backbonejs_github_issues_page') . '" target="_blank">GitHub&reg; issues page</a>, 
                     or add pages to the <a href="' . $R->return_sticky_link('https://github.com/jashkenas/backbone/wiki', 'crnrstn_docs_backbonejs_wiki') . '" target="_blank">wiki</a>.
                     <br><br>
                     <em>Backbone is an open-source component of <a href="' . $R->return_sticky_link('https://documentcloud.org/', 'crnrstn_docs_backbonejs_documentcloud') . '" target="_blank">DocumentCloud</a></em>.
@@ -3598,14 +3598,14 @@ function _crnrstn_system_integer_bank(
                     with key-value binding and custom events, collections with a rich API of enumerable functions, views 
                     with declarative event handling, and connects it all to your existing API over a RESTful JSON interface.
                     <br><br>
-                    The project is <a href="' . $R->return_sticky_link('https://github.com/jashkenas/backbone/', 'crnrstn_docs_backbonejs_hosted_github') . '" target="_blank">hosted on GitHub</a>, 
+                    The project is <a href="' . $R->return_sticky_link('https://github.com/jashkenas/backbone/', 'crnrstn_docs_backbonejs_hosted_github') . '" target="_blank">hosted on GitHub&reg;</a>, 
                     and the <a href="' . $R->return_sticky_link('https://backbonejs.org/docs/backbone.html', 'crnrstn_docs_backbonejs_annotated_source_code') . '" target="_blank">annotated source code</a> 
                     is available, as well as an online <a href="' . $R->return_sticky_link('https://backbonejs.org/test/', 'crnrstn_docs_backbonejs_test_suite') . '" target="_blank">test suite</a>, 
                     an <a href="' . $R->return_sticky_link('https://backbonejs.org/examples/todos/index.html', 'crnrstn_docs_backbonejs_example_application') . '" target="_blank">example application</a>, 
                     a <a href="' . $R->return_sticky_link('https://github.com/jashkenas/backbone/wiki/Tutorials%2C-blog-posts-and-example-sites', 'crnrstn_docs_backbonejs_list_of_tutorials') . '" target="_blank">list of tutorials</a> and a <a href="' . $R->return_sticky_link('https://backbonejs.org/#examples', 'crnrstn_docs_backbonejs_real_world_projects') . '" target="_blank">long list of real-world projects</a> 
                     that use Backbone. Backbone is available for use under the <a href="#" onclick="oCRNRSTN_JS.crnrstn_interact_ui_ux(\'mit_license_modal\', this);" target="_self">MIT software license</a>.
                     <br><br>
-                    You can report bugs and discuss features on the <a href="' . $R->return_sticky_link('https://github.com/jashkenas/backbone/issues', 'crnrstn_docs_backbonejs_github_issues_page') . '" target="_blank">GitHub issues page</a>, 
+                    You can report bugs and discuss features on the <a href="' . $R->return_sticky_link('https://github.com/jashkenas/backbone/issues', 'crnrstn_docs_backbonejs_github_issues_page') . '" target="_blank">GitHub&reg; issues page</a>, 
                     or add pages to the <a href="' . $R->return_sticky_link('https://github.com/jashkenas/backbone/wiki', 'crnrstn_docs_backbonejs_wiki') . '" target="_blank">wiki</a>.
                     <br><br>
                     <em>Backbone is an open-source component of <a href="' . $R->return_sticky_link('https://documentcloud.org/', 'crnrstn_docs_backbonejs_documentcloud') . '" target="_blank">DocumentCloud</a></em>.
@@ -3677,7 +3677,7 @@ function _crnrstn_system_integer_bank(
 
                     Enjoying Underscore, and want to turn it up to 11? Try <a href="' . $R->return_sticky_link('https://documentcloud.github.io/underscore-contrib/', 'crnrstn_docs_underscorejs_underscore_contrib') . '" target="_blank">Underscore-contrib</a>.
 
-                    The project is <a href="' . $R->return_sticky_link('https://github.com/jashkenas/underscore', 'crnrstn_docs_underscorejs_hosted_github01') . '" target="_blank">hosted on GitHub</a>. 
+                    The project is <a href="' . $R->return_sticky_link('https://github.com/jashkenas/underscore', 'crnrstn_docs_underscorejs_hosted_github01') . '" target="_blank">hosted on GitHub&reg;</a>. 
                     You can report bugs and discuss features on the <a href="' . $R->return_sticky_link('https://github.com/jashkenas/underscore/issues', 'crnrstn_docs_underscorejs_issues_page') . '" target="_blank">issues page</a> 
                     or chat in the <a href="' . $R->return_sticky_link('https://gitter.im/jashkenas/underscore', 'crnrstn_docs_underscorejs_gitter') . '" target="_blank">Gitter</a> channel.
 
@@ -3752,7 +3752,7 @@ function _crnrstn_system_integer_bank(
 
                     Enjoying Underscore, and want to turn it up to 11? Try <a href="' . $R->return_sticky_link('https://documentcloud.github.io/underscore-contrib/', 'crnrstn_docs_underscorejs_underscore_contrib') . '" target="_blank">Underscore-contrib</a>.
 
-                    The project is <a href="' . $R->return_sticky_link('https://github.com/jashkenas/underscore', 'crnrstn_docs_underscorejs_hosted_github01') . '" target="_blank">hosted on GitHub</a>. 
+                    The project is <a href="' . $R->return_sticky_link('https://github.com/jashkenas/underscore', 'crnrstn_docs_underscorejs_hosted_github01') . '" target="_blank">hosted on GitHub&reg;</a>. 
                     You can report bugs and discuss features on the <a href="' . $R->return_sticky_link('https://github.com/jashkenas/underscore/issues', 'crnrstn_docs_underscorejs_issues_page') . '" target="_blank">issues page</a> 
                     or chat in the <a href="' . $R->return_sticky_link('https://gitter.im/jashkenas/underscore', 'crnrstn_docs_underscorejs_gitter') . '" target="_blank">Gitter</a> channel.
 
@@ -3828,7 +3828,7 @@ function _crnrstn_system_integer_bank(
 
                     Enjoying Underscore, and want to turn it up to 11? Try <a href="' . $R->return_sticky_link('https://documentcloud.github.io/underscore-contrib/', 'crnrstn_docs_underscorejs_underscore_contrib') . '" target="_blank">Underscore-contrib</a>.
 
-                    The project is <a href="' . $R->return_sticky_link('https://github.com/jashkenas/underscore', 'crnrstn_docs_underscorejs_hosted_github01') . '" target="_blank">hosted on GitHub</a>. 
+                    The project is <a href="' . $R->return_sticky_link('https://github.com/jashkenas/underscore', 'crnrstn_docs_underscorejs_hosted_github01') . '" target="_blank">hosted on GitHub&reg;</a>. 
                     You can report bugs and discuss features on the <a href="' . $R->return_sticky_link('https://github.com/jashkenas/underscore/issues', 'crnrstn_docs_underscorejs_issues_page') . '" target="_blank">issues page</a> 
                     or chat in the <a href="' . $R->return_sticky_link('https://gitter.im/jashkenas/underscore', 'crnrstn_docs_underscorejs_gitter') . '" target="_blank">Gitter</a> channel.
 
@@ -3903,7 +3903,7 @@ function _crnrstn_system_integer_bank(
 
                     Enjoying Underscore, and want to turn it up to 11? Try <a href="' . $R->return_sticky_link('https://documentcloud.github.io/underscore-contrib/', 'crnrstn_docs_underscorejs_underscore_contrib') . '" target="_blank">Underscore-contrib</a>.
 
-                    The project is <a href="' . $R->return_sticky_link('https://github.com/jashkenas/underscore', 'crnrstn_docs_underscorejs_hosted_github01') . '" target="_blank">hosted on GitHub</a>. 
+                    The project is <a href="' . $R->return_sticky_link('https://github.com/jashkenas/underscore', 'crnrstn_docs_underscorejs_hosted_github01') . '" target="_blank">hosted on GitHub&reg;</a>. 
                     You can report bugs and discuss features on the <a href="' . $R->return_sticky_link('https://github.com/jashkenas/underscore/issues', 'crnrstn_docs_underscorejs_issues_page') . '" target="_blank">issues page</a> 
                     or chat in the <a href="' . $R->return_sticky_link('https://gitter.im/jashkenas/underscore', 'crnrstn_docs_underscorejs_gitter') . '" target="_blank">Gitter</a> channel.
 
@@ -3978,7 +3978,7 @@ function _crnrstn_system_integer_bank(
 
                     Enjoying Underscore, and want to turn it up to 11? Try <a href="' . $R->return_sticky_link('https://documentcloud.github.io/underscore-contrib/', 'crnrstn_docs_underscorejs_underscore_contrib') . '" target="_blank">Underscore-contrib</a>.
 
-                    The project is <a href="' . $R->return_sticky_link('https://github.com/jashkenas/underscore', 'crnrstn_docs_underscorejs_hosted_github01') . '" target="_blank">hosted on GitHub</a>. 
+                    The project is <a href="' . $R->return_sticky_link('https://github.com/jashkenas/underscore', 'crnrstn_docs_underscorejs_hosted_github01') . '" target="_blank">hosted on GitHub&reg;</a>. 
                     You can report bugs and discuss features on the <a href="' . $R->return_sticky_link('https://github.com/jashkenas/underscore/issues', 'crnrstn_docs_underscorejs_issues_page') . '" target="_blank">issues page</a> 
                     or chat in the <a href="' . $R->return_sticky_link('https://gitter.im/jashkenas/underscore', 'crnrstn_docs_underscorejs_gitter') . '" target="_blank">Gitter</a> channel.
 
@@ -4053,7 +4053,7 @@ function _crnrstn_system_integer_bank(
 
                     Enjoying Underscore, and want to turn it up to 11? Try <a href="' . $R->return_sticky_link('https://documentcloud.github.io/underscore-contrib/', 'crnrstn_docs_underscorejs_underscore_contrib') . '" target="_blank">Underscore-contrib</a>.
 
-                    The project is <a href="' . $R->return_sticky_link('https://github.com/jashkenas/underscore', 'crnrstn_docs_underscorejs_hosted_github01') . '" target="_blank">hosted on GitHub</a>. 
+                    The project is <a href="' . $R->return_sticky_link('https://github.com/jashkenas/underscore', 'crnrstn_docs_underscorejs_hosted_github01') . '" target="_blank">hosted on GitHub&reg;</a>. 
                     You can report bugs and discuss features on the <a href="' . $R->return_sticky_link('https://github.com/jashkenas/underscore/issues', 'crnrstn_docs_underscorejs_issues_page') . '" target="_blank">issues page</a> 
                     or chat in the <a href="' . $R->return_sticky_link('https://gitter.im/jashkenas/underscore', 'crnrstn_docs_underscorejs_gitter') . '" target="_blank">Gitter</a> channel.
 
@@ -4128,7 +4128,7 @@ function _crnrstn_system_integer_bank(
 
                     Enjoying Underscore, and want to turn it up to 11? Try <a href="' . $R->return_sticky_link('https://documentcloud.github.io/underscore-contrib/', 'crnrstn_docs_underscorejs_underscore_contrib') . '" target="_blank">Underscore-contrib</a>.
 
-                    The project is <a href="' . $R->return_sticky_link('https://github.com/jashkenas/underscore', 'crnrstn_docs_underscorejs_hosted_github01') . '" target="_blank">hosted on GitHub</a>. 
+                    The project is <a href="' . $R->return_sticky_link('https://github.com/jashkenas/underscore', 'crnrstn_docs_underscorejs_hosted_github01') . '" target="_blank">hosted on GitHub&reg;</a>. 
                     You can report bugs and discuss features on the <a href="' . $R->return_sticky_link('https://github.com/jashkenas/underscore/issues', 'crnrstn_docs_underscorejs_issues_page') . '" target="_blank">issues page</a> 
                     or chat in the <a href="' . $R->return_sticky_link('https://gitter.im/jashkenas/underscore', 'crnrstn_docs_underscorejs_gitter') . '" target="_blank">Gitter</a> channel.
 
@@ -4203,7 +4203,7 @@ function _crnrstn_system_integer_bank(
 
                     Enjoying Underscore, and want to turn it up to 11? Try <a href="' . $R->return_sticky_link('https://documentcloud.github.io/underscore-contrib/', 'crnrstn_docs_underscorejs_underscore_contrib') . '" target="_blank">Underscore-contrib</a>.
 
-                    The project is <a href="' . $R->return_sticky_link('https://github.com/jashkenas/underscore', 'crnrstn_docs_underscorejs_hosted_github01') . '" target="_blank">hosted on GitHub</a>. 
+                    The project is <a href="' . $R->return_sticky_link('https://github.com/jashkenas/underscore', 'crnrstn_docs_underscorejs_hosted_github01') . '" target="_blank">hosted on GitHub&reg;</a>. 
                     You can report bugs and discuss features on the <a href="' . $R->return_sticky_link('https://github.com/jashkenas/underscore/issues', 'crnrstn_docs_underscorejs_issues_page') . '" target="_blank">issues page</a> 
                     or chat in the <a href="' . $R->return_sticky_link('https://gitter.im/jashkenas/underscore', 'crnrstn_docs_underscorejs_gitter') . '" target="_blank">Gitter</a> channel.
 
@@ -4278,7 +4278,7 @@ function _crnrstn_system_integer_bank(
 
                     Enjoying Underscore, and want to turn it up to 11? Try <a href="' . $R->return_sticky_link('https://documentcloud.github.io/underscore-contrib/', 'crnrstn_docs_underscorejs_underscore_contrib') . '" target="_blank">Underscore-contrib</a>.
 
-                    The project is <a href="' . $R->return_sticky_link('https://github.com/jashkenas/underscore', 'crnrstn_docs_underscorejs_hosted_github01') . '" target="_blank">hosted on GitHub</a>. 
+                    The project is <a href="' . $R->return_sticky_link('https://github.com/jashkenas/underscore', 'crnrstn_docs_underscorejs_hosted_github01') . '" target="_blank">hosted on GitHub&reg;</a>. 
                     You can report bugs and discuss features on the <a href="' . $R->return_sticky_link('https://github.com/jashkenas/underscore/issues', 'crnrstn_docs_underscorejs_issues_page') . '" target="_blank">issues page</a> 
                     or chat in the <a href="' . $R->return_sticky_link('https://gitter.im/jashkenas/underscore', 'crnrstn_docs_underscorejs_gitter') . '" target="_blank">Gitter</a> channel.
 
@@ -4353,7 +4353,7 @@ function _crnrstn_system_integer_bank(
 
                     Enjoying Underscore, and want to turn it up to 11? Try <a href="' . $R->return_sticky_link('https://documentcloud.github.io/underscore-contrib/', 'crnrstn_docs_underscorejs_underscore_contrib') . '" target="_blank">Underscore-contrib</a>.
 
-                    The project is <a href="' . $R->return_sticky_link('https://github.com/jashkenas/underscore', 'crnrstn_docs_underscorejs_hosted_github01') . '" target="_blank">hosted on GitHub</a>. 
+                    The project is <a href="' . $R->return_sticky_link('https://github.com/jashkenas/underscore', 'crnrstn_docs_underscorejs_hosted_github01') . '" target="_blank">hosted on GitHub&reg;</a>. 
                     You can report bugs and discuss features on the <a href="' . $R->return_sticky_link('https://github.com/jashkenas/underscore/issues', 'crnrstn_docs_underscorejs_issues_page') . '" target="_blank">issues page</a> 
                     or chat in the <a href="' . $R->return_sticky_link('https://gitter.im/jashkenas/underscore', 'crnrstn_docs_underscorejs_gitter') . '" target="_blank">Gitter</a> channel.
 
@@ -4428,7 +4428,7 @@ function _crnrstn_system_integer_bank(
 
                     Enjoying Underscore, and want to turn it up to 11? Try <a href="' . $R->return_sticky_link('https://documentcloud.github.io/underscore-contrib/', 'crnrstn_docs_underscorejs_underscore_contrib') . '" target="_blank">Underscore-contrib</a>.
 
-                    The project is <a href="' . $R->return_sticky_link('https://github.com/jashkenas/underscore', 'crnrstn_docs_underscorejs_hosted_github01') . '" target="_blank">hosted on GitHub</a>. 
+                    The project is <a href="' . $R->return_sticky_link('https://github.com/jashkenas/underscore', 'crnrstn_docs_underscorejs_hosted_github01') . '" target="_blank">hosted on GitHub&reg;</a>. 
                     You can report bugs and discuss features on the <a href="' . $R->return_sticky_link('https://github.com/jashkenas/underscore/issues', 'crnrstn_docs_underscorejs_issues_page') . '" target="_blank">issues page</a> 
                     or chat in the <a href="' . $R->return_sticky_link('https://gitter.im/jashkenas/underscore', 'crnrstn_docs_underscorejs_gitter') . '" target="_blank">Gitter</a> channel.
 
@@ -4503,7 +4503,7 @@ function _crnrstn_system_integer_bank(
 
                     Enjoying Underscore, and want to turn it up to 11? Try <a href="' . $R->return_sticky_link('https://documentcloud.github.io/underscore-contrib/', 'crnrstn_docs_underscorejs_underscore_contrib') . '" target="_blank">Underscore-contrib</a>.
 
-                    The project is <a href="' . $R->return_sticky_link('https://github.com/jashkenas/underscore', 'crnrstn_docs_underscorejs_hosted_github01') . '" target="_blank">hosted on GitHub</a>. 
+                    The project is <a href="' . $R->return_sticky_link('https://github.com/jashkenas/underscore', 'crnrstn_docs_underscorejs_hosted_github01') . '" target="_blank">hosted on GitHub&reg;</a>. 
                     You can report bugs and discuss features on the <a href="' . $R->return_sticky_link('https://github.com/jashkenas/underscore/issues', 'crnrstn_docs_underscorejs_issues_page') . '" target="_blank">issues page</a> 
                     or chat in the <a href="' . $R->return_sticky_link('https://gitter.im/jashkenas/underscore', 'crnrstn_docs_underscorejs_gitter') . '" target="_blank">Gitter</a> channel.
 
@@ -4578,7 +4578,7 @@ function _crnrstn_system_integer_bank(
 
                     Enjoying Underscore, and want to turn it up to 11? Try <a href="' . $R->return_sticky_link('https://documentcloud.github.io/underscore-contrib/', 'crnrstn_docs_underscorejs_underscore_contrib') . '" target="_blank">Underscore-contrib</a>.
 
-                    The project is <a href="' . $R->return_sticky_link('https://github.com/jashkenas/underscore', 'crnrstn_docs_underscorejs_hosted_github01') . '" target="_blank">hosted on GitHub</a>. 
+                    The project is <a href="' . $R->return_sticky_link('https://github.com/jashkenas/underscore', 'crnrstn_docs_underscorejs_hosted_github01') . '" target="_blank">hosted on GitHub&reg;</a>. 
                     You can report bugs and discuss features on the <a href="' . $R->return_sticky_link('https://github.com/jashkenas/underscore/issues', 'crnrstn_docs_underscorejs_issues_page') . '" target="_blank">issues page</a> 
                     or chat in the <a href="' . $R->return_sticky_link('https://gitter.im/jashkenas/underscore', 'crnrstn_docs_underscorejs_gitter') . '" target="_blank">Gitter</a> channel.
 
@@ -4653,7 +4653,7 @@ function _crnrstn_system_integer_bank(
 
                     Enjoying Underscore, and want to turn it up to 11? Try <a href="' . $R->return_sticky_link('https://documentcloud.github.io/underscore-contrib/', 'crnrstn_docs_underscorejs_underscore_contrib') . '" target="_blank">Underscore-contrib</a>.
 
-                    The project is <a href="' . $R->return_sticky_link('https://github.com/jashkenas/underscore', 'crnrstn_docs_underscorejs_hosted_github01') . '" target="_blank">hosted on GitHub</a>. 
+                    The project is <a href="' . $R->return_sticky_link('https://github.com/jashkenas/underscore', 'crnrstn_docs_underscorejs_hosted_github01') . '" target="_blank">hosted on GitHub&reg;</a>. 
                     You can report bugs and discuss features on the <a href="' . $R->return_sticky_link('https://github.com/jashkenas/underscore/issues', 'crnrstn_docs_underscorejs_issues_page') . '" target="_blank">issues page</a> 
                     or chat in the <a href="' . $R->return_sticky_link('https://gitter.im/jashkenas/underscore', 'crnrstn_docs_underscorejs_gitter') . '" target="_blank">Gitter</a> channel.
 
@@ -11446,7 +11446,7 @@ function _crnrstn_system_integer_bank(
                     stand-alone JavaScript runtime system. As of 2018, Node had been used by millions of developers, and npm 
                     had the most modules of any package manager in the world.
 
-                    The ECMAScript draft specification is currently maintained openly on GitHub, and editions are produced 
+                    The ECMAScript draft specification is currently maintained openly on GitHub®, and editions are produced 
                     via regular annual snapshots. Potential revisions to the language are vetted through a comprehensive 
                     proposal process. Now, instead of edition numbers, developers check the status of upcoming 
                     features individually.
@@ -22375,24 +22375,24 @@ In late 2012 and 2013, several projects for alternative implementations for Perl
             $R_meta['file_sys']['preview']['desktop']['file_preview_not_supported']['MEDIA_ELEMENT_KEY'] = array($R_int_flag['CRNRSTN_MIDI']);
             $R_meta['file_sys']['preview']['email']['file_preview_not_supported']['MEDIA_ELEMENT_KEY']   = array($R_int_flag['CRNRSTN_MIDI']);
 
-            /*
-            //
-            // SOURCE :: https://stackoverflow.com/questions/5662293/how-to-play-a-midi-file-in-html
-            // COMMENT :: https://stackoverflow.com/a/5662428
-            // AUTHOR :: Pekka :: https://stackoverflow.com/users/187606/pekka
-            How to play a midi file in html
-
-            As far as I know, there is no cross-browser way to do this: Flash, the most common
-            option when embedding audio on a web page, doesn't play Midi files.
-
-            The only way is indeed the embed method, and whether that works will depend on how
-            the user's browser is set up. A plug-in (like Quicktime) will have to be installed
-            that can handle the file. If the "install plugin" dialog appears on a computer, it
-            won't work there.
-
-            I think the only sane way is to convert those Midis to MP3 files.
-
-            */
+            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
+             * SOURCE  :: https://stackoverflow.com/questions/5662293/how-to-play-a-midi-file-in-html
+             * COMMENT :: https://stackoverflow.com/a/5662428
+             * AUTHOR  :: Pekka :: https://stackoverflow.com/users/187606/pekka
+             *
+             * How to play a midi file in html
+             *
+             * As far as I know, there is no cross-browser way to do this: Flash, the most common
+             * option when embedding audio on a web page, doesn't play Midi files.
+             *
+             * The only way is indeed the embed method, and whether that works will depend on how
+             * the user's browser is set up. A plug-in (like Quicktime) will have to be installed
+             * that can handle the file. If the "install plugin" dialog appears on a computer, it
+             * won't work there.
+             *
+             * I think the only sane way is to convert those Midis to MP3 files.
+             *
+             */
 
             // e.g. <embed type="video/webm" src="/media/cc0-videos/flower.mp4" width="250" height="200" />
             $R_meta['file_sys']['preview']['desktop']['dom']['object']['type'] = array('embed');
@@ -22594,24 +22594,24 @@ In late 2012 and 2013, several projects for alternative implementations for Perl
             $R_meta['file_sys']['preview']['desktop']['file_preview_not_supported']['MEDIA_ELEMENT_KEY'] = array($R_int_flag['CRNRSTN_MIDI']);
             $R_meta['file_sys']['preview']['email']['file_preview_not_supported']['MEDIA_ELEMENT_KEY']   = array($R_int_flag['CRNRSTN_MIDI']);
 
-            /*
-            //
-            // SOURCE :: https://stackoverflow.com/questions/5662293/how-to-play-a-midi-file-in-html
-            // COMMENT :: https://stackoverflow.com/a/5662428
-            // AUTHOR :: Pekka :: https://stackoverflow.com/users/187606/pekka
-            How to play a midi file in html
-
-            As far as I know, there is no cross-browser way to do this: Flash, the most common
-            option when embedding audio on a web page, doesn't play Midi files.
-
-            The only way is indeed the embed method, and whether that works will depend on how
-            the user's browser is set up. A plug-in (like Quicktime) will have to be installed
-            that can handle the file. If the "install plugin" dialog appears on a computer, it
-            won't work there.
-
-            I think the only sane way is to convert those Midis to MP3 files.
-
-            */
+            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
+             * SOURCE  :: https://stackoverflow.com/questions/5662293/how-to-play-a-midi-file-in-html
+             * COMMENT :: https://stackoverflow.com/a/5662428
+             * AUTHOR  :: Pekka :: https://stackoverflow.com/users/187606/pekka
+             *
+             * How to play a midi file in html
+             *
+             * As far as I know, there is no cross-browser way to do this: Flash, the most common
+             * option when embedding audio on a web page, doesn't play Midi files.
+             *
+             * The only way is indeed the embed method, and whether that works will depend on how
+             * the user's browser is set up. A plug-in (like Quicktime) will have to be installed
+             * that can handle the file. If the "install plugin" dialog appears on a computer, it
+             * won't work there.
+             *
+             * I think the only sane way is to convert those Midis to MP3 files.
+             *
+             */
 
             // e.g. <embed type="video/webm" src="/media/cc0-videos/flower.mp4" width="250" height="200" />
             $R_meta['file_sys']['preview']['desktop']['dom']['object']['type'] = array('embed');
@@ -27480,21 +27480,21 @@ In late 2012 and 2013, several projects for alternative implementations for Perl
             //
             // TODO :: INVESTIGATE OPTIONS FOR DEEP OS AUDIO/VIDEO/XLS INTEGRATIONS WIH DOM <OBJECT> TYPE.
 
-            /*
-            SOURCE :: https://stackoverflow.com/questions/10009918/how-can-i-embed-an-mpg-into-my-webpage
-            COMMENT :: https://stackoverflow.com/a/10010122
-
-            <object id="MediaPlayer1" CLASSID="CLSID:22d6f312-b0f6-11d0-94ab-0080c74c7e95" codebase="http://activex.microsoft.com/activex/controls/mplayer/en/nsmp2inf.cab#Version=5,1,52,701" standby="Loading Microsoft Windows® Media Player components..." type="application/x-oleobject" width="280" height="256">
-            <param name="fileName" value="your_file.mpg">
-            <param name="animationatStart" value="true">
-            <param name="transparentatStart" value="true">
-            <param name="autoStart" value="true">
-            <param name="showControls" value="true">
-            <param name="Volume" value="-450">
-            <embed type="application/x-mplayer2" pluginspage="http://www.microsoft.com/Windows/MediaPlayer/" src="your_file.mpg" name="MediaPlayer1" width=280 height=256 autostart=1 showcontrols=1 volume=-450>
-            </object>
-
-            */
+            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
+             * SOURCE  :: https://stackoverflow.com/questions/10009918/how-can-i-embed-an-mpg-into-my-webpage
+             * COMMENT :: https://stackoverflow.com/a/10010122
+             *
+             * <object id="MediaPlayer1" CLASSID="CLSID:22d6f312-b0f6-11d0-94ab-0080c74c7e95" codebase="http://activex.microsoft.com/activex/controls/mplayer/en/nsmp2inf.cab#Version=5,1,52,701" standby="Loading Microsoft Windows® Media Player components..." type="application/x-oleobject" width="280" height="256">
+             * <param name="fileName" value="your_file.mpg">
+             * <param name="animationatStart" value="true">
+             * <param name="transparentatStart" value="true">
+             * <param name="autoStart" value="true">
+             * <param name="showControls" value="true">
+             * <param name="Volume" value="-450">
+             * <embed type="application/x-mplayer2" pluginspage="http://www.microsoft.com/Windows/MediaPlayer/" src="your_file.mpg" name="MediaPlayer1" width=280 height=256 autostart=1 showcontrols=1 volume=-450>
+             * </object>
+             *
+             */
 
             // @define('CRNRSTN_MPEG', (int) _crnrstn_int_return('CRNRSTN_MPEG'));
 

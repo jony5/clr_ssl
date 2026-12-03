@@ -125,7 +125,7 @@
  *                  class library that will 
  *                  facilitate and spread (via a 
  *                  SOAP services layer powered by 
- *                  NuSOAP v1.124) the operations of 
+ *                  NuSOAP® v1.124) the operations of 
  *                  a web application across 
  *                  multiple servers or environments 
  *                  (e.g. localhost, stage, preprod, 
@@ -755,13 +755,13 @@ class crnrstn_registry_user
         self::$R_data['CLR_SSL_short_TEXT'] = 'The CRNRSTN :: Lightsaber RoCEv2 SOAP Services Layer';
 
         /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-         * In the event of timezone
-         * update failure, this is
-         * a system timezone default
-         * that is used as a backup.
+         * In the event of time zone 
+         * update failure, this is 
+         * a system time zone default 
+         * that is used as a backup. 
          *
-         * Please see the list of supported
-         * timezone identifiers:
+         * Please see the list of supported 
+         * time zone identifiers: 
          *
          * https://www.php.net/manual/en/timezones.php
          *
@@ -929,20 +929,20 @@ class crnrstn_registry_user
                $R_hmac_algorithm_override);
 
         /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-         * The default timezone is 
+         * The default time zone is 
          * initialized here:
          *
          * /_R/_config/defaults
          * /R_timezone_default
          * /crnrstn.R_timezone_default.runtime_exe.php
          *
-         * The return data is a timezone identifier, 
+         * The return data is a time zone identifier, 
          * like UTC, Africa/Lagos, Asia/Hong_Kong, 
          * or Europe/Lisbon. The list of valid 
          * identifiers is available. 
          *
          * Please see the list of supported 
-         * timezone identifiers:
+         * time zone identifiers:
          *
          * https://www.php.net/manual/en/timezones.php
          *
@@ -7510,7 +7510,7 @@ die();</code></pre>';
                      * a manual initialization of 
                      * default $R_data here. 
                      *
-                     * We try to set the timezone 
+                     * We try to set the time zone 
                      * here, first.
                      * -----
                      * /_R/_config/defaults
@@ -7518,13 +7518,13 @@ die();</code></pre>';
                      * /crnrstn.R_timezone_default.runtime_exe.php
                      *
                      * # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                     * The return data is a timezone identifier, 
+                     * The return data is a time zone identifier, 
                      * like UTC, Africa/Lagos, Asia/Hong_Kong, 
                      * or Europe/Lisbon. The list of valid 
                      * identifiers is available.
                      *
                      * Please see the list of supported 
-                     * timezone identifiers:
+                     * time zone identifiers:
                      * https://www.php.net/manual/en/timezones.php
                      *
                      *
@@ -12421,7 +12421,7 @@ Read access to ' . $resource . ' denied to caller: ' . $caller . '</code></pre>'
 
                 /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                  * List of supported 
-                 * timezones. 
+                 * time zones. 
                  *
                  *
                  * https://www.php.net/manual/en/timezones.php
@@ -12437,7 +12437,7 @@ Read access to ' . $resource . ' denied to caller: ' . $caller . '</code></pre>'
 
                         $clr_ssl_msg = 'An error was experienced while ' . 
                                        'attempting to set the default ' . 
-                                       'timezone for ' . 
+                                       'time zone for ' . 
                                        \strval($caller) . 
                                        '.';
                         // 5 :: Mon May xxxxxxxxxxxxxxxxxxxxxxxxxxx
@@ -12459,7 +12459,7 @@ Read access to ' . $resource . ' denied to caller: ' . $caller . '</code></pre>'
                                __FILE__, 
                                $token);
 
-                        // Final attempt to set the timezone after failure.
+                        // Final attempt to set the time zone after failure.
                         \date_default_timezone_set(self::$R_data['R_timezone']);
 
                     }
@@ -12994,7 +12994,7 @@ Read access to ' . $resource . ' denied to caller: ' . $caller . '</code></pre>'
                 }
 
                 /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                 * Initialize timezones.
+                 * Initialize time zones.
                  *
                  * 5 :: Wednesday, November 1, 2023 @ 2331 hrs.
                  *
@@ -13277,7 +13277,7 @@ Read access to ' . $resource . ' denied to caller: ' . $caller . '</code></pre>'
                     if($init_bitwise == 1)
                         /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                          * Initialize the 
-                         * Icy Digital ITCC 
+                         * Icy Digital ITCC® 
                          * Bitwise Technology. 
                          *
                          */
@@ -14181,22 +14181,22 @@ Read access to ' . $resource . ' denied to caller: ' . $caller . '</code></pre>'
             $_SESSION['R_cluster_id_starttime'] = $this->microtime_float();
 
         $tmp_mirco_time_float = $this->microtime_float();
-        $timediff             = $tmp_mirco_time_float - $_SESSION['R_cluster_id_starttime'];
+        $delta_time           = $tmp_mirco_time_float - $_SESSION['R_cluster_id_starttime'];
         $len                  = $decimal * -1;
 
         switch($reporting_mode){
             case self::$R_data['int_flag']['R_string']:
 
-                return $this->incarnate($finite_express_mode, $timediff, true);
+                return $this->incarnate($finite_express_mode, $delta_time, true);
 
             break;
             case self::$R_data['int_flag']['R_float']:
             case self::$R_data['int_flag']['R_double']:
 
                 if(self::$R_data['operating_system']['name'] == 'Windows®')
-                    return (double) $timediff;
+                    return (double) $delta_time;
 
-                return \substr($timediff, 0, $len);
+                return \substr($delta_time, 0, $len);
 
             break;
             case self::$R_data['int_flag']['R_int']:
@@ -14204,9 +14204,9 @@ Read access to ' . $resource . ' denied to caller: ' . $caller . '</code></pre>'
             default:
 
                 if(self::$R_data['operating_system']['name'] == 'Windows®')
-                    return (int) $timediff;
+                    return (int) $delta_time;
 
-                return \substr($timediff, 0, $len);
+                return \substr($delta_time, 0, $len);
 
             break;
 
@@ -20851,7 +20851,7 @@ $R_resp    = ' . \print_r($R_resp, true) . '</code></pre>';
 
             case 'R_interact_ui_theme_options':
                 /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
-                 * Edit: Replaced use of Icy Digital ITCC
+                 * Edit: Replaced use of Icy Digital ITCC®
                  *       Bitwise Svc Layer supported 
                  *       architecture behind
                  *       'system_theme_style_constants_ARRAY' 
@@ -27542,7 +27542,7 @@ $R_resp    = ' . \print_r($R_resp, true) . '</code></pre>';
 
                 /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                  * Support for serialized 
-                 * CRNRSTN :: Icy Digital ITCC 
+                 * CRNRSTN :: Icy Digital ITCC® 
                  * Bitmask Bits. 
                  *
                  * Developer Note: this utilizes an 
@@ -27571,7 +27571,7 @@ $R_resp    = ' . \print_r($R_resp, true) . '</code></pre>';
 
                         /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                          * CRNRSTN :: Lightsaber Icy 
-                         * Digital ITCC Bitmask 
+                         * Digital ITCC® Bitmask 
                          * Integer State (Bit Flip) 
                          * Management Services Layer. 
                          *
@@ -27586,7 +27586,7 @@ $R_resp    = ' . \print_r($R_resp, true) . '</code></pre>';
                         /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                          * Support for a single 
                          * system wide CRNRSTN :: 
-                         * Icy Digital ITCC 
+                         * Icy Digital ITCC® 
                          * Bitmask Bit. 
                          *
                          * Please see, 
@@ -27602,7 +27602,7 @@ $R_resp    = ' . \print_r($R_resp, true) . '</code></pre>';
 
                         /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                          * CRNRSTN :: Lightsaber Icy 
-                         * Digital ITCC Bitmask 
+                         * Digital ITCC® Bitmask 
                          * Integer State (Bit Flip) 
                          * Management Services Layer. 
                          *
@@ -27618,7 +27618,7 @@ $R_resp    = ' . \print_r($R_resp, true) . '</code></pre>';
 
                     /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
                      * CRNRSTN :: Lightsaber Icy 
-                     * Digital ITCC Bitmask 
+                     * Digital ITCC® Bitmask 
                      * Integer State (Bit Flip) 
                      * Management Services Layer. 
                      *
@@ -29655,7 +29655,7 @@ $R_resp    = ' . \print_r($R_resp, true) . '</code></pre>';
          *              RETURN (CR or 0x0D (13) in ASCII) 
          *            ~ I just struck the keyboard 
          *              ENTER key, and I let the 
-         *              PhpStorm IDE choose how to 
+         *              PhpStorm® IDE choose how to 
          *              convey this in ASCII. 
          *          - Also screw both \f form feed 
          *            (FF or 0x0C (12) in ASCII) and 
@@ -30086,7 +30086,7 @@ $R_resp    = ' . \print_r($R_resp, true) . '</code></pre>';
          *              RETURN (CR or 0x0D (13) in ASCII)
          *            ~ I just struck the keyboard
          *              ENTER key, and I let the
-         *              PhpStorm IDE choose how to
+         *              PhpStorm® IDE choose how to
          *              convey this in ASCII.
          *          - Also screw both \f form feed
          *            (FF or 0x0C (12) in ASCII) and
@@ -35389,7 +35389,7 @@ $R_resp    = ' . \print_r($R_resp, true) . '</code></pre>';
          * initialization of 
          * the CRNRSTN :: Lightsaber 
          * RoCEv2 SOAP Services Layer 
-         * (CLR-SSL) Icy Digital ITCC 
+         * (CLR-SSL) Icy Digital ITCC® 
          * Bitmask Integer State 
          * (Bit Flip) Management 
          * Technology with all the 
@@ -36012,7 +36012,7 @@ $R_resp    = ' . \print_r($R_resp, true) . '</code></pre>';
         /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
          * Return an instantiation of
          * The CRNRSTN :: Lightsaber RoCEv2 SOAP
-         * Services Layer Icy Digital ITCC
+         * Services Layer Icy Digital ITCC®
          * Bitmask Integer State (Bit Flip)
          * Management Services Layer
          * class object.
@@ -40659,9 +40659,9 @@ output   * start              N/Y    N/N     ---       ---        ---          -
     function wall_time()
     {
 
-        $timediff = $this->microtime_float() - self::$R_data['starttime'];
+        $delta_time = $this->microtime_float() - self::$R_data['starttime'];
 
-        return \substr($timediff, 0, -8);
+        return \substr($delta_time, 0, -8);
 
     }
 
@@ -42001,7 +42001,7 @@ output   * start              N/Y    N/N     ---       ---        ---          -
 
         /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
          * Asset mapping fires
-         * before instantiaton
+         * before instantiation
          * of oHTTP_MGR, the
          * CRNRSTN :: HTTP
          * Manager Class Object.
