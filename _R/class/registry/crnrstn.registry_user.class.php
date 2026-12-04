@@ -30951,7 +30951,7 @@ $R_resp    = ' . \print_r($R_resp, true) . '</code></pre>';
              $strip)
     {
 
-        /*  # C # R # N # R # S # T # N # :: # L # I # G # H # T
+        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
          * Break message
          * apart by
          * strip string.
@@ -30960,7 +30960,7 @@ $R_resp    = ' . \print_r($R_resp, true) . '</code></pre>';
         $lines = \explode($strip, $message);
         $last  = '';
 
-        /*  # C # R # N # R # S # T # N # :: # L # I # G # H # T
+        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
          * Pop off empty
          * strings at
          * the end.
@@ -30975,7 +30975,7 @@ $R_resp    = ' . \print_r($R_resp, true) . '</code></pre>';
 
         }while(empty($last) && (\count($lines)));
 
-        /*  # C # R # N # R # S # T # N # :: # L # I # G # H # T
+        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
          * Re-assemble
          * what remains.
          *

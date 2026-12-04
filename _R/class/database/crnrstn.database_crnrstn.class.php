@@ -305,7 +305,7 @@ namespace CRNRSTN;
  */
 class crnrstn_database_crnrstn extends crnrstn
 {
-    /*  # C # R # N # R # S # T # N # :: # L # I # G # H # T
+    /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
      * Edit: Deleted the method,
      *       config_load_static_application_data,
      *       and moved the initialization of

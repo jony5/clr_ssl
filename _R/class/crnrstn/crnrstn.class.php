@@ -72959,12 +72959,24 @@ $this->elapsed_delta_time('elea_json_test_00') .
             return 'DATABASE component ' . 
                    'not yet engaged.';
 
-            $oCRNRSTN_MySQLi = $this->oCRNRSTN_QPM->return_MySQLi($result_set_key);
+            /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
+             * Edit: Extended the application of the CLR-SSL 
+             *       advanced object storage services layer, 
+             *       The Kivotós, to the 
+             *       crnrstn_sql_profile_manager class object in 
+             *       the crnrstn method, return_database_value(). 
+             *       5 :: Friday, December 4, 2026 @ 0007 hrs.
+             *
+             */
+            //$oCRNRSTN_MySQLi = $this->oCRNRSTN_QPM->return_MySQLi($result_set_key);
+            $oCRNRSTN_MySQLi = self::$_R['kivotos']->R['sql_profile_mgr']->return_MySQLi($result_set_key);
 
             if(is_object($oCRNRSTN_MySQLi)){
 
-                $result_handle = $this->oCRNRSTN_QPM->return_resultHandle($result_set_key);
-                $batch_key = $this->oCRNRSTN_QPM->return_batchKey($result_set_key);
+                //$result_handle = $this->oCRNRSTN_QPM->return_resultHandle($result_set_key);
+                //$batch_key     = $this->oCRNRSTN_QPM->return_batchKey($result_set_key);
+                $result_handle = self::$_R['kivotos']->R['sql_profile_mgr']->return_resultHandle($result_set_key);
+                $batch_key     = self::$_R['kivotos']->R['sql_profile_mgr']->return_batchKey($result_set_key);
 
                 if(isset($result_handle) && 
                     isset($batch_key) && 
