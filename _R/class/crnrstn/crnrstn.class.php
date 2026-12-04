@@ -65542,7 +65542,7 @@ $this->elapsed_delta_time('elea_json_test_00') .
          *       Shiloh RFC7159 RDMA connection object encoding 
          *       in the laboratory, we added the return of 
          *       '0.00' to the crnrstn method 
-         *       elaspsed_delta_time() when a watch key is 
+         *       elapsed_delta_time() when a watch key is 
          *       initialized (so...a start time) and when there 
          *       is only empty string output that would 
          *       otherwise be returned. I considered honoring 
