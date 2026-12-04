@@ -7317,7 +7317,7 @@ Formally, the display property sets an element\'s inner and outer display types.
             $key => $client_nom)
         {
 
-            $tmp_bang_cnt.   = count($this->results_count_aggregation_ARRAY[$this->desktop_mail_CONST_ARRAY[$key]]['BANG']) - 1;
+            $tmp_bang_cnt    = count($this->results_count_aggregation_ARRAY[$this->desktop_mail_CONST_ARRAY[$key]]['BANG']) - 1;
             $tmp_x_cnt       = count($this->results_count_aggregation_ARRAY[$this->desktop_mail_CONST_ARRAY[$key]]['X']) - 1;
             $tmp_success_cnt = count($this->results_count_aggregation_ARRAY[$this->desktop_mail_CONST_ARRAY[$key]]['SUCCESS']) - 1;
 
