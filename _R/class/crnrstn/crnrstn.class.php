@@ -65536,6 +65536,29 @@ $this->elapsed_delta_time('elea_json_test_00') .
              $watch_key, 
              $decimal = 8)
     {
+        /* # C # R # N # R # S # T # N # :: # L # I # G # H # T
+         * Edit: To better support the telemetry output 
+         *       requirements of ELEA® performance reporting on
+         *       Shiloh RFC7159 RDMA connection object encoding 
+         *       in the laboratory, we added the return of 
+         *       '0.00' to the crnrstn method 
+         *       elaspsed_delta_time() when a watch key is 
+         *       initialized (so...a start time) and when there 
+         *       is only empty string output that would 
+         *       otherwise be returned. I considered honoring 
+         *       the decimal input ($decimal=8) for this, but 
+         *       chose instead to standardize the return of 
+         *       zed (0) to 2 decimal places in order to avoid 
+         *       adding any more processing overhead to output 
+         *       reporting; as this architecture will probably 
+         *       be used in the near future for the 
+         *       benchmarking of absolutely CPU melting ELEA® 
+         *       HPC PHP software, we chose to immediately 
+         *       return a flat '0.00' when nothing else (or an 
+         *       empty string) would be outputted, otherwise. 
+         *       5 :: Friday, November 20, 2026 @ 2227 hrs.
+         *
+         */
 
         $clr_ssl_msg = 'TODO :: ' . 
                        'Received. Put this method call, ' . 
